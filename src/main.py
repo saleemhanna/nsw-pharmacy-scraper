@@ -25,6 +25,7 @@ from src.sheets import (
     read_previous_current,
     utc_now_iso,
     write_current,
+    write_ownership_changes,
 )
 
 log = structlog.get_logger()
@@ -192,22 +193,21 @@ async def run() -> int:
         for reg, raw in all_raw.items():
             p = Pharmacy.from_api(raw)
             prev = prev_pharmacies.get(reg)
-            if prev and prev.licence_id == p.licence_id and prev.owners:
-                p.start_date = prev.start_date
-                p.owners = prev.owners
-                # strip any legacy "[related: ...]" carried over from an older snapshot
-                p.financial_interests = re.sub(r"\s*\[related:[^\]]*\]", "", prev.financial_interests)
-                p.premises_details = prev.premises_details
+            if prev and prev.licence_id == p.licence_id:
+                # Reuse the previously-resolved geocode (the expensive step). The
+                # detail page is still re-fetched below every run so changes to
+                # owners / financial interests are detected even when nothing in
+                # the fast search result changed -- the search payload never
+                # carries ownership data, only the per-licence detail page does.
                 p.latitude = prev.latitude
                 p.longitude = prev.longitude
-                pharmacies[reg] = p
-            else:
-                need_detail.append(p)
-                pharmacies[reg] = p
+            need_detail.append(p)
+            pharmacies[reg] = p
 
         log.info("need_detail_fetch", new_or_changed=len(need_detail), cached=len(pharmacies) - len(need_detail))
 
-        # Phase 2: fetch details for new/changed only
+        # Phase 2: fetch every pharmacy's detail page so owner / financial-interest
+        # changes are caught each run (the fast search result omits ownership data).
         if need_detail:
             async with NSWApiClient() as client:
                 for i, pharm in enumerate(need_detail, 1):
@@ -218,6 +218,17 @@ async def run() -> int:
                         pharm.enrich_from_detail(detail)
                     except Exception as e:
                         log.error("detail_failed", reg=pharm.registration_number, error=str(e))
+                        # Fall back to last run's ownership data so a transient
+                        # detail-fetch failure can't blank the record or log a
+                        # spurious ownership "change".
+                        prev = prev_pharmacies.get(pharm.registration_number)
+                        if prev:
+                            pharm.start_date = prev.start_date
+                            pharm.owners = prev.owners
+                            pharm.financial_interests = re.sub(
+                                r"\s*\[related:[^\]]*\]", "", prev.financial_interests
+                            )
+                            pharm.premises_details = prev.premises_details
                     await asyncio.sleep(POLITE_DELAY)
                     if i % 50 == 0:
                         log.info("detail_progress", done=i, total=len(need_detail))
@@ -278,6 +289,8 @@ async def run() -> int:
         write_current(book, result_list, started)
         time.sleep(10)
         append_changes(book, changes, started)
+        time.sleep(10)
+        write_ownership_changes(book, result_list)
         time.sleep(10)
         rebuild_all_tabs(book, result_list)
 

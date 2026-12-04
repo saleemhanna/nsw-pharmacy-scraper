@@ -57,6 +57,19 @@ CHANGES_COLUMNS = [
     "old_value",
     "new_value",
 ]
+# Change-of-control fields: the ones that signal a pharmacy changed hands.
+OWNERSHIP_FIELDS = ("licensee", "owners", "financial_interests")
+OWNERSHIP_COLUMNS = [
+    "detected_at",
+    "change_type",
+    "registration_number",
+    "field_changed",
+    "old_value",
+    "new_value",
+    "pharmacy",
+    "suburb",
+    "type",
+]
 RUNS_COLUMNS = [
     "started_at",
     "finished_at",
@@ -236,6 +249,53 @@ def append_changes(
         for c in changes
     ]
     ws.append_rows(rows, value_input_option="RAW")
+
+
+def write_ownership_changes(book: Spreadsheet, pharmacies: list[Pharmacy]) -> None:
+    """Rebuild the "Ownership Changes" tab: the subset of the Changes log that
+    reflects a change of control -- licensee (trading entity), owners, or
+    financial interests -- newest first, annotated with each pharmacy's current
+    name and suburb. Rebuilt in full each run so it always mirrors Changes."""
+    changes_ws = _ensure_tab(book, "Changes", CHANGES_COLUMNS)
+    all_values = changes_ws.get_all_values()
+    if len(all_values) < 2:
+        return
+    header, *data_rows = all_values
+    col = {name: i for i, name in enumerate(header)}
+    by_reg = {p.registration_number: p for p in pharmacies}
+    selected: list[list[str]] = []
+    for row in data_rows:
+        row = row + [""] * (len(header) - len(row))
+        field = row[col["field_changed"]]
+        if field not in OWNERSHIP_FIELDS:
+            continue
+        reg = row[col["registration_number"]]
+        p = by_reg.get(reg)
+        kind = (
+            "Owner / financial interest"
+            if field in ("owners", "financial_interests")
+            else "Licensee / trading entity"
+        )
+        selected.append([
+            row[col["detected_at"]],
+            row[col["change_type"]],
+            reg,
+            field,
+            row[col["old_value"]],
+            row[col["new_value"]],
+            p.trading_name if p else "",
+            p.suburb if p else "",
+            kind,
+        ])
+    selected.sort(key=lambda r: r[0], reverse=True)
+    ws = _ensure_tab(book, "Ownership Changes", OWNERSHIP_COLUMNS)
+    ws.clear()
+    ws.update(
+        values=[OWNERSHIP_COLUMNS] + selected,
+        range_name="A1",
+        value_input_option="RAW",
+    )
+    ws.freeze(rows=1)
 
 
 def append_run(book: Spreadsheet, row: dict[str, Any]) -> None:
