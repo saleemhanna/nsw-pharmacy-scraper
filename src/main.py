@@ -34,6 +34,11 @@ DEFAULT_SHEET_ID = "1502YpdciO9NSeyzBEr6wf75Y5Gpan-qPXw0elKHve0c"
 SNAPSHOT_PATH = Path("snapshot.json")
 ALPHA = "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789 "
 POLITE_DELAY = 5.0
+# Wall-clock cap for the per-run ownership detail sweep. GitHub-hosted jobs are
+# killed at 6h; Phase 1 (name search) alone costs ~3h45m, so stop fetching
+# detail once ~5h total has elapsed, leaving ~1h for geocoding and the writes.
+DETAIL_BUDGET_SECONDS = 5 * 3600
+CURSOR_PATH = Path("detail_cursor.json")
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
 PLACES_URL = "https://places.googleapis.com/v1/places:searchText"
 MAPS_API_KEY = os.environ.get("GOOGLE_MAPS_API_KEY", "")
@@ -163,6 +168,7 @@ async def run() -> int:
     sa_json = os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON")
 
     started = utc_now_iso()
+    job_start = time.monotonic()
     today = datetime.now(UTC).strftime("%Y-%m-%d")
     status = "success"
     notes = ""
@@ -186,55 +192,103 @@ async def run() -> int:
             all_raw = await _collect_all(client)
         log.info("phase1_done", found=len(all_raw))
 
-        # Parse and identify new/changed
+        # Parse; split into must-fetch (new, or the licence id changed) and a
+        # rotation pool (unchanged in the fast search). Owners / financial
+        # interests live only on the per-licence detail page, never in the search
+        # payload, so to catch a change we must re-fetch detail. Doing that for
+        # all ~2,000 every run overruns the 6h job cap, so we always re-fetch the
+        # must-fetch set, plus a rotating slice of the unchanged pool under a
+        # wall-clock budget -- the whole fleet is re-checked over a few runs.
         pharmacies: dict[str, Pharmacy] = {}
-        need_detail: list[Pharmacy] = []
+        must_fetch: list[Pharmacy] = []
+        rotatable: list[Pharmacy] = []
+
+        def _inherit_ownership(target: Pharmacy, prev: Pharmacy) -> None:
+            target.latitude = prev.latitude
+            target.longitude = prev.longitude
+            target.start_date = prev.start_date
+            target.owners = prev.owners
+            target.financial_interests = re.sub(
+                r"\s*\[related:[^\]]*\]", "", prev.financial_interests
+            )
+            target.premises_details = prev.premises_details
 
         for reg, raw in all_raw.items():
             p = Pharmacy.from_api(raw)
             prev = prev_pharmacies.get(reg)
             if prev and prev.licence_id == p.licence_id:
-                # Reuse the previously-resolved geocode (the expensive step). The
-                # detail page is still re-fetched below every run so changes to
-                # owners / financial interests are detected even when nothing in
-                # the fast search result changed -- the search payload never
-                # carries ownership data, only the per-licence detail page does.
-                p.latitude = prev.latitude
-                p.longitude = prev.longitude
-            need_detail.append(p)
+                # Unchanged in the fast search: carry last run's geocode and
+                # ownership forward as the default. If this run's rotation slice
+                # reaches it, the fresh detail fetch below overwrites these.
+                _inherit_ownership(p, prev)
+                rotatable.append(p)
+            else:
+                must_fetch.append(p)
             pharmacies[reg] = p
 
-        log.info("need_detail_fetch", new_or_changed=len(need_detail), cached=len(pharmacies) - len(need_detail))
+        # Rotation cursor: a stable, wrap-around pointer into the unchanged pool,
+        # persisted between runs so each run continues where the last stopped.
+        ordered_rot = sorted(rotatable, key=lambda p: p.registration_number)
+        n_rot = len(ordered_rot)
+        offset = 0
+        if n_rot and CURSOR_PATH.exists():
+            try:
+                offset = int(json.loads(CURSOR_PATH.read_text()).get("offset", 0)) % n_rot
+            except Exception:
+                offset = 0
+        rotation_seq = [ordered_rot[(offset + k) % n_rot] for k in range(n_rot)]
 
-        # Phase 2: fetch every pharmacy's detail page so owner / financial-interest
-        # changes are caught each run (the fast search result omits ownership data).
-        if need_detail:
-            async with NSWApiClient() as client:
-                for i, pharm in enumerate(need_detail, 1):
-                    if not pharm.licence_id:
-                        continue
-                    try:
-                        detail = await client.fetch_detail(pharm.licence_type, pharm.licence_id)
-                        pharm.enrich_from_detail(detail)
-                    except Exception as e:
-                        log.error("detail_failed", reg=pharm.registration_number, error=str(e))
-                        # Fall back to last run's ownership data so a transient
-                        # detail-fetch failure can't blank the record or log a
-                        # spurious ownership "change".
-                        prev = prev_pharmacies.get(pharm.registration_number)
-                        if prev:
-                            pharm.start_date = prev.start_date
-                            pharm.owners = prev.owners
-                            pharm.financial_interests = re.sub(
-                                r"\s*\[related:[^\]]*\]", "", prev.financial_interests
-                            )
-                            pharm.premises_details = prev.premises_details
-                    await asyncio.sleep(POLITE_DELAY)
-                    if i % 50 == 0:
-                        log.info("detail_progress", done=i, total=len(need_detail))
+        log.info("detail_plan", must_fetch=len(must_fetch), rotatable=n_rot, offset=offset)
+
+        async def _fetch_one(client: NSWApiClient, pharm: Pharmacy) -> None:
+            try:
+                detail = await client.fetch_detail(pharm.licence_type, pharm.licence_id)
+                pharm.enrich_from_detail(detail)
+            except Exception as e:
+                log.error("detail_failed", reg=pharm.registration_number, error=str(e))
+                # Keep last run's ownership so a transient failure can't blank the
+                # record or log a spurious ownership "change".
+                prev = prev_pharmacies.get(pharm.registration_number)
+                if prev:
+                    _inherit_ownership(pharm, prev)
+
+        # Phase 2: detail fetches -- all must-fetch, then the rotation slice up to
+        # the time budget.
+        fetched_rot = 0
+        async with NSWApiClient() as client:
+            for i, pharm in enumerate(must_fetch, 1):
+                if time.monotonic() - job_start > DETAIL_BUDGET_SECONDS:
+                    # Cold-start safety: if an empty cache makes everything a
+                    # must-fetch, stop at the budget so the job still writes.
+                    # Un-fetched ones become rotatable next run and rotate in.
+                    log.warning("must_fetch_budget_reached", done=i - 1, total=len(must_fetch))
+                    break
+                if not pharm.licence_id:
+                    continue
+                await _fetch_one(client, pharm)
+                await asyncio.sleep(POLITE_DELAY)
+                if i % 50 == 0:
+                    log.info("must_fetch_progress", done=i, total=len(must_fetch))
+            for pharm in rotation_seq:
+                if time.monotonic() - job_start > DETAIL_BUDGET_SECONDS:
+                    log.info("detail_budget_reached", fetched_rot=fetched_rot,
+                             remaining=n_rot - fetched_rot)
+                    break
+                fetched_rot += 1
+                if not pharm.licence_id:
+                    continue
+                await _fetch_one(client, pharm)
+                await asyncio.sleep(POLITE_DELAY)
+                if fetched_rot % 50 == 0:
+                    log.info("rotation_progress", done=fetched_rot, total=n_rot)
+
+        new_offset = (offset + fetched_rot) % n_rot if n_rot else 0
+        CURSOR_PATH.write_text(json.dumps({"offset": new_offset}), encoding="utf-8")
+        log.info("rotation_done", fetched_rot=fetched_rot, next_offset=new_offset,
+                 full_coverage=(fetched_rot >= n_rot))
 
         # Phase 3: geocode new/changed addresses
-        needs_geocode = [p for p in need_detail if p.premises_details and p.latitude == 0.0]
+        needs_geocode = [p for p in pharmacies.values() if p.premises_details and p.latitude == 0.0]
         if needs_geocode:
             log.info("geocoding", count=len(needs_geocode))
             geo_client = httpx.Client(timeout=30)
@@ -267,7 +321,7 @@ async def run() -> int:
         if expired:
             log.info("culled_expired", count=expired, cutoff=cull_before)
 
-        new_count = len(need_detail)
+        new_count = len(must_fetch)
         total = len(result_list)
 
         # Save snapshot
@@ -295,7 +349,7 @@ async def run() -> int:
         rebuild_all_tabs(book, result_list)
 
         log.info("scrape_complete", records=total, new=new_count, changes=changes_count, expired=expired)
-        notes = f"new/changed: {new_count}, expired culled: {expired}"
+        notes = f"new/changed: {new_count}, rotation detail: {fetched_rot}/{n_rot}, expired culled: {expired}"
 
     except Exception as e:
         status = "failed"

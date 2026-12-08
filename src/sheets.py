@@ -249,6 +249,14 @@ def append_changes(
         for c in changes
     ]
     ws.append_rows(rows, value_input_option="RAW")
+    # Keep the log newest-first by detected_at. append_rows tacks new rows onto
+    # the bottom, so re-sort the data range (header stays put at row 1) each time.
+    try:
+        n = len(ws.get_all_values())
+        if n > 2:
+            ws.sort((1, "des"), range=f"A2:{chr(64 + len(CHANGES_COLUMNS))}{n}")
+    except Exception:
+        log.warning("changes_sort_failed")
 
 
 def write_ownership_changes(book: Spreadsheet, pharmacies: list[Pharmacy]) -> None:

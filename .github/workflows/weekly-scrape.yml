@@ -35,7 +35,9 @@ jobs:
         id: cache
         uses: actions/cache/restore@v4
         with:
-          path: snapshot.json
+          path: |
+            snapshot.json
+            detail_cursor.json
           key: pharmacy-snapshot-
           restore-keys: |
             pharmacy-snapshot-
@@ -64,7 +66,9 @@ jobs:
         if: always()
         uses: actions/cache/save@v4
         with:
-          path: snapshot.json
+          path: |
+            snapshot.json
+            detail_cursor.json
           key: pharmacy-snapshot-${{ github.run_id }}
       - if: always()
         uses: actions/upload-artifact@v4
