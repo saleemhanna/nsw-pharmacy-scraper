@@ -192,6 +192,22 @@ async def run() -> int:
             all_raw = await _collect_all(client)
         log.info("phase1_done", found=len(all_raw))
 
+        # Previous published ownership from the Current sheet -- the source of
+        # truth for un-fetched (rotation-pool) pharmacies. Inheriting from the
+        # sheet rather than snapshot.json means a manual sheet correction can't be
+        # reverted by a stale snapshot, and an un-fetched record never diffs
+        # against itself. (snapshot.json is still used for licence_id / geocode.)
+        sheet_prev: dict[str, dict[str, str]] = {}
+        try:
+            _book_prev = open_sheet(sheet_id, sa_json)
+            for _d in read_previous_current(_book_prev):
+                _reg = _d.get("registration_number", "")
+                if _reg:
+                    sheet_prev[_reg] = _d
+            log.info("loaded_sheet_prev", count=len(sheet_prev))
+        except Exception as e:
+            log.warning("sheet_prev_read_failed", error=str(e))
+
         # Parse; split into must-fetch (new, or the licence id changed) and a
         # rotation pool (unchanged in the fast search). Owners / financial
         # interests live only on the per-licence detail page, never in the search
@@ -213,14 +229,31 @@ async def run() -> int:
             )
             target.premises_details = prev.premises_details
 
+        def _inherit_sheet(target: Pharmacy, sp: dict[str, str]) -> None:
+            """Carry ownership forward from the Current sheet (published truth)."""
+            target.start_date = sp.get("start_date", "")
+            target.owners = sp.get("owners", "")
+            target.financial_interests = re.sub(
+                r"\s*\[related:[^\]]*\]", "", sp.get("financial_interests", "")
+            )
+            target.premises_details = sp.get("premises_details", "")
+
         for reg, raw in all_raw.items():
             p = Pharmacy.from_api(raw)
             prev = prev_pharmacies.get(reg)
             if prev and prev.licence_id == p.licence_id:
-                # Unchanged in the fast search: carry last run's geocode and
-                # ownership forward as the default. If this run's rotation slice
-                # reaches it, the fresh detail fetch below overwrites these.
-                _inherit_ownership(p, prev)
+                # Unchanged in the fast search: carry geocode forward from the
+                # snapshot, and ownership forward from the Current SHEET (the
+                # published truth). If this run's rotation slice reaches it, the
+                # fresh detail fetch below overwrites these.
+                p.latitude = prev.latitude
+                p.longitude = prev.longitude
+                sp = sheet_prev.get(reg)
+                if sp:
+                    _inherit_sheet(p, sp)
+                else:
+                    # Not yet in the sheet -- fall back to the snapshot.
+                    _inherit_ownership(p, prev)
                 rotatable.append(p)
             else:
                 must_fetch.append(p)
@@ -246,11 +279,15 @@ async def run() -> int:
                 pharm.enrich_from_detail(detail)
             except Exception as e:
                 log.error("detail_failed", reg=pharm.registration_number, error=str(e))
-                # Keep last run's ownership so a transient failure can't blank the
-                # record or log a spurious ownership "change".
-                prev = prev_pharmacies.get(pharm.registration_number)
-                if prev:
-                    _inherit_ownership(pharm, prev)
+                # Keep last run's ownership (prefer the sheet, then snapshot) so a
+                # transient failure can't blank the record or log a spurious change.
+                sp = sheet_prev.get(pharm.registration_number)
+                if sp:
+                    _inherit_sheet(pharm, sp)
+                else:
+                    prev = prev_pharmacies.get(pharm.registration_number)
+                    if prev:
+                        _inherit_ownership(pharm, prev)
 
         # Phase 2: detail fetches -- all must-fetch, then the rotation slice up to
         # the time budget.
