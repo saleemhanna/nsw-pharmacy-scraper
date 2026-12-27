@@ -15,6 +15,7 @@ import structlog
 
 from src.api import NSWApiClient
 from src.diff import compute_diffs
+from src.geoverify import locate as geo_locate
 from src.models import Pharmacy
 from src.tabs import rebuild_all_tabs
 from src.sheets import (
@@ -40,7 +41,6 @@ POLITE_DELAY = 5.0
 DETAIL_BUDGET_SECONDS = 5 * 3600
 CURSOR_PATH = Path("detail_cursor.json")
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
-PLACES_URL = "https://places.googleapis.com/v1/places:searchText"
 MAPS_API_KEY = os.environ.get("GOOGLE_MAPS_API_KEY", "")
 
 STRIP_PATTERNS = [
@@ -96,29 +96,6 @@ def _geocode(client: httpx.Client, address: str) -> tuple[float, float]:
         results = r.json()
         if results:
             return float(results[0]["lat"]), float(results[0]["lon"])
-    except Exception:
-        pass
-    return 0.0, 0.0
-
-
-def _geocode_places(client: httpx.Client, query: str) -> tuple[float, float]:
-    """Geocode via Google Places (New) text search — resolves to the exact business shopfront."""
-    if not MAPS_API_KEY:
-        return 0.0, 0.0
-    try:
-        r = client.post(
-            PLACES_URL,
-            headers={
-                "X-Goog-Api-Key": MAPS_API_KEY,
-                "X-Goog-FieldMask": "places.location",
-            },
-            json={"textQuery": query, "regionCode": "AU", "maxResultCount": 1},
-        )
-        r.raise_for_status()
-        places = r.json().get("places", [])
-        if places:
-            loc = places[0]["location"]
-            return float(loc["latitude"]), float(loc["longitude"])
     except Exception:
         pass
     return 0.0, 0.0
@@ -237,6 +214,19 @@ async def run() -> int:
                 r"\s*\[related:[^\]]*\]", "", sp.get("financial_interests", "")
             )
             target.premises_details = sp.get("premises_details", "")
+            _sheet_coords(target, sp)
+
+        def _sheet_coords(target: Pharmacy, sp: dict[str, str]) -> bool:
+            """Carry the pin forward from the Current sheet (published truth) so a
+            corrected/verified pin is never reverted by a stale snapshot geocode."""
+            try:
+                lat, lon = float(sp.get("latitude") or 0), float(sp.get("longitude") or 0)
+            except ValueError:
+                return False
+            if lat and lon:
+                target.latitude, target.longitude = lat, lon
+                return True
+            return False
 
         for reg, raw in all_raw.items():
             p = Pharmacy.from_api(raw)
@@ -256,6 +246,11 @@ async def run() -> int:
                     _inherit_ownership(p, prev)
                 rotatable.append(p)
             else:
+                # New licence id (e.g. ownership transfer) but the same premises:
+                # keep the sheet's verified pin instead of re-geocoding from scratch.
+                sp = sheet_prev.get(reg)
+                if sp and " ".join(sp.get("address", "").upper().split()) == " ".join(p.address.upper().split()):
+                    _sheet_coords(p, sp)
                 must_fetch.append(p)
             pharmacies[reg] = p
 
@@ -328,14 +323,23 @@ async def run() -> int:
         needs_geocode = [p for p in pharmacies.values() if p.premises_details and p.latitude == 0.0]
         if needs_geocode:
             log.info("geocoding", count=len(needs_geocode))
-            geo_client = httpx.Client(timeout=30)
+            geo_client = httpx.Client(timeout=30, headers={"User-Agent": "Mozilla/5.0"})
             for p in needs_geocode:
                 lat = lon = 0.0
-                # Primary: Google Places (New) business-name search → exact shopfront
-                if MAPS_API_KEY:
-                    q = f"{p.trading_name}, {p.suburb} NSW {p.postcode}"
-                    lat, lon = _geocode_places(geo_client, q)
-                # Fallback: Nominatim address geocoding
+                # Primary: verified doorstep -- the SAME business (name match) at the
+                # REGISTERED address on Google, else the NSW AddressPoint for that
+                # address. Never Google's top hit alone (that once pinned "North Rocks
+                # Pharmacy" on Priceline North Rocks).
+                try:
+                    loc = geo_locate(geo_client, p.trading_name, p.address, p.suburb, p.postcode,
+                                     key=MAPS_API_KEY or None)
+                    if loc.get("lat"):
+                        lat, lon = float(loc["lat"]), float(loc["lng"])
+                    log.info("geocoded", reg=p.registration_number, status=loc.get("status"),
+                             google=loc.get("g_name"), addresspoint=loc.get("ap_q"))
+                except Exception as e:  # noqa: BLE001 - fall through to Nominatim
+                    log.warning("geoverify_failed", reg=p.registration_number, error=str(e))
+                # Last resort: Nominatim address geocoding
                 if lat == 0.0:
                     raw_addr = p.premises_details.rsplit(" (", 1)[0].strip()
                     cleaned = _clean_address(raw_addr)
