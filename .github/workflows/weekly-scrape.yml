@@ -1,17 +1,21 @@
-name: Weekly NSW Pharmacy Scrape
+name: Daily NSW Pharmacy Scrape
 
 on:
   schedule:
-    # 01:00 Australia/Sydney on Monday & Thursday = 15:00 UTC Sunday & Wednesday
-    # (≈02:00 Sydney during daylight saving; GitHub cron is fixed-UTC)
-    - cron: '0 15 * * 0'   # Monday 01:00 Sydney
-    - cron: '0 15 * * 3'   # Thursday 01:00 Sydney
+    # Daily, 15:00 UTC = 01:00 Sydney (02:00 in daylight saving). GitHub often starts late.
+    # Each run re-checks ownership for ~800 of ~2,040 pharmacies, so all are covered
+    # about every 3 days.
+    - cron: '0 15 * * *'
   workflow_dispatch:
 
 # Opt into Node.js 24 for JS actions ahead of GitHub's forced migration (2026-06-16).
 # Removes the Node 20 deprecation warning; roll back with ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION=true if needed.
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+
+# A run takes ~5 hours: never let two overlap and write the sheet together.
+concurrency:
+  group: pharmacy-sheet
 
 jobs:
   scrape:
