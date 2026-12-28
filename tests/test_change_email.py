@@ -1,4 +1,4 @@
-from src.change_email import build_email, compare_names, group_stores, pending_changes
+from src.change_email import build_email, compare_names, group_stores, pending_changes, recipients
 
 
 def ch(reg, field, old, new, kind="modified", at="2026-12-27T19:31:29Z"):
@@ -50,3 +50,8 @@ def test_first_email_covers_latest_batch_only():
     assert pending_changes([a, b], "") == [b]
     assert pending_changes([a, b], "2026-12-19") == [a, b]
     assert pending_changes([a, b], "2026-12-27") == []
+
+
+def test_several_recipients(monkeypatch):
+    monkeypatch.setenv("EMAIL_TO", "a@example.com, b@example.com;\nc@example.com,")
+    assert recipients() == ["a@example.com", "b@example.com", "c@example.com"]

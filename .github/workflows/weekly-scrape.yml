@@ -69,6 +69,7 @@ jobs:
           SHEET_ID: ${{ secrets.SHEET_ID }}
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
         run: python -m src.change_email
       - name: Cache snapshot
         if: always()

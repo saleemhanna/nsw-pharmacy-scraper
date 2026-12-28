@@ -230,12 +230,18 @@ def pending_changes(changes: list[Row], covered: str) -> list[Row]:
     return [c for c in changes if c.get("detected_at", "") > covered]
 
 
+def recipients() -> list[str]:
+    """EMAIL_TO holds one or more addresses separated by commas, semicolons or new lines."""
+    found = [a.strip() for a in re.split(r"[,;\n]", os.environ.get("EMAIL_TO", "")) if a.strip()]
+    return list(dict.fromkeys(found))
+
+
 def send(subject: str, html: str) -> None:
     r = httpx.post(
         "https://api.resend.com/emails", timeout=30,
         headers={"Authorization": f"Bearer {os.environ['RESEND_API_KEY'].strip()}",
                  "Idempotency-Key": hashlib.sha256((subject + html).encode()).hexdigest()},
-        json={"from": SENDER, "to": [os.environ["EMAIL_TO"].strip()], "subject": subject, "html": html})
+        json={"from": SENDER, "to": recipients(), "subject": subject, "html": html})
     if r.is_error:
         # Public logs: the full message can repeat the recipient's address.
         try:
@@ -273,7 +279,7 @@ def main() -> None:
         now.strftime("%d %b %Y"))
     PREVIEW.write_text(f"<meta charset='utf-8'><title>{escape(subject)}</title>{html}", encoding="utf-8")
     print(subject)
-    if args.preview or not (os.environ.get("RESEND_API_KEY") and os.environ.get("EMAIL_TO")):
+    if args.preview or not (os.environ.get("RESEND_API_KEY") and recipients()):
         print("Preview only, nothing sent")
         return
     send(subject, html)
