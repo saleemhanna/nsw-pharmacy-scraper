@@ -1,0 +1,50 @@
+name: Send alert emails at 9am Sydney
+
+# Starts hours early because GitHub runs scheduled jobs late, then waits for 9:00.
+# Whichever start gets there first sends; the others see it is done and stop.
+on:
+  schedule:
+    - cron: '23 13 * * *'
+    - cron: '23 15 * * *'
+    - cron: '23 17 * * *'
+    - cron: '23 19 * * *'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: preview builds both emails without sending
+        type: choice
+        options: [preview, send]
+        default: preview
+
+permissions:
+  contents: read
+
+concurrency:
+  group: alert-emails
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+      - run: pip install -q -r requirements.txt
+      - name: Write OAuth files
+        env:
+          TOKEN_JSON: ${{ secrets.GOOGLE_OAUTH_TOKEN_JSON }}
+          CREDS_JSON: ${{ secrets.GOOGLE_OAUTH_CREDENTIALS_JSON }}
+        run: |
+          python -c "import os; open('token.json','w').write(os.environ['TOKEN_JSON'])"
+          python -c "import os; open('credentials.json','w').write(os.environ['CREDS_JSON'])"
+      - name: Wait for 9:00, then send
+        env:
+          SHEET_ID: ${{ secrets.SHEET_ID }}
+          LEADS_SHEET_ID: ${{ secrets.LEADS_SHEET_ID }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python -m src.send_emails ${{ inputs.mode == 'preview' && '--preview' || '' }}

@@ -1,29 +1,17 @@
-"""Email the pharmacy register changes that have not been emailed yet, one entry per store.
-
-    python -m src.change_email            # send (needs GMAIL_ADDRESS, GMAIL_APP_PASSWORD, EMAIL_TO)
-    python -m src.change_email --preview  # only write change_email_preview.html
-
-Reads the "Changes" and "Current" tabs, so it runs after the scraper. Without
-those it sends nothing and marks nothing as sent.
-"""
+"""Builds the pharmacy register changes email, one entry per store (sent by send_emails.py)."""
 from __future__ import annotations
 
-import argparse
-import os
 import re
-import smtplib
 from collections import defaultdict
-from datetime import UTC, datetime
-from email.message import EmailMessage
-from email.utils import formataddr
+from datetime import UTC, datetime, timedelta
 from html import escape
-from pathlib import Path
 from typing import Any
 from urllib.parse import quote_plus
 from zoneinfo import ZoneInfo
 
+from src.mailer import read_rows
+
 SENDER_NAME = "NSW Pharmacy Alerts"
-PREVIEW = Path("change_email_preview.html")
 LOG_TAB = "Email log"
 LOG_COLUMNS = ["sent_at", "covers_to", "stores", "subject"]
 
@@ -206,7 +194,8 @@ def _card(s: dict[str, Any]) -> str:
             f'<table style="font-size:14px;border-collapse:collapse">{"".join(lines)}</table></div>')
 
 
-def build_email(changes: list[Row], current: list[Row], sheet_url: str, today: str) -> tuple[str, str, int]:
+def build_email(changes: list[Row], current: list[Row], sheet_url: str, today: str,
+                warning: str = "") -> tuple[str, str, int]:
     """(subject, html, number of stores)."""
     stores = group_stores(changes, current)
     counts = {k: sum(s["kind"] == k for s in stores) for k, _ in SECTIONS}
@@ -215,6 +204,8 @@ def build_email(changes: list[Row], current: list[Row], sheet_url: str, today: s
     summary = ", ".join(bits) or "no changes"
     parts = ['<h2 style="margin:0 0 4px">NSW pharmacy register changes</h2>'
              f'<p style="color:#666;margin:0 0 16px">{today}: {summary}</p>']
+    if warning:
+        parts.append(f'<p style="background:#fdecea;padding:10px">{escape(warning)}</p>')
     for kind, heading in SECTIONS:
         if counts[kind]:
             parts.append(f'<h3 style="border-bottom:1px solid #ccc">{heading} ({counts[kind]})</h3>')
@@ -222,11 +213,11 @@ def build_email(changes: list[Row], current: list[Row], sheet_url: str, today: s
     if any(rows for s in stores for rows in s.get("also", {}).values()):
         parts.append('<p style="color:#666;font-size:12px">"Same name also at" matches on name only, '
                      "so it can include a different person with the same name.</p>")
-    if not stores:
+    if not stores and not warning:
         parts.append("<p>No meaningful changes in the latest check.</p>")
     parts.append(f'<p><a href="{escape(sheet_url)}">Open the sheet</a></p>')
     html = f'<div style="font-family:Arial,sans-serif;font-size:14px;max-width:700px">{"".join(parts)}</div>'
-    return f"NSW pharmacy changes {today}: {summary}", html, len(stores)
+    return f"NSW pharmacy changes {today}: {'CHECK INCOMPLETE, ' if warning else ''}{summary}", html, len(stores)
 
 
 def pending_changes(changes: list[Row], covered: str) -> list[Row]:
@@ -237,74 +228,26 @@ def pending_changes(changes: list[Row], covered: str) -> list[Row]:
     return [c for c in changes if c.get("detected_at", "") > covered]
 
 
-def recipients() -> list[str]:
-    """EMAIL_TO holds one or more addresses separated by commas, semicolons or new lines."""
-    found = [a.strip() for a in re.split(r"[,;\n]", os.environ.get("EMAIL_TO", "")) if a.strip()]
-    return list(dict.fromkeys(found))
-
-
-def send(subject: str, html: str) -> None:
-    """Send through Gmail with an app password (not the account's real password)."""
-    sender, to = os.environ["GMAIL_ADDRESS"].strip(), recipients()
-    msg = EmailMessage()
-    msg["Subject"], msg["From"], msg["To"] = subject, formataddr((SENDER_NAME, sender)), ", ".join(to)
-    msg.set_content("This alert needs an email app that can show HTML.")
-    msg.add_alternative(html, subtype="html")
-    password = "".join(os.environ["GMAIL_APP_PASSWORD"].split())   # Google shows it with spaces
+def scrape_warning(last_run: Row, now: datetime) -> str:
+    """Say so if the latest scrape failed, so it is never mistaken for a quiet day."""
     try:
-        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
-            smtp.login(sender, password)
-            refused = smtp.send_message(msg)
-    except (smtplib.SMTPException, OSError) as e:
-        # Only the error type: the full message can contain email addresses.
-        hint = " (check GMAIL_ADDRESS and GMAIL_APP_PASSWORD)" if isinstance(e, smtplib.SMTPAuthenticationError) else ""
-        raise SystemExit(f"Email NOT sent: {type(e).__name__}{hint}") from None
-    if refused:
-        print(f"WARNING: {len(refused)} of {len(to)} recipients were refused")
+        age = now - datetime.strptime(last_run.get("finished_at", ""), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=UTC)
+    except ValueError:
+        age = timedelta(days=99)
+    if last_run.get("status") != "success" or age > timedelta(hours=20):
+        return ("The latest scrape did not finish in time, so changes may be missing. "
+                "They will be in a later email.")
+    return ""
 
 
-def configured() -> bool:
-    return bool(os.environ.get("GMAIL_ADDRESS") and os.environ.get("GMAIL_APP_PASSWORD") and recipients())
-
-
-def _rows(book: Any, tab: str) -> list[Row]:
-    import gspread
-    try:
-        values = book.worksheet(tab).get_all_values()
-    except gspread.WorksheetNotFound:
-        return []
-    return [dict(zip(values[0], v, strict=False)) for v in values[1:] if any(v)] if values else []
-
-
-def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--preview", action="store_true")
-    args = ap.parse_args()
-
-    from src.sheets import _ensure_tab, open_sheet
-    sheet_id = os.environ.get("SHEET_ID", "").strip().strip("\ufeff")
-    if not sheet_id:
-        from src.main import DEFAULT_SHEET_ID as sheet_id
-    book = open_sheet(sheet_id,
-                      os.environ.get("GOOGLE_SERVICE_ACCOUNT_JSON"))
-    covered = max((r.get("covers_to", "") for r in _rows(book, LOG_TAB)), default="")
-    pending = pending_changes(_rows(book, "Changes"), covered)
-    now = datetime.now(UTC)
+def prepare(book: Any, now: datetime) -> tuple[str, str, list[str]]:
+    """(subject, html, "Email log" row to add once it is sent)."""
+    covered = max((r.get("covers_to", "") for r in read_rows(book, LOG_TAB)), default="")
+    pending = pending_changes(read_rows(book, "Changes"), covered)
+    runs = read_rows(book, "Runs")
     subject, html, count = build_email(
-        pending, _rows(book, "Current"), f"https://docs.google.com/spreadsheets/d/{book.id}",
-        datetime.now(ZoneInfo("Australia/Sydney")).strftime("%d/%m/%Y"))
-    PREVIEW.write_text(f"<meta charset='utf-8'><title>{escape(subject)}</title>{html}", encoding="utf-8")
-    print(subject)
-    if args.preview or not configured():
-        print("Preview only, nothing sent")
-        return
-    send(subject, html)
-    _ensure_tab(book, LOG_TAB, LOG_COLUMNS).append_row(
-        [now.strftime("%Y-%m-%dT%H:%M:%SZ"),
-         max((c["detected_at"] for c in pending), default=covered), str(count), subject],
-        value_input_option="RAW")
-    print("Email sent")
-
-
-if __name__ == "__main__":
-    main()
+        pending, read_rows(book, "Current"), f"https://docs.google.com/spreadsheets/d/{book.id}",
+        now.astimezone(ZoneInfo("Australia/Sydney")).strftime("%d/%m/%Y"),
+        scrape_warning(runs[-1] if runs else {}, now))
+    return subject, html, [now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                           max((c["detected_at"] for c in pending), default=covered), str(count), subject]

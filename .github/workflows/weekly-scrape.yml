@@ -2,10 +2,10 @@ name: Daily NSW Pharmacy Scrape
 
 on:
   schedule:
-    # Daily, 15:00 UTC = 01:00 Sydney (02:00 in daylight saving). GitHub often starts late.
-    # Each run re-checks ownership for ~800 of ~2,040 pharmacies, so all are covered
-    # about every 3 days.
-    - cron: '0 15 * * *'
+    # Daily, evening Sydney time. GitHub has started this 4-7 hours late and a run takes ~5
+    # hours, so this is early enough to finish before send-emails.yml sends at 9:00.
+    # Each run re-checks ownership for ~800 of ~2,040 pharmacies (all in about 3 days).
+    - cron: '17 8 * * *'
   workflow_dispatch:
 
 # Opt into Node.js 24 for JS actions ahead of GitHub's forced migration (2026-06-16).
@@ -66,15 +66,6 @@ jobs:
           SHEET_ID: ${{ secrets.SHEET_ID }}
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
         run: python -m src.main
-      # Sends nothing until the Gmail and EMAIL_TO secrets exist. A failure here
-      # turns the run red but never affects the scrape, which is already in the sheet.
-      - name: Email register changes
-        env:
-          SHEET_ID: ${{ secrets.SHEET_ID }}
-          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
-          EMAIL_TO: ${{ secrets.EMAIL_TO }}
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-        run: python -m src.change_email
       - name: Cache snapshot
         if: always()
         uses: actions/cache/save@v4

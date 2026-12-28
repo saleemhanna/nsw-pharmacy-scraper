@@ -1,4 +1,5 @@
-from src.change_email import au_date, build_email, compare_names, group_stores, pending_changes, recipients
+from src.change_email import au_date, build_email, compare_names, group_stores, pending_changes
+from src.mailer import recipients
 
 
 def ch(reg, field, old, new, kind="modified", at="2026-12-27T19:31:29Z"):
