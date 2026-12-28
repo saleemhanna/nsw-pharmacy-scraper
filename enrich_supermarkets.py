@@ -79,7 +79,7 @@ def nearest_address(lat, lng, radius_deg=0.0015):
     url = ADDRPT_URL + "?" + urllib.parse.urlencode(params)
     for attempt in range(3):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "PharmaSite/1.0 (info@ch-legal.com.au)"})
+            req = urllib.request.Request(url, headers={"User-Agent": "PharmaSite/1.0"})
             with urllib.request.urlopen(req, timeout=40) as r:
                 feats = json.load(r).get("features", [])
             break

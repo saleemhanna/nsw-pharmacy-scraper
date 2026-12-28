@@ -63,7 +63,7 @@ def fetch() -> dict:
         try:
             req = urllib.request.Request(
                 url, data=payload,
-                headers={"User-Agent": "PharmaSite/1.0 (NSW pharmacy locator; info@ch-legal.com.au)"},
+                headers={"User-Agent": "PharmaSite/1.0 (NSW pharmacy locator)"},
             )
             with urllib.request.urlopen(req, timeout=300) as r:
                 return json.load(r)

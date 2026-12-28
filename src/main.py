@@ -90,7 +90,7 @@ def _geocode(client: httpx.Client, address: str) -> tuple[float, float]:
     params = {"q": address, "format": "json", "countrycodes": "au", "limit": 1}
     try:
         r = client.get(NOMINATIM_URL, params=params, headers={
-            "User-Agent": "nsw-pharmacy-scraper/0.2 (contact: info@ch-legal.com.au)"
+            "User-Agent": "nsw-pharmacy-scraper/0.2"
         })
         r.raise_for_status()
         results = r.json()

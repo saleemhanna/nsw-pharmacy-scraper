@@ -29,7 +29,7 @@ NSW_ADDR_URL = (
     "NSW_Geocoded_Addressing_Theme/MapServer/1/query"
 )
 NOMINATIM_URL = "https://nominatim.openstreetmap.org/search"
-UA = "PharmacyMap/1.0 (NSW pharmacy locator; info@ch-legal.com.au)"
+UA = "PharmacyMap/1.0 (NSW pharmacy locator)"
 
 # Fields generate_map.py reads from each record.
 MAP_FIELDS = [

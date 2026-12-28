@@ -52,7 +52,7 @@ def fetch_overpass() -> list[dict[str, Any]]:
     existing medical_centres.json rather than overwrite it with nothing. Uses
     httpx (certifi trust store) — urllib fails TLS on some NSW/OSM hosts here.
     """
-    headers = {"User-Agent": "PharmaSite/1.0 (NSW medical-centre locator; info@ch-legal.com.au)"}
+    headers = {"User-Agent": "PharmaSite/1.0 (NSW medical-centre locator)"}
     for url in ENDPOINTS:
         try:
             with httpx.Client(timeout=300) as client:

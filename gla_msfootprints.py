@@ -28,7 +28,7 @@ POI = Path("poi_data.json")
 LINKS = "https://minedbuildings.z5.web.core.windows.net/global-buildings/dataset-links.csv"
 CACHE = Path(os.environ.get("POI_CACHE_DIR") or os.environ.get("TEMP", ".")) / "msf_cache"
 CACHE.mkdir(parents=True, exist_ok=True)
-UA = {"User-Agent": "PharmaSite/1.0 (NSW supermarket footprints; info@ch-legal.com.au)"}
+UA = {"User-Agent": "PharmaSite/1.0 (NSW supermarket footprints)"}
 Z = 9
 NEAR_M = 60          # if no building contains the (possibly offset) store node, nearest within this
 

@@ -66,7 +66,7 @@ def overpass(query: str, timeout: int = 200) -> dict:
         try:
             req = urllib.request.Request(
                 url, data=payload,
-                headers={"User-Agent": "PharmaSite/1.0 (NSW supermarket footprints; info@ch-legal.com.au)"},
+                headers={"User-Agent": "PharmaSite/1.0 (NSW supermarket footprints)"},
             )
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return json.load(r)
