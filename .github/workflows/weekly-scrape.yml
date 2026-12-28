@@ -62,14 +62,14 @@ jobs:
           SHEET_ID: ${{ secrets.SHEET_ID }}
           GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
         run: python -m src.main
-      # Sends nothing until the RESEND_API_KEY and EMAIL_TO secrets exist. A failure here
+      # Sends nothing until the Gmail and EMAIL_TO secrets exist. A failure here
       # turns the run red but never affects the scrape, which is already in the sheet.
       - name: Email register changes
         env:
           SHEET_ID: ${{ secrets.SHEET_ID }}
-          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
-          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python -m src.change_email
       - name: Cache snapshot
         if: always()

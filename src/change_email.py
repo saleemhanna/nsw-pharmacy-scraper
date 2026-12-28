@@ -1,27 +1,27 @@
 """Email the pharmacy register changes that have not been emailed yet, one entry per store.
 
-    python -m src.change_email            # send (needs RESEND_API_KEY and EMAIL_TO)
+    python -m src.change_email            # send (needs GMAIL_ADDRESS, GMAIL_APP_PASSWORD, EMAIL_TO)
     python -m src.change_email --preview  # only write change_email_preview.html
 
 Reads the "Changes" and "Current" tabs, so it runs after the scraper. Without
-RESEND_API_KEY it sends nothing and marks nothing as sent.
+those it sends nothing and marks nothing as sent.
 """
 from __future__ import annotations
 
 import argparse
-import hashlib
 import os
 import re
+import smtplib
 from collections import defaultdict
 from datetime import UTC, datetime
+from email.message import EmailMessage
+from email.utils import formataddr
 from html import escape
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote_plus
 
-import httpx
-
-SENDER = os.environ.get("EMAIL_FROM") or "NSW Pharmacy Alerts <onboarding@resend.dev>"
+SENDER_NAME = "NSW Pharmacy Alerts"
 PREVIEW = Path("change_email_preview.html")
 LOG_TAB = "Email log"
 LOG_COLUMNS = ["sent_at", "covers_to", "stores", "subject"]
@@ -237,18 +237,27 @@ def recipients() -> list[str]:
 
 
 def send(subject: str, html: str) -> None:
-    r = httpx.post(
-        "https://api.resend.com/emails", timeout=30,
-        headers={"Authorization": f"Bearer {os.environ['RESEND_API_KEY'].strip()}",
-                 "Idempotency-Key": hashlib.sha256((subject + html).encode()).hexdigest()},
-        json={"from": SENDER, "to": recipients(), "subject": subject, "html": html})
-    if r.is_error:
-        # Public logs: the full message can repeat the recipient's address.
-        try:
-            name = r.json().get("name", "")
-        except ValueError:
-            name = ""
-        raise SystemExit(f"Email NOT sent: HTTP {r.status_code} {name}")
+    """Send through Gmail with an app password (not the account's real password)."""
+    sender, to = os.environ["GMAIL_ADDRESS"].strip(), recipients()
+    msg = EmailMessage()
+    msg["Subject"], msg["From"], msg["To"] = subject, formataddr((SENDER_NAME, sender)), ", ".join(to)
+    msg.set_content("This alert needs an email app that can show HTML.")
+    msg.add_alternative(html, subtype="html")
+    password = "".join(os.environ["GMAIL_APP_PASSWORD"].split())   # Google shows it with spaces
+    try:
+        with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as smtp:
+            smtp.login(sender, password)
+            refused = smtp.send_message(msg)
+    except (smtplib.SMTPException, OSError) as e:
+        # Only the error type: the full message can contain email addresses.
+        hint = " (check GMAIL_ADDRESS and GMAIL_APP_PASSWORD)" if isinstance(e, smtplib.SMTPAuthenticationError) else ""
+        raise SystemExit(f"Email NOT sent: {type(e).__name__}{hint}") from None
+    if refused:
+        print(f"WARNING: {len(refused)} of {len(to)} recipients were refused")
+
+
+def configured() -> bool:
+    return bool(os.environ.get("GMAIL_ADDRESS") and os.environ.get("GMAIL_APP_PASSWORD") and recipients())
 
 
 def _rows(book: Any, tab: str) -> list[Row]:
@@ -279,7 +288,7 @@ def main() -> None:
         now.strftime("%d %b %Y"))
     PREVIEW.write_text(f"<meta charset='utf-8'><title>{escape(subject)}</title>{html}", encoding="utf-8")
     print(subject)
-    if args.preview or not (os.environ.get("RESEND_API_KEY") and recipients()):
+    if args.preview or not configured():
         print("Preview only, nothing sent")
         return
     send(subject, html)
