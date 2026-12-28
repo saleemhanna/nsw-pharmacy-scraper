@@ -20,6 +20,7 @@ from html import escape
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote_plus
+from zoneinfo import ZoneInfo
 
 SENDER_NAME = "NSW Pharmacy Alerts"
 PREVIEW = Path("change_email_preview.html")
@@ -48,6 +49,12 @@ Row = dict[str, str]
 def norm(text: str) -> str:
     """Ignore case, punctuation and spacing: "KANWAL" == "Kanwal"."""
     return re.sub(r"[^a-z0-9]+", " ", (text or "").lower()).strip()
+
+
+def au_date(iso: str) -> str:
+    """2026-12-21 (with or without a time) -> 21/12/2026; anything else unchanged."""
+    m = re.match(r"(\d{4})-(\d{2})-(\d{2})", iso or "")
+    return f"{m[3]}/{m[2]}/{m[1]}" if m else (iso or "")
 
 
 def names(value: str) -> list[str]:
@@ -174,7 +181,7 @@ def _card(s: dict[str, Any]) -> str:
             lines.append(_line(label, "<br>".join(bits)))
         start = f.get("start_date", {}).get("new") or row.get("start_date", "")
         if start:
-            lines.append(_line("Ownership start date", escape(start)))
+            lines.append(_line("Ownership start date", escape(au_date(start))))
         for person, rows in s.get("also", {}).items():
             if rows:
                 shown = "<br>".join(
@@ -285,7 +292,7 @@ def main() -> None:
     now = datetime.now(UTC)
     subject, html, count = build_email(
         pending, _rows(book, "Current"), f"https://docs.google.com/spreadsheets/d/{book.id}",
-        now.strftime("%d %b %Y"))
+        datetime.now(ZoneInfo("Australia/Sydney")).strftime("%d/%m/%Y"))
     PREVIEW.write_text(f"<meta charset='utf-8'><title>{escape(subject)}</title>{html}", encoding="utf-8")
     print(subject)
     if args.preview or not configured():

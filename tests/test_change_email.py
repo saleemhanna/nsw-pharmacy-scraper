@@ -1,4 +1,4 @@
-from src.change_email import build_email, compare_names, group_stores, pending_changes, recipients
+from src.change_email import au_date, build_email, compare_names, group_stores, pending_changes, recipients
 
 
 def ch(reg, field, old, new, kind="modified", at="2026-12-27T19:31:29Z"):
@@ -55,3 +55,9 @@ def test_first_email_covers_latest_batch_only():
 def test_several_recipients(monkeypatch):
     monkeypatch.setenv("EMAIL_TO", "a@example.com, b@example.com;\nc@example.com,")
     assert recipients() == ["a@example.com", "b@example.com", "c@example.com"]
+
+
+def test_australian_dates():
+    assert au_date("2026-12-24") == "24/12/2026" and au_date("") == ""
+    _, html, _ = build_email([ch("A", "owners", "Old", "New")], [row("A", "P", "New")], "u", "28/12/2026")
+    assert "24/12/2026" in html and "2026-12-24" not in html
