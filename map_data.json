@@ -80,8 +80,8 @@
     "financial_interests": "Silvana Yammine",
     "start_date": "2015-10-14",
     "registration_number": "PC0004731",
-    "latitude": -33.855867599999996,
-    "longitude": 151.1307507
+    "latitude": -33.8558881,
+    "longitude": 151.1309287
   },
   {
     "trading_name": "Aberdeen Pharmacy",
@@ -192,8 +192,8 @@
     "financial_interests": "",
     "start_date": "2011-02-09",
     "registration_number": "PC0017631",
-    "latitude": -33.9353376,
-    "longitude": 151.1796118
+    "latitude": -33.9378395,
+    "longitude": 151.1655468
   },
   {
     "trading_name": "Albion Park Pharmacy 777",
@@ -254,13 +254,13 @@
   {
     "trading_name": "Alfords Point Pharmacy",
     "licensee": "Alfords Point Pharmacy",
-    "premises_details": "Shop 1 64 Coachwood Crescent ALFORDS POINT NSW 2234 (Business)",
+    "premises_details": "Shop 1 62-64 Coachwood Crescent ALFORDS POINT NSW 2234 (Business)",
     "address": "Shop 1 62-64 Coachwood Crescent ALFORDS POINT NSW 2234",
     "suburb": "ALFORDS POINT",
     "postcode": "2234",
-    "owners": "Edward Joseph Kasparian | Raef Karas",
+    "owners": "Raef Karas",
     "financial_interests": "",
-    "start_date": "1900-01-01",
+    "start_date": "2026-09-08",
     "registration_number": "PC0025459",
     "latitude": -33.9933421,
     "longitude": 151.024406
@@ -385,8 +385,8 @@
     "suburb": "AUBURN",
     "postcode": "2144",
     "owners": "ACP Pharmacy Pty Ltd | Auburn Pharm Pty Ltd | LHBK Pty Ltd | NY01 Pty Ltd",
-    "financial_interests": "Hoang Bao Kim Le | Kok Wah Ng | Julie Anh Thu Tram | Dat Thanh Le",
-    "start_date": "2025-10-01",
+    "financial_interests": "Hoang Bao Kim Le | Kok Wah Ng | Julie Anh Thu Tram | Dat Thanh Le | Kok Weng Ng",
+    "start_date": "2026-12-24",
     "registration_number": "PC0026287",
     "latitude": -33.849853599999996,
     "longitude": 151.0314872
@@ -436,7 +436,7 @@
   {
     "trading_name": "Amcal Marulan",
     "licensee": "Amcal Marulan",
-    "premises_details": "Shop 6, 69-73 George Street, Marulan NSW 2579 (Business)",
+    "premises_details": "Shops 5 & 6, 69-73 George Street Marulan NSW 2579 (Business)",
     "address": "Shops 5 & 6, 69-73 George Street Marulan NSW 2579",
     "suburb": "Marulan",
     "postcode": "2579",
@@ -444,8 +444,8 @@
     "financial_interests": "Inderpal Singh Pawar | Joe El-Azzi | Shabab Rawshan Hasan",
     "start_date": "2023-12-07",
     "registration_number": "PC0028438",
-    "latitude": -34.7122757,
-    "longitude": 150.0063776
+    "latitude": -34.7120807,
+    "longitude": 150.0066611
   },
   {
     "trading_name": "Amcal Maryland",
@@ -472,8 +472,8 @@
     "financial_interests": "",
     "start_date": "2000-06-14",
     "registration_number": "PC0000037",
-    "latitude": -31.081026699999995,
-    "longitude": 152.84199669999998
+    "latitude": -31.08006901,
+    "longitude": 152.8400874
   },
   {
     "trading_name": "Amcal Pharmacy Potts Point",
@@ -486,8 +486,8 @@
     "financial_interests": "",
     "start_date": "2018-04-17",
     "registration_number": "PC0027124",
-    "latitude": -33.8752536,
-    "longitude": 151.22247160000003
+    "latitude": -33.8705448,
+    "longitude": 151.225131
   },
   {
     "trading_name": "Amcal Pharmacy Tamworth",
@@ -502,6 +502,20 @@
     "registration_number": "PC0022257",
     "latitude": -31.090474099999994,
     "longitude": 150.92984819999998
+  },
+  {
+    "trading_name": "Amcal Thornton",
+    "licensee": "Amcal Thornton",
+    "premises_details": "Suite 5 2 Poynton Place THORNTON NSW 2322 (Business)",
+    "address": "Suite 5 2 Poynton Place THORNTON NSW 2322",
+    "suburb": "THORNTON",
+    "postcode": "2322",
+    "owners": "SPOTTOPHARM PTY LTD",
+    "financial_interests": "Stephen Boyle | Andrew McGrath | Georgia Clare Smith",
+    "start_date": "2025-11-24",
+    "registration_number": "PC0030447",
+    "latitude": -32.7939873,
+    "longitude": 151.6389901
   },
   {
     "trading_name": "Amer's Pharmacy Bondi Junction",
@@ -716,7 +730,7 @@
   {
     "trading_name": "Astley Pharmacy & Mobility",
     "licensee": "Astley Pharmacy & Mobility",
-    "premises_details": "Shops 1 & 2  368 Pennant Hills Road PENNANT HILLS NSW 2120 (Business)",
+    "premises_details": "Shops 1 & 2  \r\n366-368 Pennant Hills Road PENNANT HILLS NSW 2120 (Business)",
     "address": "Shops 1 & 2  \r\n366-368 Pennant Hills Road PENNANT HILLS NSW 2120",
     "suburb": "PENNANT HILLS",
     "postcode": "2120",
@@ -728,8 +742,8 @@
     "longitude": 151.0703077
   },
   {
-    "trading_name": "Astrid Byron Bay",
-    "licensee": "Astrid Byron Bay",
+    "trading_name": "Astrid Dispensary Byron Bay",
+    "licensee": "Astrid Dispensary Byron Bay",
     "premises_details": "Suites 57-58 Building C5, Habitat 1 Porter Street Byron Bay NSW 2481 (Business)",
     "address": "Suites 57-58 Building C5, Habitat 1 Porter Street Byron Bay NSW 2481",
     "suburb": "Byron Bay",
@@ -794,8 +808,8 @@
     "financial_interests": "Raghda Mahmood Falih Falih",
     "start_date": "2020-09-01",
     "registration_number": "PC0025171",
-    "latitude": -33.874786799999995,
-    "longitude": 151.1065006
+    "latitude": -33.8745651,
+    "longitude": 151.1059151
   },
   {
     "trading_name": "Aussie Chemist Chatswood",
@@ -808,8 +822,8 @@
     "financial_interests": "Ran Liu",
     "start_date": "2024-05-17",
     "registration_number": "PC0010042",
-    "latitude": -33.7922902,
-    "longitude": 151.19520730000002
+    "latitude": -33.7970008,
+    "longitude": 151.1842009
   },
   {
     "trading_name": "Aussie Pharmacy Corrimal",
@@ -910,6 +924,20 @@
     "longitude": 151.7805335
   },
   {
+    "trading_name": "Balgowlah Discount Drug Store",
+    "licensee": "Balgowlah Discount Drug Store",
+    "premises_details": "352 Sydney Road BALGOWLAH NSW 2093 (Business)",
+    "address": "352 Sydney Road BALGOWLAH NSW 2093",
+    "suburb": "BALGOWLAH",
+    "postcode": "2093",
+    "owners": "Balgowlah Compounding Pharmacy Pty Ltd",
+    "financial_interests": "Bhuta Pharmacy Pty Ltd ATF D Bhuta Family Trust | Darshan Tushar Bhuta",
+    "start_date": "2024-09-26",
+    "registration_number": "PC0009718",
+    "latitude": -33.7941685,
+    "longitude": 151.264408
+  },
+  {
     "trading_name": "Balgowlah Heights Pharmacy",
     "licensee": "Balgowlah Heights Pharmacy",
     "premises_details": "67 New Street BALGOWLAH HEIGHTS NSW 2093 (Business)",
@@ -926,13 +954,13 @@
   {
     "trading_name": "Balgowlah Pharmacy",
     "licensee": "Balgowlah Pharmacy",
-    "premises_details": "361 Sydney Road BALGOWLAH NSW 2093 (Business)",
+    "premises_details": "Ground Floor and Underground Floor\r\n361 Sydney Road BALGOWLAH NSW 2093 (Business)",
     "address": "Ground Floor and Underground Floor\r\n361 Sydney Road BALGOWLAH NSW 2093",
     "suburb": "BALGOWLAH",
     "postcode": "2093",
-    "owners": "Enleen Tang",
-    "financial_interests": "",
-    "start_date": "1991-04-23",
+    "owners": "Bal Pharm Pty Ltd",
+    "financial_interests": "Kon Chhay Koy",
+    "start_date": "2026-08-20",
     "registration_number": "PC0010766",
     "latitude": -33.7945683,
     "longitude": 151.26512130000003
@@ -962,8 +990,22 @@
     "financial_interests": "Bridgette Elizabeth Whyte | Steven Geoffrey Julius",
     "start_date": "2023-03-31",
     "registration_number": "PC0026935",
-    "latitude": -28.858500600000003,
-    "longitude": 153.5620083
+    "latitude": -28.8588454,
+    "longitude": 153.5631002
+  },
+  {
+    "trading_name": "Ballina Pharmacy",
+    "licensee": "Ballina Pharmacy",
+    "premises_details": "102-110 River Street BALLINA NSW 2478 (Business)",
+    "address": "102-110 River Street BALLINA NSW 2478",
+    "suburb": "BALLINA",
+    "postcode": "2478",
+    "owners": "Mr Chemist Ballina Pty Ltd",
+    "financial_interests": "Thi Kim Thoa Nguyen | Thuy Quyen Nguyen | Kaven Phung",
+    "start_date": "2026-12-11",
+    "registration_number": "PC0014041",
+    "latitude": -28.870898999999998,
+    "longitude": 153.56079499999998
   },
   {
     "trading_name": "Balmain Community Pharmacy",
@@ -1014,9 +1056,9 @@
     "address": "23 Byron Street BANGALOW NSW 2479",
     "suburb": "BANGALOW",
     "postcode": "2479",
-    "owners": "Angela Wertheim",
-    "financial_interests": "",
-    "start_date": "2010-11-10",
+    "owners": "Bangalow Apothecary Pty Ltd",
+    "financial_interests": "Wesley Aaron Meyer | Jacqueline Louise Meyer",
+    "start_date": "2026-07-10",
     "registration_number": "PC0004768",
     "latitude": -28.686303299999995,
     "longitude": 153.5242474
@@ -1098,7 +1140,7 @@
     "address": "Suite 1 67-71 Rickard Road BANKSTOWN NSW 2200",
     "suburb": "BANKSTOWN",
     "postcode": "2200",
-    "owners": "Hong Pharmacy Pty Ltd",
+    "owners": "Hong Pharmacy Pty Ltd ",
     "financial_interests": "Ying-Ying Annie Hong",
     "start_date": "2026-02-02",
     "registration_number": "PC0024640",
@@ -1116,8 +1158,8 @@
     "financial_interests": "Lisa Lee",
     "start_date": "2016-07-04",
     "registration_number": "PC0030292",
-    "latitude": -33.864804899999996,
-    "longitude": 151.2018611
+    "latitude": -33.8646579,
+    "longitude": 151.2018893
   },
   {
     "trading_name": "Bardwell Park Pharmacy",
@@ -1312,8 +1354,8 @@
     "financial_interests": "Shariff Kotb",
     "start_date": "2022-10-14",
     "registration_number": "PC0015271",
-    "latitude": -33.7302517,
-    "longitude": 150.9712011
+    "latitude": -33.7588956,
+    "longitude": 150.9915559
   },
   {
     "trading_name": "Bawley Point Pharmacy",
@@ -1542,16 +1584,16 @@
   {
     "trading_name": "Berkeley Vale Pharmacy",
     "licensee": "Berkeley Vale Pharmacy",
-    "premises_details": "252 Lakedge Avenue BERKELEY VALE NSW 2261 (Business)",
+    "premises_details": "Shop 3, 252 Lakedge Avenue BERKELEY VALE NSW 2261 (Business)",
     "address": "Shop 3, 252 Lakedge Avenue BERKELEY VALE NSW 2261",
     "suburb": "BERKELEY VALE",
     "postcode": "2261",
-    "owners": "Linas Lakedge Pharmacy Pty Ltd",
-    "financial_interests": "Carmelina Taddeo",
-    "start_date": "2020-12-18",
+    "owners": "RETLAW PHARMA PTY LTD",
+    "financial_interests": "Lachlan John Walter",
+    "start_date": "2026-10-15",
     "registration_number": "PC0002906",
-    "latitude": -33.3396579,
-    "longitude": 151.4375748
+    "latitude": -33.3395775,
+    "longitude": 151.4375341
   },
   {
     "trading_name": "Berkeley Village Pharmacy",
@@ -1687,7 +1729,7 @@
     "suburb": "SEVEN HILLS",
     "postcode": "2147",
     "owners": "Seven Hills MC Pharmacy Pty Ltd",
-    "financial_interests": "Mikhail Ali Messaiah Faniad | Nathan Hong Lien Lam",
+    "financial_interests": "Mikhail Ali Messaiah Faniad",
     "start_date": "2021-11-29",
     "registration_number": "PC0018539",
     "latitude": -33.775193,
@@ -1704,8 +1746,8 @@
     "financial_interests": "Ahmed Mohamed Abdel Hafiz Osman",
     "start_date": "2016-09-14",
     "registration_number": "PC0011307",
-    "latitude": -33.9513965,
-    "longitude": 151.0831497
+    "latitude": -33.9516283,
+    "longitude": 151.0829349
   },
   {
     "trading_name": "Beverly Hills Pharmacy",
@@ -1746,8 +1788,8 @@
     "financial_interests": "Kieran Patrick Bradfield",
     "start_date": "2018-05-18",
     "registration_number": "PC0029077",
-    "latitude": -28.215408,
-    "longitude": 153.485276
+    "latitude": -28.2154351,
+    "longitude": 153.4852023
   },
   {
     "trading_name": "Bill Warner Chemist",
@@ -1914,8 +1956,8 @@
     "financial_interests": "",
     "start_date": "2006-05-10",
     "registration_number": "PC0007401",
-    "latitude": -33.801148999999995,
-    "longitude": 151.1308499
+    "latitude": -33.8010803,
+    "longitude": 151.1307565
   },
   {
     "trading_name": "Bloomers Pharmacy",
@@ -1966,9 +2008,9 @@
     "address": "74 Pacific Highway WYONG NSW 2259",
     "suburb": "WYONG",
     "postcode": "2259",
-    "owners": "M Dawson Pharmacy Management Pty Ltd | Campbell Pharmacy (Wyong) Pty Ltd | Matthew Dan",
-    "financial_interests": "Mitchell David Dawson | Adam Benjamin Campbell",
-    "start_date": "2024-03-13",
+    "owners": "M DAWSON PHARMACY MANAGEMENT PTY. LTD.",
+    "financial_interests": "Mitchell David Dawson",
+    "start_date": "2026-09-10",
     "registration_number": "PC0007634",
     "latitude": -33.2852885,
     "longitude": 151.42455429999998
@@ -2040,8 +2082,8 @@
     "financial_interests": "Nathan Phillip Wood",
     "start_date": "2019-11-22",
     "registration_number": "PC0018093",
-    "latitude": -33.416367,
-    "longitude": 149.5824077
+    "latitude": -33.4182947,
+    "longitude": 149.5828516
   },
   {
     "trading_name": "Blooms The Chemist Bathurst Chase",
@@ -2180,8 +2222,8 @@
     "financial_interests": "Robert John Barber | Raymond Phong The Diep | Kane Daniel Henson | Linda Jayne Christensen",
     "start_date": "2017-04-12",
     "registration_number": "PC0018468",
-    "latitude": -34.4948403,
-    "longitude": 150.7941426
+    "latitude": -34.4948662,
+    "longitude": 150.7942406
   },
   {
     "trading_name": "Blooms the Chemist Dubbo",
@@ -2232,9 +2274,9 @@
     "address": "Shops 12, 13, 14 & 15 Figtree Grove, 19 Princes Highway Figtree NSW 2525",
     "suburb": "Figtree",
     "postcode": "2525",
-    "owners": "C. Hill Pharmacy Services Pty Ltd | LPZ Figtree Trading Pty Ltd | Michael Brendon Perkins",
+    "owners": "C.HILL PHARMACY SERVICES PTY LTD | LPZ FIGTREE TRADING PTY LTD",
     "financial_interests": "Linda Loi | Christopher David Hill",
-    "start_date": "2020-10-29",
+    "start_date": "2026-10-16",
     "registration_number": "PC0006404",
     "latitude": -34.4366153,
     "longitude": 150.8632982
@@ -2288,9 +2330,9 @@
     "address": "220 Auburn Street GOULBURN NSW 2580",
     "suburb": "GOULBURN",
     "postcode": "2580",
-    "owners": "Chain Health Services Pty Ltd | Athea Pharmacy (Goulburn) Pty Ltd",
-    "financial_interests": "Shann Renn Chain | Annemarie Athea",
-    "start_date": "2025-06-23",
+    "owners": "ATHEA PHARMACY (GOULBURN) PTY LTD",
+    "financial_interests": "Annemarie Athea",
+    "start_date": "2026-06-29",
     "registration_number": "PC0011156",
     "latitude": -34.7537928,
     "longitude": 149.7189808
@@ -2302,9 +2344,9 @@
     "address": "Shop 15C, Goulburn Marketplace Cnr Verner Street & Sloane Streets GOULBURN NSW 2580",
     "suburb": "GOULBURN",
     "postcode": "2580",
-    "owners": "Chain Health Services Pty Ltd | Athea Pharmacy (Goulburn Marketplace) Pty Ltd",
-    "financial_interests": "Shann Renn Chain | Annemarie Athea",
-    "start_date": "2025-06-23",
+    "owners": "ATHEA PHARMACY (GOULBURN MARKETPLACE) PTY LTD",
+    "financial_interests": "Annemarie Athea",
+    "start_date": "2026-06-29",
     "registration_number": "PC0003761",
     "latitude": -34.7580652,
     "longitude": 149.7175296
@@ -2316,9 +2358,9 @@
     "address": "304-308 Auburn Street GOULBURN NSW 2580",
     "suburb": "GOULBURN",
     "postcode": "2580",
-    "owners": "Chain Health Services Pty Ltd | Athea Pharmacy (Goulburn) Pty Ltd",
-    "financial_interests": "Shann Renn Chain | Annemarie Athea",
-    "start_date": "2025-06-23",
+    "owners": "ATHEA PHARMACY (GOULBURN) PTY LTD",
+    "financial_interests": "Annemarie Athea",
+    "start_date": "2026-06-29",
     "registration_number": "PC0020441",
     "latitude": -34.7516472,
     "longitude": 149.7206374
@@ -2410,16 +2452,16 @@
   {
     "trading_name": "Blooms the Chemist Kingsford",
     "licensee": "Blooms the Chemist Kingsford",
-    "premises_details": "512-514 Anzac Parade KINGSFORD NSW 2032 (Business)",
-    "address": "512-514 Anzac Parade KINGSFORD NSW 2032",
-    "suburb": "KINGSFORD",
+    "premises_details": "412 & 414 Anzac Parade Kingsford NSW 2032 (Business)",
+    "address": "412 & 414 Anzac Parade Kingsford NSW 2032",
+    "suburb": "Kingsford",
     "postcode": "2032",
     "owners": "Wu Pharmacy (Kingsford) Pty Ltd | David Do",
     "financial_interests": "Eric Wu",
     "start_date": "2019-10-31",
     "registration_number": "PC0008506",
-    "latitude": -33.9233761,
-    "longitude": 151.22776829999998
+    "latitude": -33.920891,
+    "longitude": 151.227026
   },
   {
     "trading_name": "Blooms the Chemist Lismore",
@@ -2434,6 +2476,20 @@
     "registration_number": "PC0001776",
     "latitude": -28.819601300000002,
     "longitude": 153.28516399999998
+  },
+  {
+    "trading_name": "Blooms The Chemist Liverpool",
+    "licensee": "Blooms The Chemist Liverpool",
+    "premises_details": "Shop 2091, Westfield Liverpool, Macquarie Street Liverpool NSW 2170 (Business)",
+    "address": "Shop 2091, Westfield Liverpool, Macquarie Street Liverpool NSW 2170",
+    "suburb": "Liverpool",
+    "postcode": "2170",
+    "owners": "ALIINA PTY LTD",
+    "financial_interests": "Neelam Swastika Prasad",
+    "start_date": "2026-11-18",
+    "registration_number": "PC0692536",
+    "latitude": -33.921655,
+    "longitude": 150.923148
   },
   {
     "trading_name": "Blooms the Chemist Maitland",
@@ -2498,9 +2554,9 @@
     "address": "Shop 2089 Westfield  Miranda Fair MIRANDA NSW 2228",
     "suburb": "MIRANDA",
     "postcode": "2228",
-    "owners": "Paneras Miranda Pty Ltd | Eric Wu Pharmacy Pty Ltd | Renai Elizabeth Ross",
+    "owners": "Paneras Miranda Pty Ltd | Eric Wu Pharmacy Pty Ltd",
     "financial_interests": "Anthony Paneras | Eric Wu",
-    "start_date": "2016-11-09",
+    "start_date": "2026-06-24",
     "registration_number": "PC0004795",
     "latitude": -34.0355512,
     "longitude": 151.1006368
@@ -2726,8 +2782,8 @@
     "financial_interests": "Michael Lachlan Parnell | Luke Charles Owen",
     "start_date": "2024-12-09",
     "registration_number": "PC0003887",
-    "latitude": -32.7341432,
-    "longitude": 152.10872369999998
+    "latitude": -32.735986,
+    "longitude": 152.107093
   },
   {
     "trading_name": "Blooms The Chemist Salamander Bay Medical",
@@ -2764,12 +2820,12 @@
     "address": "37 First Avenue SAWTELL NSW 2452",
     "suburb": "SAWTELL",
     "postcode": "2452",
-    "owners": "Robert Leslie Van Wyk | Michael Brendon Perkins",
+    "owners": "Robert Leslie Van Wyk",
     "financial_interests": "",
-    "start_date": "2023-12-19",
+    "start_date": "2026-06-09",
     "registration_number": "PC0003234",
-    "latitude": -30.3689206,
-    "longitude": 153.10020509999998
+    "latitude": -30.3689409,
+    "longitude": 153.100101
   },
   {
     "trading_name": "Blooms The Chemist Shellharbour",
@@ -2848,9 +2904,9 @@
     "address": "Shop RL 102 Wunderlich, 2 Baptist st Redfern NSW ",
     "suburb": "Redfern",
     "postcode": "",
-    "owners": "Ioannou Pharmacy (Surry Hills) Pty Ltd | Andrew David James Yap",
-    "financial_interests": "Andrew Ioannou",
-    "start_date": "2021-04-01",
+    "owners": "Noha S & D Pty Ltd",
+    "financial_interests": "Noha Farouk Mehany Shahid Saleh",
+    "start_date": "2026-12-23",
     "registration_number": "PC0030380",
     "latitude": -33.8917336,
     "longitude": 151.211673
@@ -2936,8 +2992,8 @@
     "financial_interests": "Rebecca Ann Ellsmore",
     "start_date": "2024-01-18",
     "registration_number": "PC0024505",
-    "latitude": -35.114757399999995,
-    "longitude": 147.3710252
+    "latitude": -35.1142902,
+    "longitude": 147.3703493
   },
   {
     "trading_name": "Blooms the Chemist Wareemba",
@@ -2956,7 +3012,7 @@
   {
     "trading_name": "Blooms the Chemist Warilla",
     "licensee": "Blooms the Chemist Warilla",
-    "premises_details": "Shop MM1 Warilla Grove Shopping Centre 43-57 Shellharbour Road WARILLA NSW 2528 (Business)",
+    "premises_details": "Shop T14-17, HomeCo Warilla, 43-57 Shellharbour Road Warilla NSW 2528 (Business)",
     "address": "Shop T14-17, HomeCo Warilla, 43-57 Shellharbour Road Warilla NSW 2528",
     "suburb": "Warilla",
     "postcode": "2528",
@@ -2964,8 +3020,8 @@
     "financial_interests": "Chukwudi Patrick Okorafor | Jovin Orcasitas Papa-Rhodes | Kane Daniel Henson | Vincent Chung",
     "start_date": "2020-03-31",
     "registration_number": "PC0002326",
-    "latitude": -34.5468221,
-    "longitude": 150.8622464
+    "latitude": -34.5468205,
+    "longitude": 150.8629348
   },
   {
     "trading_name": "Blooms the Chemist Windsor",
@@ -2978,14 +3034,14 @@
     "financial_interests": "Theresa Kinch | David Huynh Tran | Steve Ka",
     "start_date": "2025-07-01",
     "registration_number": "PC0002175",
-    "latitude": -33.607504500000005,
-    "longitude": 150.81926489999998
+    "latitude": -33.6051903,
+    "longitude": 150.8215259
   },
   {
     "trading_name": "Blooms the Chemist Windsor Riverview",
     "licensee": "Blooms the Chemist Windsor Riverview",
-    "premises_details": "Shops 16 & 17 Winsdor Riverview Shopping Centre 227 George Street WINDSOR NSW 2756 (Business)",
-    "address": "Shops 16 & 17 Winsdor Riverview Shopping Centre 227 George Street WINDSOR NSW 2756",
+    "premises_details": "Shops 16 & 17 Windsor Riverview Shopping Centre, 227 George St WINDSOR NSW 2756 (Business)",
+    "address": "Shops 16 & 17 Windsor Riverview Shopping Centre, 227 George St WINDSOR NSW 2756",
     "suburb": "WINDSOR",
     "postcode": "2756",
     "owners": "Alencon Pty Ltd | TRAN PHARMACY (WINDSOR) PTY LTD | STEVE KA INVESTMENTS PTY LTD",
@@ -3034,8 +3090,8 @@
     "financial_interests": "",
     "start_date": "2011-07-13",
     "registration_number": "PC0024006",
-    "latitude": -33.943719099999996,
-    "longitude": 151.10201419999999
+    "latitude": -33.9439872,
+    "longitude": 151.1021383
   },
   {
     "trading_name": "Blue Mountains Pharmacy",
@@ -3068,9 +3124,9 @@
   {
     "trading_name": "Boambee Discount Drug Store",
     "licensee": "Boambee Discount Drug Store",
-    "premises_details": "Shop 2 Boambee Central Shopping Centre Cnr Linden Avenue & Bruce King Drive BOAMBEE NSW 2452 (Business)",
-    "address": "Shop 2 Boambee Central Shopping Centre Cnr Linden Avenue & Bruce King Drive BOAMBEE NSW 2452",
-    "suburb": "BOAMBEE",
+    "premises_details": "Shop 2 Boambee Central Shopping Centre Cnr Linden Avenue & Bruce King Drive BOAMBEE EAST NSW 2452 (Business)",
+    "address": "Shop 2 Boambee Central Shopping Centre Cnr Linden Avenue & Bruce King Drive BOAMBEE EAST NSW 2452",
+    "suburb": "BOAMBEE EAST",
     "postcode": "2452",
     "owners": "Jonathan Mark Dent",
     "financial_interests": "",
@@ -3174,8 +3230,8 @@
     "financial_interests": "",
     "start_date": "2015-06-10",
     "registration_number": "PC0030237",
-    "latitude": -33.891951999999996,
-    "longitude": 151.24716899999999
+    "latitude": -33.89200534,
+    "longitude": 151.2471132
   },
   {
     "trading_name": "Bondi Beach Chemist",
@@ -3188,8 +3244,8 @@
     "financial_interests": "",
     "start_date": "1900-01-01",
     "registration_number": "PC0025729",
-    "latitude": -33.889409,
-    "longitude": 151.271578
+    "latitude": -33.894411,
+    "longitude": 151.273011
   },
   {
     "trading_name": "Bondi Junction Pharmacy",
@@ -3254,9 +3310,9 @@
     "address": "Shop 2 1 Rigg Place BONNYRIGG NSW 2177",
     "suburb": "BONNYRIGG",
     "postcode": "2177",
-    "owners": "Thi Kim Oanh Phan",
+    "owners": "Lalatendu Padhiari",
     "financial_interests": "",
-    "start_date": "1995-12-28",
+    "start_date": "2026-08-31",
     "registration_number": "PC0006815",
     "latitude": -33.8934815,
     "longitude": 150.8914236
@@ -3356,8 +3412,8 @@
     "financial_interests": "Nicholas Bova",
     "start_date": "2024-02-28",
     "registration_number": "PC1266019",
-    "latitude": -34.0427372,
-    "longitude": 151.1224809
+    "latitude": -34.03209907,
+    "longitude": 151.1315873
   },
   {
     "trading_name": "Bowden's Discount Chemist",
@@ -3398,8 +3454,8 @@
     "financial_interests": "Bridgette Frances Byrnes",
     "start_date": "2025-03-19",
     "registration_number": "PC0024172",
-    "latitude": -30.646192600000003,
-    "longitude": 152.8530417
+    "latitude": -30.6462189,
+    "longitude": 152.8531817
   },
   {
     "trading_name": "Box Village Pharmacy",
@@ -3426,8 +3482,8 @@
     "financial_interests": "Samer Ashour",
     "start_date": "2015-10-14",
     "registration_number": "PC0015163",
-    "latitude": -34.084434699999996,
-    "longitude": 150.8129674
+    "latitude": -34.0843023,
+    "longitude": 150.8131498
   },
   {
     "trading_name": "Bradfordville Pharmacy",
@@ -3542,6 +3598,20 @@
     "longitude": 150.73233829999998
   },
   {
+    "trading_name": "Broadmeadow Chempro Chemist",
+    "licensee": "Broadmeadow Chempro Chemist",
+    "premises_details": "Shop 2 Broadmeadow Grove\r\n7A Griffiths Road BROADMEADOW NSW 2292 (Business)",
+    "address": "Shop 2 Broadmeadow Grove\r\n7A Griffiths Road BROADMEADOW NSW 2292",
+    "suburb": "BROADMEADOW",
+    "postcode": "2292",
+    "owners": "New Mak Pharmacy Pty Ltd | QTRO Pharmacy Holdings Pty Ltd",
+    "financial_interests": "Quang Trung Nguyen | Tsung Wai Mak",
+    "start_date": "2026-12-15",
+    "registration_number": "PC0020726",
+    "latitude": -32.9171203,
+    "longitude": 151.7311283
+  },
+  {
     "trading_name": "Broadmeadow Medical Centre Pharmacy",
     "licensee": "Broadmeadow Medical Centre Pharmacy",
     "premises_details": "Suite 1A, Ground Floor Broadmeadow Medical Centre 154 Lambton Road BROADMEADOW NSW 2292 (Business)",
@@ -3594,8 +3664,8 @@
     "financial_interests": "",
     "start_date": "2022-08-01",
     "registration_number": "PC0030526",
-    "latitude": -31.965704,
-    "longitude": 141.455779
+    "latitude": -31.95698546,
+    "longitude": 141.4684781
   },
   {
     "trading_name": "Bronte Pharmacy",
@@ -4028,8 +4098,8 @@
     "financial_interests": "Ali Abdulsater",
     "start_date": "2025-09-17",
     "registration_number": "PC0005391",
-    "latitude": -33.9118706,
-    "longitude": 151.1035921
+    "latitude": -33.9087215,
+    "longitude": 151.1034891
   },
   {
     "trading_name": "Campsie Pharmacy",
@@ -4165,8 +4235,8 @@
     "suburb": "BRAIDWOOD",
     "postcode": "2622",
     "owners": "Braidwood Apothecary Pty Ltd",
-    "financial_interests": "Natasha Erena Jovanoska | Kayla Michelle Ferguson | Elise Patricia Apolloni | Honor Amber Penprase",
-    "start_date": "2011-12-14",
+    "financial_interests": "Zachary George Havadjia",
+    "start_date": "2026-12-23",
     "registration_number": "PC0013409",
     "latitude": -35.4469026,
     "longitude": 149.803683
@@ -4360,9 +4430,9 @@
     "address": "85A Monfarville Street ST MARYS NSW 2760",
     "suburb": "ST MARYS",
     "postcode": "2760",
-    "owners": "N & H Services Pty Ltd",
-    "financial_interests": "Haidar Al Ibadi",
-    "start_date": "2010-04-14",
+    "owners": "Monfa Plus Pty Ltd",
+    "financial_interests": "Mena Al Hashimi",
+    "start_date": "2026-09-25",
     "registration_number": "PC0011101",
     "latitude": -33.7784005,
     "longitude": 150.7754888
@@ -4444,12 +4514,12 @@
     "address": "368-370 Port Hacking Road CARINGBAH NSW 2229",
     "suburb": "CARINGBAH",
     "postcode": "2229",
-    "owners": "Caringbah Compounding Pharmacy Pty Ltd",
-    "financial_interests": "Salim Ghostin",
-    "start_date": "2013-08-14",
+    "owners": "AI PHARMACY PTY LTD",
+    "financial_interests": "Daniel Luay Asfar",
+    "start_date": "2026-11-24",
     "registration_number": "PC0013034",
-    "latitude": -34.0443427,
-    "longitude": 151.1237073
+    "latitude": -34.0443395,
+    "longitude": 151.1236824
   },
   {
     "trading_name": "Caringbah North Pharmacy",
@@ -4542,9 +4612,9 @@
     "address": "34 Carlton Parade CARLTON NSW 2218",
     "suburb": "CARLTON",
     "postcode": "2218",
-    "owners": "Damien Abi-Hanna | Wassim Hijazi",
-    "financial_interests": "",
-    "start_date": "2007-12-12",
+    "owners": "CARLTON RAILWAY PHARMACY",
+    "financial_interests": "Damien Abi-Hanna | Wassim Hijazi",
+    "start_date": "2026-09-23",
     "registration_number": "PC0001749",
     "latitude": -33.967801,
     "longitude": 151.124158
@@ -4574,8 +4644,8 @@
     "financial_interests": "Mylinh Pham",
     "start_date": "2025-11-11",
     "registration_number": "PC0030359",
-    "latitude": -34.0550162,
-    "longitude": 150.6950458
+    "latitude": -34.0529658,
+    "longitude": 150.6704018
   },
   {
     "trading_name": "Carter's Pharmacy Gunnedah",
@@ -4728,8 +4798,8 @@
     "financial_interests": "Mary Andrews",
     "start_date": "2010-07-14",
     "registration_number": "PC0023807",
-    "latitude": -33.8831819,
-    "longitude": 151.2087245
+    "latitude": -33.8832414,
+    "longitude": 151.2087943
   },
   {
     "trading_name": "Centercare Pharmacy",
@@ -4784,8 +4854,8 @@
     "financial_interests": "",
     "start_date": "2001-06-13",
     "registration_number": "PC0013641",
-    "latitude": -33.8915426,
-    "longitude": 151.1382931
+    "latitude": -33.8916325,
+    "longitude": 151.1385566
   },
   {
     "trading_name": "Centre Pharmacy Unanderra",
@@ -4910,8 +4980,8 @@
     "financial_interests": "Ran Liu",
     "start_date": "2024-05-20",
     "registration_number": "PC0029491",
-    "latitude": -33.7968426,
-    "longitude": 151.1815245
+    "latitude": -33.7970325,
+    "longitude": 151.1842485
   },
   {
     "trading_name": "Chau's Pharmacy",
@@ -4962,12 +5032,12 @@
     "address": "Shops 4 & 5 287 Military Road CREMORNE NSW 2090",
     "suburb": "CREMORNE",
     "postcode": "2090",
-    "owners": "Georgen Pty Ltd",
-    "financial_interests": "Genevieve Maree Kearney | Walter George Shortis",
-    "start_date": "2008-05-14",
+    "owners": "MM PHARMACY HOLDINGS PTY LTD",
+    "financial_interests": "Mark Mina Zaki | Markorios Salib",
+    "start_date": "2026-08-27",
     "registration_number": "PC0023861",
-    "latitude": -33.8285267,
-    "longitude": 151.2297255
+    "latitude": -33.82888795,
+    "longitude": 151.2297135
   },
   {
     "trading_name": "Chemist Collective",
@@ -4976,12 +5046,12 @@
     "address": "Shop 17 'Tramshed', 1 Dalgal Way Forest Lodge NSW 2037",
     "suburb": "Forest Lodge",
     "postcode": "2037",
-    "owners": "MM Pharmacy Holdings Pty Ltd",
+    "owners": "MM PHARMACY HOLDINGS PTY LTD",
     "financial_interests": "Markorios Salib | Mark Mina Zaki",
     "start_date": "2024-07-26",
     "registration_number": "PC1247652",
-    "latitude": -33.8761055,
-    "longitude": 151.17837369999998
+    "latitude": -33.8761759,
+    "longitude": 151.1784105
   },
   {
     "trading_name": "Chemist Connect",
@@ -5022,8 +5092,8 @@
     "financial_interests": "Kerlis Boules",
     "start_date": "2009-05-13",
     "registration_number": "PC0015565",
-    "latitude": -33.8679588,
-    "longitude": 150.9233717
+    "latitude": -33.8679636,
+    "longitude": 150.9234085
   },
   {
     "trading_name": "Chemist Direct Plus",
@@ -5064,8 +5134,8 @@
     "financial_interests": "",
     "start_date": "2003-09-10",
     "registration_number": "PC0006066",
-    "latitude": -33.875548,
-    "longitude": 151.1054893
+    "latitude": -33.8760851,
+    "longitude": 151.1040976
   },
   {
     "trading_name": "Chemist Discount Centre Cardiff",
@@ -5106,8 +5176,8 @@
     "financial_interests": "Ferdose Asraf Emrose",
     "start_date": "2023-02-17",
     "registration_number": "PC0025513",
-    "latitude": -33.8246535,
-    "longitude": 151.20076509999998
+    "latitude": -33.8246647,
+    "longitude": 151.2006069
   },
   {
     "trading_name": "Chemist Discount Centre Hoxton Park",
@@ -5134,8 +5204,8 @@
     "financial_interests": "John Nagy Amil Shawky | Mena Nagy Amil Shawky",
     "start_date": "2021-07-27",
     "registration_number": "PC0008631",
-    "latitude": -32.89872,
-    "longitude": 151.737892
+    "latitude": -32.8987292,
+    "longitude": 151.7378737
   },
   {
     "trading_name": "Chemist Discount Centre Medowie",
@@ -5144,9 +5214,9 @@
     "address": "Shop 8 12 Peppertree Road MEDOWIE NSW 2318",
     "suburb": "MEDOWIE",
     "postcode": "2318",
-    "owners": "Stephen Boyle | Michael John Redpath",
-    "financial_interests": "",
-    "start_date": "2019-03-01",
+    "owners": "NSW Went Pharm Pty Ltd | Hernandez Pharmacy Pty Ltd",
+    "financial_interests": "David Robert Went | Christian Hernandez",
+    "start_date": "2026-10-01",
     "registration_number": "PC0030241",
     "latitude": -32.739846,
     "longitude": 151.86603159999999
@@ -5194,23 +5264,9 @@
     "longitude": 150.8675235
   },
   {
-    "trading_name": "Chemist Discount Centre Thornton",
-    "licensee": "Chemist Discount Centre Thornton",
-    "premises_details": "Suite 5 2 Poynton Place THORNTON NSW 2322 (Business)",
-    "address": "Suite 5 2 Poynton Place THORNTON NSW 2322",
-    "suburb": "THORNTON",
-    "postcode": "2322",
-    "owners": "SPOTTOPHARM PTY LTD",
-    "financial_interests": "Stephen Boyle | Andrew McGrath | Georgia Clare Smith",
-    "start_date": "2025-11-24",
-    "registration_number": "PC0030447",
-    "latitude": -32.7939873,
-    "longitude": 151.6389901
-  },
-  {
     "trading_name": "Chemist Hub Panania",
     "licensee": "Chemist Hub Panania",
-    "premises_details": "54-56 Anderson Avenue PANANIA NSW 2213 (Business)",
+    "premises_details": "56 Anderson Avenue Panania NSW 2213 (Business)",
     "address": "56 Anderson Avenue Panania NSW 2213",
     "suburb": "Panania",
     "postcode": "2213",
@@ -5414,8 +5470,8 @@
     "financial_interests": "Hany Zakaria Abbass Gerges | Kyle Andrew Wood",
     "start_date": "2025-01-13",
     "registration_number": "PC0000939",
-    "latitude": -28.808297500000002,
-    "longitude": 153.27647829999998
+    "latitude": -28.813572,
+    "longitude": 153.2774054
   },
   {
     "trading_name": "Chemist Outlet North Wyong",
@@ -5504,16 +5560,16 @@
   {
     "trading_name": "Chemist Warehouse Artarmon",
     "licensee": "Chemist Warehouse Artarmon",
-    "premises_details": "Ground Floor and Part Level 1 80 Hampden Road ARTARMON NSW 2064 (Business)",
+    "premises_details": "Whole Ground Floor and Suite 4, Level 1, 80 Hampden Road ARTARMON NSW 2064 (Business)",
     "address": "Whole Ground Floor and Suite 4, Level 1, 80 Hampden Road ARTARMON NSW 2064",
     "suburb": "ARTARMON",
     "postcode": "2064",
-    "owners": "John Megally | Sunil Narula",
-    "financial_interests": "",
-    "start_date": "2016-06-08",
+    "owners": "Sunpharma Pty Ltd | Sunil Narula",
+    "financial_interests": "Radhika Dinesh",
+    "start_date": "2026-11-03",
     "registration_number": "PC0021652",
-    "latitude": -33.8091311,
-    "longitude": 151.1849581
+    "latitude": -33.8091763,
+    "longitude": 151.184829
   },
   {
     "trading_name": "Chemist Warehouse Ashfield",
@@ -5582,13 +5638,13 @@
     "financial_interests": "William Ho | John Boulos",
     "start_date": "2025-06-06",
     "registration_number": "PC1294550",
-    "latitude": -33.9310744,
-    "longitude": 151.0296431
+    "latitude": -33.9317843,
+    "longitude": 151.0298648
   },
   {
     "trading_name": "Chemist Warehouse Bathurst",
     "licensee": "Chemist Warehouse Bathurst",
-    "premises_details": "Shop 16 Westpoint Shopping Centre 1 Wark Parade BATHURST NSW 2795 (Business)",
+    "premises_details": "Shop 15, Westpoint Centre, 1 Wark Parade Windradyne NSW 2795 (Business)",
     "address": "Shop 15, Westpoint Centre, 1 Wark Parade Windradyne NSW 2795",
     "suburb": "Windradyne",
     "postcode": "2795",
@@ -5596,8 +5652,8 @@
     "financial_interests": "Twinkle Dharmit Goradia | Tu Anh Vo | Mark Finocchiaro | Andrew Sidra Manios | Albert Ly",
     "start_date": "2026-04-21",
     "registration_number": "PC0024541",
-    "latitude": -33.4043589,
-    "longitude": 149.5460369
+    "latitude": -33.4044204,
+    "longitude": 149.5461539
   },
   {
     "trading_name": "Chemist Warehouse Bay Park Plaza Port Macquarie",
@@ -5608,7 +5664,7 @@
     "postcode": "2444",
     "owners": "Alan Banh",
     "financial_interests": "",
-    "start_date": "2026-05-12",
+    "start_date": "2016-11-09",
     "registration_number": "PC0000484",
     "latitude": -31.428154799999998,
     "longitude": 152.89704949999998
@@ -5634,9 +5690,9 @@
     "address": "Ground Floor, 321-325 Burwood Road Belmore NSW 2192",
     "suburb": "Belmore",
     "postcode": "2192",
-    "owners": "Anthony Bouantoun | Samuel Gance",
-    "financial_interests": "",
-    "start_date": "2008-07-09",
+    "owners": "Pharmacy O2646 Pty Ltd",
+    "financial_interests": "Claudio Avendano | Andy Lai",
+    "start_date": "2026-12-15",
     "registration_number": "PC0003029",
     "latitude": -33.9156858,
     "longitude": 151.0874331
@@ -5708,8 +5764,8 @@
     "financial_interests": "Ramy Shawky Ghattas Gerais",
     "start_date": "2025-12-05",
     "registration_number": "PC0027826",
-    "latitude": -35.075432899999996,
-    "longitude": 147.35827079999999
+    "latitude": -35.0755404,
+    "longitude": 147.3580929
   },
   {
     "trading_name": "Chemist Warehouse Botany",
@@ -5722,8 +5778,8 @@
     "financial_interests": "Warren James Lucas | Shobha Kanta Parajuli",
     "start_date": "2026-05-14",
     "registration_number": "PC0008373",
-    "latitude": -33.944572,
-    "longitude": 151.1961038
+    "latitude": -33.9447408,
+    "longitude": 151.1963936
   },
   {
     "trading_name": "Chemist Warehouse Brookvale",
@@ -5774,9 +5830,9 @@
     "address": "69 Burwood Road BURWOOD NSW 2134",
     "suburb": "BURWOOD",
     "postcode": "2134",
-    "owners": "Damien Michael Gance",
-    "financial_interests": "",
-    "start_date": "2013-06-12",
+    "owners": "Pharmacy O2623 Pty Ltd",
+    "financial_interests": "Warren James Lucas | Rick Rizk Dagher",
+    "start_date": "2026-08-11",
     "registration_number": "PC0009441",
     "latitude": -33.8753798,
     "longitude": 151.10375489999998
@@ -5784,16 +5840,16 @@
   {
     "trading_name": "Chemist Warehouse Burwood South",
     "licensee": "Chemist Warehouse Burwood South",
-    "premises_details": "204 Burwood Road Burwood NSW 2134 (Business)",
+    "premises_details": "Shop 204, 202-204 Burwood Road Burwood NSW 2134 (Business)",
     "address": "Shop 204, 202-204 Burwood Road Burwood NSW 2134",
     "suburb": "Burwood",
     "postcode": "2134",
-    "owners": "Jolimia Pty Ltd",
-    "financial_interests": "Pierre Bouantoun",
-    "start_date": "2013-07-10",
+    "owners": "Pharmacy O2587 Pty Ltd",
+    "financial_interests": "Rick Rizk Dagher | Warren James Lucas",
+    "start_date": "2026-08-17",
     "registration_number": "PC0017452",
-    "latitude": -33.87856060000001,
-    "longitude": 151.1037154
+    "latitude": -33.8785365,
+    "longitude": 151.1035514
   },
   {
     "trading_name": "Chemist Warehouse Campbelltown",
@@ -5904,8 +5960,8 @@
     "financial_interests": "",
     "start_date": "2014-08-13",
     "registration_number": "PC0030196",
-    "latitude": -33.959477,
-    "longitude": 150.8829169
+    "latitude": -33.9594382,
+    "longitude": 150.8829303
   },
   {
     "trading_name": "Chemist Warehouse Charlestown",
@@ -5988,8 +6044,8 @@
     "financial_interests": "Jibran Najib | Warren James Lucas",
     "start_date": "2026-04-15",
     "registration_number": "PC0028834",
-    "latitude": -33.878703699999996,
-    "longitude": 151.2140081
+    "latitude": -33.878559,
+    "longitude": 151.214016
   },
   {
     "trading_name": "Chemist Warehouse Dee Why",
@@ -6026,7 +6082,7 @@
     "address": "Ground Floor 459-463 New South Head Road DOUBLE BAY NSW 2028",
     "suburb": "DOUBLE BAY",
     "postcode": "2028",
-    "owners": "Simsaa Pty Ltd | Jeffrey John Wasley",
+    "owners": "SIMSAA PTY LTD | Jeffrey John Wasley",
     "financial_interests": "Melissa Rea",
     "start_date": "2025-03-21",
     "registration_number": "PC0000073",
@@ -6082,12 +6138,12 @@
     "address": "Lot 208, (Suite 302) Level 3 Eastpoint Food Fair 235-287 New South Head Road EDGECLIFF NSW 2027",
     "suburb": "EDGECLIFF",
     "postcode": "2027",
-    "owners": "Simsaa Pty Ltd | Danielle Di Pilla",
+    "owners": "SIMSAA PTY LTD | Rami George Saleh",
     "financial_interests": "Melissa Rea",
-    "start_date": "2020-06-05",
+    "start_date": "2026-07-30",
     "registration_number": "PC0004553",
-    "latitude": -33.8791388,
-    "longitude": 151.2364316
+    "latitude": -33.8790911,
+    "longitude": 151.236485
   },
   {
     "trading_name": "Chemist Warehouse Emerald Hills",
@@ -6142,8 +6198,8 @@
     "financial_interests": "",
     "start_date": "2016-05-02",
     "registration_number": "PC0030281",
-    "latitude": -33.4353159,
-    "longitude": 151.3882468
+    "latitude": -33.4352139,
+    "longitude": 151.3885026
   },
   {
     "trading_name": "Chemist Warehouse Erina Fair Shopping Centre",
@@ -6212,8 +6268,8 @@
     "financial_interests": "",
     "start_date": "2014-06-11",
     "registration_number": "PC0007331",
-    "latitude": -33.986154,
-    "longitude": 150.89171729999998
+    "latitude": -33.98631,
+    "longitude": 150.8915285
   },
   {
     "trading_name": "Chemist Warehouse Gosford",
@@ -6240,8 +6296,8 @@
     "financial_interests": "William Ho | Clement Francis Sie Hing Tiong",
     "start_date": "2026-06-19",
     "registration_number": "PC0678393",
-    "latitude": -34.7308574,
-    "longitude": 149.7048544
+    "latitude": -34.7308795,
+    "longitude": 149.7049455
   },
   {
     "trading_name": "Chemist Warehouse Grafton",
@@ -6296,8 +6352,8 @@
     "financial_interests": "Christos Banias | Prince Ninan Philip",
     "start_date": "2025-02-17",
     "registration_number": "PC0004633",
-    "latitude": -34.2883181,
-    "longitude": 146.0458377
+    "latitude": -34.2883146,
+    "longitude": 146.0457401
   },
   {
     "trading_name": "Chemist Warehouse Hamilton",
@@ -6366,8 +6422,8 @@
     "financial_interests": "",
     "start_date": "2009-10-14",
     "registration_number": "PC0025702",
-    "latitude": -33.9670217,
-    "longitude": 151.10334419999998
+    "latitude": -33.9667735,
+    "longitude": 151.1044666
   },
   {
     "trading_name": "Chemist Warehouse Hurstville Forest Road",
@@ -6484,7 +6540,7 @@
   {
     "trading_name": "Chemist Warehouse Liverpool Westfield",
     "licensee": "Chemist Warehouse Liverpool Westfield",
-    "premises_details": "Shop 149/51 Westfield Liverpool Macquarie Street LIVERPOOL NSW 2170 (Business)",
+    "premises_details": "Shop 149/151 Westfield Liverpool Macquarie Street LIVERPOOL NSW 2170 (Business)",
     "address": "Shop 149/151 Westfield Liverpool Macquarie Street LIVERPOOL NSW 2170",
     "suburb": "LIVERPOOL",
     "postcode": "2170",
@@ -6492,8 +6548,8 @@
     "financial_interests": "",
     "start_date": "2016-05-30",
     "registration_number": "PC0030285",
-    "latitude": -33.9192231,
-    "longitude": 150.92481429999998
+    "latitude": -33.9180354,
+    "longitude": 150.9242222
   },
   {
     "trading_name": "Chemist Warehouse Macarthur Square Shopping Centre",
@@ -6540,16 +6596,16 @@
   {
     "trading_name": "Chemist Warehouse Marrickville",
     "licensee": "Chemist Warehouse Marrickville",
-    "premises_details": "Shop 3 & 3A  258-272 Illawarra Road MARRICKVILLE NSW 2204 (Business)",
+    "premises_details": "Shop 3 & Shop A, 4/258–272 Illawarra Road MARRICKVILLE NSW 2204 (Business)",
     "address": "Shop 3 & Shop A, 4/258–272 Illawarra Road MARRICKVILLE NSW 2204",
     "suburb": "MARRICKVILLE",
     "postcode": "2204",
-    "owners": "Mario Verrocchi | Anthony Bouantoun",
-    "financial_interests": "",
-    "start_date": "2007-10-10",
+    "owners": "Pharmacy O2596 Pty Ltd",
+    "financial_interests": "Do Kim Loan Anne Tran | Warren James Lucas",
+    "start_date": "2026-09-22",
     "registration_number": "PC0009389",
-    "latitude": -33.91157220000001,
-    "longitude": 151.155179
+    "latitude": -33.9114063,
+    "longitude": 151.155138
   },
   {
     "trading_name": "Chemist Warehouse Mayfield",
@@ -6576,8 +6632,8 @@
     "financial_interests": "Nazha Faddoul | Samir Ibrahim",
     "start_date": "2026-06-27",
     "registration_number": "PC0661075",
-    "latitude": -33.8364058,
-    "longitude": 150.989919
+    "latitude": -33.8360025,
+    "longitude": 150.9879076
   },
   {
     "trading_name": "Chemist Warehouse Mid City Sydney",
@@ -6590,8 +6646,8 @@
     "financial_interests": "Pei-Roong Lim",
     "start_date": "2017-04-12",
     "registration_number": "PC0004848",
-    "latitude": -33.869585799999996,
-    "longitude": 151.2078364
+    "latitude": -33.87545546,
+    "longitude": 151.2075834
   },
   {
     "trading_name": "Chemist Warehouse Miranda",
@@ -6694,16 +6750,16 @@
   {
     "trading_name": "Chemist Warehouse Newcastle",
     "licensee": "Chemist Warehouse Newcastle",
-    "premises_details": "Ground Floor 136 Hunter Street NEWCASTLE NSW 2300 (Business)",
+    "premises_details": "Shop 1, Ground Floor 136-140 Hunter Street NEWCASTLE NSW 2300 (Business)",
     "address": "Shop 1, Ground Floor 136-140 Hunter Street NEWCASTLE NSW 2300",
     "suburb": "NEWCASTLE",
     "postcode": "2300",
-    "owners": "Bashar Ikbarieh | Sasha Duree Robertson",
+    "owners": "Bashar Ikbarieh",
     "financial_interests": "",
-    "start_date": "2018-09-03",
+    "start_date": "2026-11-05",
     "registration_number": "PC0021161",
-    "latitude": -32.9271329,
-    "longitude": 151.78193539999998
+    "latitude": -32.9269693,
+    "longitude": 151.7819141
   },
   {
     "trading_name": "Chemist Warehouse Newtown",
@@ -6758,8 +6814,22 @@
     "financial_interests": "",
     "start_date": "2019-07-01",
     "registration_number": "PC0003332",
-    "latitude": -34.8753484,
-    "longitude": 150.60394399999998
+    "latitude": -34.8753816,
+    "longitude": 150.6037834
+  },
+  {
+    "trading_name": "Chemist Warehouse Nowra",
+    "licensee": "Chemist Warehouse Nowra",
+    "premises_details": "8 Jane Street Nowra NSW 2541 (Business)",
+    "address": "8 Jane Street Nowra NSW 2541",
+    "suburb": "Nowra",
+    "postcode": "2541",
+    "owners": "Pharmacy O2567 Pty Ltd",
+    "financial_interests": "Muu Thanh Richard Le | Jessica Iammarrone",
+    "start_date": "2026-11-05",
+    "registration_number": "PC0670226",
+    "latitude": -34.8764272,
+    "longitude": 150.60475760000003
   },
   {
     "trading_name": "Chemist Warehouse Nowra Junction Street",
@@ -6800,8 +6870,8 @@
     "financial_interests": "",
     "start_date": "2020-10-01",
     "registration_number": "PC0006888",
-    "latitude": -33.2834442,
-    "longitude": 149.0971092
+    "latitude": -33.2835179,
+    "longitude": 149.0975092
   },
   {
     "trading_name": "Chemist Warehouse Oxford Street",
@@ -6814,8 +6884,8 @@
     "financial_interests": "",
     "start_date": "2012-11-14",
     "registration_number": "PC0004222",
-    "latitude": -33.8920569,
-    "longitude": 151.2475776
+    "latitude": -33.892263,
+    "longitude": 151.250157
   },
   {
     "trading_name": "Chemist Warehouse Parramatta",
@@ -7020,12 +7090,12 @@
     "address": "Shop T09B, Stockland Shellharbour - Retail Park 10 Range Road SHELLHARBOUR CITY CENTRE NSW 2529",
     "suburb": "SHELLHARBOUR CITY CENTRE",
     "postcode": "2529",
-    "owners": "Tony Bung-Tong Ung | Samuel Gance",
-    "financial_interests": "",
-    "start_date": "2008-07-09",
+    "owners": "Pharmacy O2586 Pty Ltd",
+    "financial_interests": "Claudio Avendano | Jaewook Lee",
+    "start_date": "2026-12-10",
     "registration_number": "PC0026017",
-    "latitude": -34.566475499999996,
-    "longitude": 150.8293693
+    "latitude": -34.5661049,
+    "longitude": 150.8291799
   },
   {
     "trading_name": "Chemist Warehouse St Marys",
@@ -7080,8 +7150,8 @@
     "financial_interests": "Pei-Roong Lim",
     "start_date": "2018-03-27",
     "registration_number": "PC0030369",
-    "latitude": -33.8758251,
-    "longitude": 151.2065218
+    "latitude": -33.8693647,
+    "longitude": 151.2066314
   },
   {
     "trading_name": "Chemist Warehouse Sydney - Park Street",
@@ -7178,8 +7248,8 @@
     "financial_interests": "",
     "start_date": "2015-06-10",
     "registration_number": "PC0030235",
-    "latitude": -33.8666342,
-    "longitude": 151.2089216
+    "latitude": -33.8713903,
+    "longitude": 151.2078868
   },
   {
     "trading_name": "Chemist Warehouse Tamworth",
@@ -7230,12 +7300,12 @@
     "address": "Unit 3,4,5, and 6 18 Orange Grove Road LIVERPOOL NSW 2170",
     "suburb": "LIVERPOOL",
     "postcode": "2170",
-    "owners": "Mario Tascone",
-    "financial_interests": "",
-    "start_date": "2012-11-14",
+    "owners": "LMK Pharm Pty Ltd | Mario Tascone",
+    "financial_interests": "Lara El Hussein",
+    "start_date": "2026-09-30",
     "registration_number": "PC0005961",
-    "latitude": -33.9084158,
-    "longitude": 150.9195546
+    "latitude": -33.9082975,
+    "longitude": 150.9193187
   },
   {
     "trading_name": "Chemist Warehouse Turramurra",
@@ -7290,8 +7360,8 @@
     "financial_interests": "Ahmed Ouban | Claudio Avendano",
     "start_date": "2025-08-25",
     "registration_number": "PC1295605",
-    "latitude": -34.4242643,
-    "longitude": 150.8932862
+    "latitude": -34.4267772,
+    "longitude": 150.8959604
   },
   {
     "trading_name": "Chemist Warehouse Wollongong Central Shopping Centre",
@@ -7300,12 +7370,12 @@
     "address": "Shop LG, W004A Wollongong Central Shopping Centre 200 Crown Street WOLLONGONG NSW 2500",
     "suburb": "WOLLONGONG",
     "postcode": "2500",
-    "owners": "Tony Bung-Tong Ung",
-    "financial_interests": "",
-    "start_date": "2015-09-22",
+    "owners": "Pharmacy O2559 Pty Ltd",
+    "financial_interests": "Claudio Avendano | Ahmed Ouban",
+    "start_date": "2026-06-09",
     "registration_number": "PC0030254",
-    "latitude": -34.4242643,
-    "longitude": 150.8932862
+    "latitude": -34.4242183,
+    "longitude": 150.8927565
   },
   {
     "trading_name": "Chemist Works Glendale",
@@ -7318,8 +7388,8 @@
     "financial_interests": "",
     "start_date": "2002-05-08",
     "registration_number": "PC0024388",
-    "latitude": -32.9357526,
-    "longitude": 151.6424243
+    "latitude": -32.9357439,
+    "longitude": 151.6444799
   },
   {
     "trading_name": "Chemistworks Broadway",
@@ -7384,9 +7454,9 @@
     "address": "Shop 1 108 Station Street WENTWORTHVILLE NSW 2145",
     "suburb": "WENTWORTHVILLE",
     "postcode": "2145",
-    "owners": "Michael James Dixon | Grace Tarabay",
-    "financial_interests": "",
-    "start_date": "2018-04-26",
+    "owners": "Wentworth Day and Night RX Pty Ltd",
+    "financial_interests": "Grace Tarabay",
+    "start_date": "2026-06-09",
     "registration_number": "PC0007671",
     "latitude": -33.810190299999995,
     "longitude": 150.9716009
@@ -7402,8 +7472,8 @@
     "financial_interests": "",
     "start_date": "2019-02-22",
     "registration_number": "PC0027232",
-    "latitude": -33.791523000000005,
-    "longitude": 151.0807309
+    "latitude": -33.79218663,
+    "longitude": 151.0813899
   },
   {
     "trading_name": "Chemsave Pharmacy Campbelltown",
@@ -7416,8 +7486,8 @@
     "financial_interests": "",
     "start_date": "1997-12-15",
     "registration_number": "PC0021803",
-    "latitude": -34.0682279,
-    "longitude": 150.8130712
+    "latitude": -34.0683963,
+    "longitude": 150.813114
   },
   {
     "trading_name": "Chemsave Wentworthville",
@@ -7426,12 +7496,12 @@
     "address": "27 Dunmore Street WENTWORTHVILLE NSW 2145",
     "suburb": "WENTWORTHVILLE",
     "postcode": "2145",
-    "owners": "Michael James Dixon | Grace Tarabay",
-    "financial_interests": "",
-    "start_date": "2018-03-27",
+    "owners": "Dunmore St RX Pty Ltd",
+    "financial_interests": "Grace Tarabay",
+    "start_date": "2026-06-10",
     "registration_number": "PC0030370",
-    "latitude": -33.810190299999995,
-    "longitude": 150.9716009
+    "latitude": -33.8076908,
+    "longitude": 150.9717032
   },
   {
     "trading_name": "Chemsave Wentworthville Shopping Plaza",
@@ -7546,20 +7616,6 @@
     "longitude": 150.98762349999998
   },
   {
-    "trading_name": "Choice Pharmacy  Vincentia",
-    "licensee": "Choice Pharmacy  Vincentia",
-    "premises_details": "Shop T21 Vincentia Marketplace 8 Moona Creek Road VINCENTIA NSW 2540 (Business)",
-    "address": "Shop T21 Vincentia Marketplace 8 Moona Creek Road VINCENTIA NSW 2540",
-    "suburb": "VINCENTIA",
-    "postcode": "2540",
-    "owners": "Vincentia Pharmacy Pty Ltd",
-    "financial_interests": "Hassan Taoube | Affan Fazal",
-    "start_date": "2026-01-23",
-    "registration_number": "PC0030257",
-    "latitude": -35.0751797,
-    "longitude": 150.6567142
-  },
-  {
     "trading_name": "Choice Pharmacy Bomaderry",
     "licensee": "Choice Pharmacy Bomaderry",
     "premises_details": "Shop 1 Woolworth Bomaderry 320 Princes Highway BOMADERRY NSW 2541 (Business)",
@@ -7584,8 +7640,8 @@
     "financial_interests": "",
     "start_date": "2023-04-24",
     "registration_number": "PC1253091",
-    "latitude": -33.6584117,
-    "longitude": 150.88072889999998
+    "latitude": -33.6583421,
+    "longitude": 150.8806852
   },
   {
     "trading_name": "Choice Pharmacy Cameron Park",
@@ -7594,7 +7650,7 @@
     "address": "T02A Cameron Park Plaza 309 George Booth Drive CAMERON PARK NSW 2285",
     "suburb": "CAMERON PARK",
     "postcode": "2285",
-    "owners": "Choice Pharmacy Pty Ltd",
+    "owners": "Choice Pharmacy Silverdale Pty Ltd",
     "financial_interests": "Amer Akkari | Hafiz Hassan Khan",
     "start_date": "2020-07-07",
     "registration_number": "PC0030473",
@@ -7626,8 +7682,8 @@
     "financial_interests": "Hasan Moutasallem | Alexander Friedrich Wunderlin",
     "start_date": "2019-09-23",
     "registration_number": "PC0030444",
-    "latitude": -33.783919499999996,
-    "longitude": 150.8525489
+    "latitude": -33.7838992,
+    "longitude": 150.8526129
   },
   {
     "trading_name": "Choice Pharmacy North Kellyville",
@@ -7664,12 +7720,12 @@
     "address": "Shops 3-4, Silverdale Shopping Centre, 2316 - 2320 Silverdale Road Silverdale NSW 2752",
     "suburb": "Silverdale",
     "postcode": "2752",
-    "owners": "Choice Pharmacy Pty Limited",
-    "financial_interests": "Rami El Kaderi",
-    "start_date": "2025-07-14",
+    "owners": "Choice Pharmacy Silverdale Pty Ltd",
+    "financial_interests": "Rami El Kaderi | Jasneet Singh Mander",
+    "start_date": "2026-07-09",
     "registration_number": "PC1281321",
-    "latitude": -33.891125800000005,
-    "longitude": 150.6191247
+    "latitude": -33.8911909,
+    "longitude": 150.6191115
   },
   {
     "trading_name": "Choice Pharmacy Spring Farm",
@@ -7826,20 +7882,6 @@
     "longitude": 151.0326188
   },
   {
-    "trading_name": "Cincotta Discount chemist Balgowlah",
-    "licensee": "Cincotta Discount chemist Balgowlah",
-    "premises_details": "352 Sydney Road BALGOWLAH NSW 2093 (Business)",
-    "address": "352 Sydney Road BALGOWLAH NSW 2093",
-    "suburb": "BALGOWLAH",
-    "postcode": "2093",
-    "owners": "Balgowlah Compounding Pharmacy Pty Ltd",
-    "financial_interests": "L&S One Pty Ltd ATF Kwon Leong Family Trust | Bhuta Pharmacy Pty Ltd ATF D Bhuta Family Trust | Lee Leong | Darshan Tushar Bhuta",
-    "start_date": "2024-09-26",
-    "registration_number": "PC0009718",
-    "latitude": -33.794101399999995,
-    "longitude": 151.2644106
-  },
-  {
     "trading_name": "Cincotta Discount Chemist Bass Hill",
     "licensee": "Cincotta Discount Chemist Bass Hill",
     "premises_details": "Shop 4 972 Hume Highway BASS HILL NSW 2197 (Business)",
@@ -7902,9 +7944,9 @@
     "address": "Shop 1 331 Kingsway CARINGBAH NSW 2229",
     "suburb": "CARINGBAH",
     "postcode": "2229",
-    "owners": "Living Pharmacy Pty Ltd",
-    "financial_interests": "Ian Hamilton | Shams Al Muhena | Linda Mohina | Selwan Farhan",
-    "start_date": "2010-10-13",
+    "owners": "CDC Caringbah Pty Ltd",
+    "financial_interests": "Hayssam Sleitini | Sana Mahmoud",
+    "start_date": "2026-11-03",
     "registration_number": "PC0028249",
     "latitude": -34.0423109,
     "longitude": 151.1229588
@@ -8060,8 +8102,8 @@
     "financial_interests": "",
     "start_date": "2017-01-11",
     "registration_number": "PC0029320",
-    "latitude": -33.8364058,
-    "longitude": 150.989919
+    "latitude": -33.8348111,
+    "longitude": 150.9909231
   },
   {
     "trading_name": "Cincotta Discount Chemist Mt Druitt",
@@ -8120,6 +8162,20 @@
     "longitude": 151.0163442
   },
   {
+    "trading_name": "Cincotta Discount Chemist Rhodes",
+    "licensee": "Cincotta Discount Chemist Rhodes",
+    "premises_details": "G.30 Rhodes Central Shopping Centre 6-14 Walker Street RHODES NSW 2138 (Business)",
+    "address": "G.30 Rhodes Central Shopping Centre 6-14 Walker Street RHODES NSW 2138",
+    "suburb": "RHODES",
+    "postcode": "2138",
+    "owners": "DSIR PHARMACEUTICAL SUPPLIES PTY LTD",
+    "financial_interests": "Dany Mikhail",
+    "start_date": "2026-11-16",
+    "registration_number": "PC0030512",
+    "latitude": -33.8300254,
+    "longitude": 151.0858322
+  },
+  {
     "trading_name": "Cincotta Discount Chemist Riverstone",
     "licensee": "Cincotta Discount Chemist Riverstone",
     "premises_details": "17 Garfield Road RIVERSTONE NSW 2765 (Business)",
@@ -8164,7 +8220,7 @@
   {
     "trading_name": "Cincotta Discount Chemist Smithfield",
     "licensee": "Cincotta Discount Chemist Smithfield",
-    "premises_details": "54 Dublin Street SMITHFIELD NSW 2164 (Business)",
+    "premises_details": "54 & 56 Dublin Street Smithfield NSW 2164 (Business)",
     "address": "54 & 56 Dublin Street Smithfield NSW 2164",
     "suburb": "Smithfield",
     "postcode": "2164",
@@ -8172,8 +8228,8 @@
     "financial_interests": "Ahmed Rashed",
     "start_date": "2024-04-30",
     "registration_number": "PC0012822",
-    "latitude": -33.854860599999995,
-    "longitude": 150.924407
+    "latitude": -33.85446359,
+    "longitude": 150.9250992
   },
   {
     "trading_name": "Cincotta Discount Chemist St Marys",
@@ -8186,8 +8242,8 @@
     "financial_interests": "Ahmed Saied Mohamed Ibrahim Shalaby",
     "start_date": "2021-08-20",
     "registration_number": "PC0020799",
-    "latitude": -33.763536099999996,
-    "longitude": 150.774727
+    "latitude": -33.7635384,
+    "longitude": 150.7748837
   },
   {
     "trading_name": "Cincotta Discount Chemist Toukley",
@@ -8234,7 +8290,7 @@
   {
     "trading_name": "Cincotta Discount Chemist Wollongong",
     "licensee": "Cincotta Discount Chemist Wollongong",
-    "premises_details": "237 Crown Street WOLLONGONG NSW 2500 (Business)",
+    "premises_details": "Ground Floor, 325 Crown Street Wollongong NSW 2500 (Business)",
     "address": "Ground Floor, 325 Crown Street Wollongong NSW 2500",
     "suburb": "Wollongong",
     "postcode": "2500",
@@ -8242,8 +8298,8 @@
     "financial_interests": "Anthony Mezher",
     "start_date": "2014-01-08",
     "registration_number": "PC0002924",
-    "latitude": -34.425058899999996,
-    "longitude": 150.89255459999998
+    "latitude": -34.42592477,
+    "longitude": 150.889244
   },
   {
     "trading_name": "Cincotta High Street Penrith",
@@ -8266,9 +8322,9 @@
     "address": "53 Hunter Street NEWCASTLE NSW 2300",
     "suburb": "NEWCASTLE",
     "postcode": "2300",
-    "owners": "Greater Newcastle Pharmacy Pty Ltd",
-    "financial_interests": "Manish Bagga | Jessica Ann Cahill",
-    "start_date": "2019-10-21",
+    "owners": "GREATER NEWCASTLE PHARMACY PTY LIMITED",
+    "financial_interests": "Jessica Ann Cahill | Tanika Jade Neville",
+    "start_date": "2026-06-01",
     "registration_number": "PC0000153",
     "latitude": -32.9278523,
     "longitude": 151.7839185
@@ -8298,8 +8354,8 @@
     "financial_interests": "",
     "start_date": "2020-05-08",
     "registration_number": "PC0030464",
-    "latitude": -29.7051419,
-    "longitude": 153.07361469999998
+    "latitude": -29.73853952,
+    "longitude": 153.0605929
   },
   {
     "trading_name": "Clarence Town Pharmacy",
@@ -8318,13 +8374,13 @@
   {
     "trading_name": "Clarke's Pharmacy",
     "licensee": "Clarke's Pharmacy",
-    "premises_details": "Shop 4 Peninsula Plaza 48-64 Blackwall Road WOY WOY NSW 2256 (Business)",
+    "premises_details": "Shop 4-6 Peninsula Plaza \r\n48-64 Blackwall Road WOY WOY NSW 2256 (Business)",
     "address": "Shop 4-6 Peninsula Plaza \r\n48-64 Blackwall Road WOY WOY NSW 2256",
     "suburb": "WOY WOY",
     "postcode": "2256",
-    "owners": "Lancelot William Clarke",
-    "financial_interests": "",
-    "start_date": "1900-01-01",
+    "owners": "Woy Woy Community Pharmacy Pty Ltd",
+    "financial_interests": "Glen Christopher Kanawati | Katherine Thuy Le Nguyen",
+    "start_date": "2026-09-08",
     "registration_number": "PC0016446",
     "latitude": -33.486641399999996,
     "longitude": 151.32563660000002
@@ -8452,8 +8508,8 @@
     "financial_interests": "Gerhardus Johannes Hercules Coetzee",
     "start_date": "2019-10-16",
     "registration_number": "PC0030446",
-    "latitude": -30.324089999999998,
-    "longitude": 153.090821
+    "latitude": -30.3240656,
+    "longitude": 153.0908201
   },
   {
     "trading_name": "CoffsMed Chemist",
@@ -8468,6 +8524,20 @@
     "registration_number": "PC0030283",
     "latitude": -30.295966999999997,
     "longitude": 153.1185574
+  },
+  {
+    "trading_name": "Coleambally Community Pharmacy",
+    "licensee": "Coleambally Community Pharmacy",
+    "premises_details": "31 Brolga Place COLEAMBALLY NSW 2707 (Business)",
+    "address": "31 Brolga Place COLEAMBALLY NSW 2707",
+    "suburb": "COLEAMBALLY",
+    "postcode": "2707",
+    "owners": "Ki Mi A Pharmaceutical Pty Limited",
+    "financial_interests": "Ross David Myers",
+    "start_date": "2025-10-07",
+    "registration_number": "PC0009343",
+    "latitude": -34.8062464,
+    "longitude": 145.8807838
   },
   {
     "trading_name": "Collarenebri Pharmacy",
@@ -8746,8 +8816,8 @@
     "financial_interests": "Andrew John Bowman Douglas | Jonathan Lloyd Bray",
     "start_date": "2024-12-20",
     "registration_number": "PC0022926",
-    "latitude": -31.275097899999995,
-    "longitude": 149.2781681
+    "latitude": -31.27305338,
+    "longitude": 149.277395
   },
   {
     "trading_name": "Coonara Chemist",
@@ -8896,9 +8966,9 @@
     "address": "Shops 2 & 3 Rankine Street CRESCENT HEAD NSW 2440",
     "suburb": "CRESCENT HEAD",
     "postcode": "2440",
-    "owners": "Creshead Pharmacy Pty Ltd",
-    "financial_interests": "Dean Gordon Maxwell",
-    "start_date": "2013-12-11",
+    "owners": "Tonic & Tide Pty Ltd",
+    "financial_interests": "Peter John Hudson | Callan Henry Beesley",
+    "start_date": "2026-07-03",
     "registration_number": "PC0016081",
     "latitude": -31.189707799999994,
     "longitude": 152.9778048
@@ -9064,9 +9134,9 @@
     "address": "Unit 9 917-923 Old Northern Road DURAL NSW 2158",
     "suburb": "DURAL",
     "postcode": "2158",
-    "owners": "Customised Health Pty Ltd",
-    "financial_interests": "Irene Ng",
-    "start_date": "2022-11-17",
+    "owners": "Compounding Dural Pty Ltd",
+    "financial_interests": "Shi Jie Stephanie Wen",
+    "start_date": "2026-10-27",
     "registration_number": "PC0030514",
     "latitude": -33.6831208,
     "longitude": 151.0287492
@@ -9138,8 +9208,8 @@
     "financial_interests": "Dany Mikhail",
     "start_date": "2025-07-17",
     "registration_number": "PC0007705",
-    "latitude": -33.8064034,
-    "longitude": 151.0888372
+    "latitude": -33.8074932,
+    "longitude": 151.0886626
   },
   {
     "trading_name": "Dao Chemist",
@@ -9264,8 +9334,8 @@
     "financial_interests": "",
     "start_date": "2026-07-15",
     "registration_number": "PC0679003",
-    "latitude": -33.9146684,
-    "longitude": 151.2398639
+    "latitude": -33.744307,
+    "longitude": 151.2016272
   },
   {
     "trading_name": "Day & Night Chemist Ramsgate",
@@ -9306,8 +9376,8 @@
     "financial_interests": "",
     "start_date": "2014-06-11",
     "registration_number": "PC0028681",
-    "latitude": -33.7552114,
-    "longitude": 151.2847473
+    "latitude": -33.7551276,
+    "longitude": 151.2847103
   },
   {
     "trading_name": "Dee Why Healthcare Pharmacy",
@@ -9348,8 +9418,8 @@
     "financial_interests": "",
     "start_date": "2025-07-24",
     "registration_number": "PC0614970",
-    "latitude": -33.8535798,
-    "longitude": 151.008722
+    "latitude": -33.8539069,
+    "longitude": 151.0084302
   },
   {
     "trading_name": "Delroy TerryWhite Chemmart",
@@ -9572,8 +9642,22 @@
     "financial_interests": "Ahmed Said",
     "start_date": "2024-07-10",
     "registration_number": "PC0030390",
-    "latitude": -33.9521284,
-    "longitude": 150.85544769999998
+    "latitude": -33.9520144,
+    "longitude": 150.8557707
+  },
+  {
+    "trading_name": "Direct Chemist Outlet Revesby",
+    "licensee": "Direct Chemist Outlet Revesby",
+    "premises_details": "21-23 Revesby Place Revesby NSW 2212 (Business)",
+    "address": "21-23 Revesby Place Revesby NSW 2212",
+    "suburb": "Revesby",
+    "postcode": "2212",
+    "owners": "Revesby Compounding Pharmacy Pty Ltd",
+    "financial_interests": "Salim Ghostin",
+    "start_date": "2015-08-12",
+    "registration_number": "PC0005194",
+    "latitude": -33.9536581,
+    "longitude": 151.0157265
   },
   {
     "trading_name": "Direct Chemist Outlet Sapphire Marketplace",
@@ -9611,8 +9695,8 @@
     "suburb": "WENTWORTH POINT",
     "postcode": "2127",
     "owners": "Wentworth Point Pharmacy Pty Limited",
-    "financial_interests": "Ahmad Maher Youssef Ali Youssef | Wael Ezat Mohamed Yusif",
-    "start_date": "2026-05-07",
+    "financial_interests": "Ahmad Maher Youssef Ali Youssef",
+    "start_date": "2025-09-26",
     "registration_number": "PC0030376",
     "latitude": -33.8251671,
     "longitude": 151.0786736
@@ -9628,8 +9712,22 @@
     "financial_interests": "",
     "start_date": "2002-05-08",
     "registration_number": "PC0025054",
-    "latitude": -33.7791654,
-    "longitude": 151.0527759
+    "latitude": -33.7799003,
+    "longitude": 151.0531896
+  },
+  {
+    "trading_name": "Discount Drug Store Lake Haven",
+    "licensee": "Discount Drug Store Lake Haven",
+    "premises_details": "Shop 113 Lake Haven Centre LAKE HAVEN NSW 2263 (Business)",
+    "address": "Shop 113 Lake Haven Centre LAKE HAVEN NSW 2263",
+    "suburb": "LAKE HAVEN",
+    "postcode": "2263",
+    "owners": "Mr Chemist Lake Haven 2 Pty Ltd",
+    "financial_interests": "Samuel Maher | Kaven Phung | Mina Magdy Mina | Eriny Ayoub",
+    "start_date": "2025-03-03",
+    "registration_number": "PC0025585",
+    "latitude": -33.2402242,
+    "longitude": 151.50351329999998
   },
   {
     "trading_name": "Discount Drug Store Rouse Hill - Family Medical Practice",
@@ -9740,8 +9838,8 @@
     "financial_interests": "Ann-Marie May | Aleksandar Gavriloski | Michael Kevin Connors",
     "start_date": "2011-11-09",
     "registration_number": "PC0026746",
-    "latitude": -32.9231776,
-    "longitude": 151.6943716
+    "latitude": -32.9225887,
+    "longitude": 151.6925059
   },
   {
     "trading_name": "Docs Megasave Chemist Newcastle",
@@ -9768,8 +9866,8 @@
     "financial_interests": "Harry John Badewitz Dodd | Linda Helen Badewitz-Dodd",
     "start_date": "2025-02-12",
     "registration_number": "PC0000742",
-    "latitude": -36.8880882,
-    "longitude": 149.9107161
+    "latitude": -36.88804466,
+    "longitude": 149.9110114
   },
   {
     "trading_name": "Dodds Pharmacy",
@@ -9796,8 +9894,8 @@
     "financial_interests": "Mahmoud Dayoub",
     "start_date": "2025-07-16",
     "registration_number": "PC0002961",
-    "latitude": -33.9933672,
-    "longitude": 151.1317178
+    "latitude": -33.9933583,
+    "longitude": 151.1317966
   },
   {
     "trading_name": "Donsworth's Pharmacy",
@@ -9810,8 +9908,8 @@
     "financial_interests": "",
     "start_date": "1995-07-25",
     "registration_number": "PC0002273",
-    "latitude": -33.763140899999996,
-    "longitude": 150.8696249
+    "latitude": -33.7633036,
+    "longitude": 150.8693202
   },
   {
     "trading_name": "Dora Creek Pharmacy",
@@ -9946,12 +10044,12 @@
     "address": "59A Boundary Road DUBBO NSW 2830",
     "suburb": "DUBBO",
     "postcode": "2830",
-    "owners": "Edwina Grace Capell | Angus John Koerstz | Timothy John Koerstz",
+    "owners": "Edwina Grace Barraclough | Angus John Koerstz | Timothy John Koerstz",
     "financial_interests": "",
     "start_date": "2022-07-26",
     "registration_number": "PC0016204",
-    "latitude": -32.2682149,
-    "longitude": 148.6102886
+    "latitude": -32.2682639,
+    "longitude": 148.6102601
   },
   {
     "trading_name": "Dulwich Hill Pharmacy",
@@ -9978,8 +10076,8 @@
     "financial_interests": "",
     "start_date": "1997-06-25",
     "registration_number": "PC0003912",
-    "latitude": -34.0324014,
-    "longitude": 150.8165975
+    "latitude": -34.0327316,
+    "longitude": 150.8163636
   },
   {
     "trading_name": "Earlwood Pharmacy",
@@ -10118,8 +10216,8 @@
     "financial_interests": "Mouthana Hijazin | Richard Chooi",
     "start_date": "2026-08-19",
     "registration_number": "PC0674087",
-    "latitude": -33.8737418,
-    "longitude": 151.2163075
+    "latitude": -33.8736521,
+    "longitude": 151.2161637
   },
   {
     "trading_name": "East Tamworth Pharmacy",
@@ -10174,8 +10272,8 @@
     "financial_interests": "Raymon Melad Morkos Mikhael",
     "start_date": "2021-02-03",
     "registration_number": "PC0015681",
-    "latitude": -33.945521,
-    "longitude": 151.22650059999998
+    "latitude": -33.9450958,
+    "longitude": 151.225968
   },
   {
     "trading_name": "Eastlakes Community Pharmacy",
@@ -10184,9 +10282,9 @@
     "address": "G07 Eastlakes North 16D Evans Avenue EASTLAKES NSW 2018",
     "suburb": "EASTLAKES",
     "postcode": "2018",
-    "owners": "Warren George Lee | Stanley Kin Wai Seeho",
-    "financial_interests": "",
-    "start_date": "1997-12-15",
+    "owners": "RED Healthcare Pty Ltd",
+    "financial_interests": "Nader Eltom | Boris Reztsov",
+    "start_date": "2026-07-29",
     "registration_number": "PC0009647",
     "latitude": -33.924504299999995,
     "longitude": 151.2118305
@@ -10342,8 +10440,8 @@
     "financial_interests": "Moussa Ashour | Maiwand Maswasskhel | Ahmad Tefaili",
     "start_date": "2026-01-23",
     "registration_number": "PC0023576",
-    "latitude": -33.743926699999996,
-    "longitude": 150.8093922
+    "latitude": -33.7435377,
+    "longitude": 150.8090552
   },
   {
     "trading_name": "Emu Plains Pharmacy",
@@ -10426,8 +10524,8 @@
     "financial_interests": "Raffaele Paul Milone",
     "start_date": "2024-09-24",
     "registration_number": "PC1280712",
-    "latitude": -33.8992167,
-    "longitude": 151.1709612
+    "latitude": -33.89884577,
+    "longitude": 151.1757836
   },
   {
     "trading_name": "Entrada Pharmacy",
@@ -10444,20 +10542,6 @@
     "longitude": 151.00557279999998
   },
   {
-    "trading_name": "Epic Pharmacy Lismore",
-    "licensee": "Epic Pharmacy Lismore",
-    "premises_details": "St Vincents Private Hospital Suite 1,Level 1, Dalley Street LISMORE NSW 2480 (Business)",
-    "address": "Part KG Lawrence Building\r\nUpper Floor Level\r\nSt Vincent's Private Hospital\r\nDalley Street LISMORE NSW 2480",
-    "suburb": "LISMORE",
-    "postcode": "2480",
-    "owners": "Cathie Reid Pty Ltd",
-    "financial_interests": "Catherine Gay Reid",
-    "start_date": "2008-06-09",
-    "registration_number": "PC0024847",
-    "latitude": -28.8103156,
-    "longitude": 153.28590069999998
-  },
-  {
     "trading_name": "Epic Pharmacy Newcastle",
     "licensee": "Epic Pharmacy Newcastle",
     "premises_details": "Pharmacy Suite Part Ground Floor Newcastle Private Hospital 14 Lookout Road NEW LAMBTON NSW 2305 (Business)",
@@ -10470,20 +10554,6 @@
     "registration_number": "PC0028411",
     "latitude": -32.922553,
     "longitude": 151.698684
-  },
-  {
-    "trading_name": "Epic Pharmacy Northern Beaches",
-    "licensee": "Epic Pharmacy Northern Beaches",
-    "premises_details": "Pharmacy Ground Floor, Northern Beaches Hospital 105 Frenchs Forest Road West FRENCHS FOREST NSW 2086 (Business)",
-    "address": "Pharmacy Ground Floor, Northern Beaches Hospital 105 Frenchs Forest Road West FRENCHS FOREST NSW 2086",
-    "suburb": "FRENCHS FOREST",
-    "postcode": "2086",
-    "owners": "SG Pharmacies Pty Ltd",
-    "financial_interests": "Stuart Anthony Giles",
-    "start_date": "2018-07-23",
-    "registration_number": "PC0030377",
-    "latitude": -33.7506421,
-    "longitude": 151.2330957
   },
   {
     "trading_name": "Eric Sim Pharmacy",
@@ -10544,7 +10614,7 @@
   {
     "trading_name": "Ettalong Pharmacy",
     "licensee": "Ettalong Pharmacy",
-    "premises_details": "249 Ocean View Road ETTALONG BEACH NSW 2257 (Business)",
+    "premises_details": "1-2, 249 Ocean View Road Ettalong Beach NSW 2257 (Business)",
     "address": "1-2, 249 Ocean View Road Ettalong Beach NSW 2257",
     "suburb": "Ettalong Beach",
     "postcode": "2257",
@@ -10622,8 +10692,8 @@
     "financial_interests": "Romel Yousef",
     "start_date": "2011-03-09",
     "registration_number": "PC0020379",
-    "latitude": -33.8680403,
-    "longitude": 150.953341
+    "latitude": -33.8676079,
+    "longitude": 150.9527183
   },
   {
     "trading_name": "Fairlight Pharmacy",
@@ -10646,7 +10716,7 @@
     "address": "81-83 Richmond Road BLACKTOWN NSW 2148",
     "suburb": "BLACKTOWN",
     "postcode": "2148",
-    "owners": "Aliina Pty Ltd",
+    "owners": "ALIINA PTY LTD",
     "financial_interests": "Neelam Swastika Prasad",
     "start_date": "2016-09-06",
     "registration_number": "PC0030299",
@@ -10660,7 +10730,7 @@
     "address": "Pharmacy Space Tottenham MPS Lot 10 Moodana Street TOTTENHAM NSW 2873",
     "suburb": "TOTTENHAM",
     "postcode": "2873",
-    "owners": "Aliina Pty Ltd",
+    "owners": "ALIINA PTY LTD",
     "financial_interests": "Neelam Swastika Prasad",
     "start_date": "2020-06-15",
     "registration_number": "PC0030471",
@@ -10674,7 +10744,7 @@
     "address": "Pharmacy Space, Tullamore MPS 1 Hinkler Street TULLAMORE NSW 2874",
     "suburb": "TULLAMORE",
     "postcode": "2874",
-    "owners": "Aliina Pty Ltd",
+    "owners": "ALIINA PTY LTD",
     "financial_interests": "Neelam Swastika Prasad",
     "start_date": "2020-06-15",
     "registration_number": "PC0030470",
@@ -10744,9 +10814,9 @@
     "address": "Ground Floor Shop Premises\r\n19 Farmborough Road UNANDERRA NSW 2526",
     "suburb": "UNANDERRA",
     "postcode": "2526",
-    "owners": "Markos Tziotis",
+    "owners": "Barry Bahram Hashemi",
     "financial_interests": "",
-    "start_date": "1900-01-01",
+    "start_date": "2026-06-03",
     "registration_number": "PC0025225",
     "latitude": -34.459295399999995,
     "longitude": 150.83974709999998
@@ -10758,12 +10828,12 @@
     "address": "Shop B 206 Farnham Road QUAKERS HILL NSW 2763",
     "suburb": "QUAKERS HILL",
     "postcode": "2763",
-    "owners": "Man Kam Ho",
-    "financial_interests": "",
-    "start_date": "2004-03-10",
+    "owners": "Quakers Hill Pharmacy Holdings Pty Ltd",
+    "financial_interests": "Mahmoud Kaoutarani | Yasir Mohammed Thamir Al-Aberi",
+    "start_date": "2026-07-03",
     "registration_number": "PC0024829",
-    "latitude": -33.7261835,
-    "longitude": 150.9049227
+    "latitude": -33.7262745,
+    "longitude": 150.904767
   },
   {
     "trading_name": "Faulconbridge Pharmacy",
@@ -10986,8 +11056,8 @@
     "financial_interests": "",
     "start_date": "2022-02-21",
     "registration_number": "PC0027790",
-    "latitude": -35.1487978,
-    "longitude": 147.4659785
+    "latitude": -35.1490558,
+    "longitude": 147.4657671
   },
   {
     "trading_name": "Forest Mall Prescription Centre",
@@ -11104,13 +11174,13 @@
   {
     "trading_name": "Freshwater Village Pharmacy",
     "licensee": "Freshwater Village Pharmacy",
-    "premises_details": "23 Lawrence Street Freshwater NSW 2096 (Business)",
+    "premises_details": "Ground Floor, 23 Lawrence Street Freshwater NSW 2096 (Business)",
     "address": "Ground Floor, 23 Lawrence Street Freshwater NSW 2096",
     "suburb": "Freshwater",
     "postcode": "2096",
-    "owners": "Martin Edwin Brook",
-    "financial_interests": "",
-    "start_date": "2015-05-13",
+    "owners": "Superpharmt Pty Ltd",
+    "financial_interests": "Warren Matthew Turner | David Hoang | Kaveh Sarraf",
+    "start_date": "2026-08-07",
     "registration_number": "PC0018039",
     "latitude": -33.7787301,
     "longitude": 151.28438169999998
@@ -11118,7 +11188,7 @@
   {
     "trading_name": "Friendly Pharmacy Concord",
     "licensee": "Friendly Pharmacy Concord",
-    "premises_details": "63 Majors Bay Road CONCORD NSW 2137 (Business)",
+    "premises_details": "Shop 1\r\n63 Majors Bay Road CONCORD NSW 2137 (Business)",
     "address": "Shop 1\r\n63 Majors Bay Road CONCORD NSW 2137",
     "suburb": "CONCORD",
     "postcode": "2137",
@@ -11174,7 +11244,7 @@
   {
     "trading_name": "Fuzes Pharmacy Outlet",
     "licensee": "Fuzes Pharmacy Outlet",
-    "premises_details": "179 Glebe Point Road GLEBE NSW 2037 (Business)",
+    "premises_details": "Ground floor only shop at 179 Glebe Point Road GLEBE NSW 2037 (Business)",
     "address": "Ground floor only shop at 179 Glebe Point Road GLEBE NSW 2037",
     "suburb": "GLEBE",
     "postcode": "2037",
@@ -11234,9 +11304,9 @@
     "address": "Shop 2A 346 Galston Road GALSTON NSW 2159",
     "suburb": "GALSTON",
     "postcode": "2159",
-    "owners": "Walter George Shortis",
-    "financial_interests": "",
-    "start_date": "2008-01-09",
+    "owners": "Shortkang Pty Ltd",
+    "financial_interests": "Walter George Shortis",
+    "start_date": "2026-08-25",
     "registration_number": "PC0027511",
     "latitude": -33.652558899999995,
     "longitude": 151.0464659
@@ -11322,8 +11392,8 @@
     "financial_interests": "Olivia Kate Jarman | Stephen Boyle",
     "start_date": "2024-06-03",
     "registration_number": "PC0030508",
-    "latitude": -32.7643737,
-    "longitude": 151.528717
+    "latitude": -32.7638267,
+    "longitude": 151.5283318
   },
   {
     "trading_name": "Gladesville Pharmacy",
@@ -11346,9 +11416,9 @@
     "address": "Shop 4 4 Ashton Street GLADSTONE NSW 2440",
     "suburb": "GLADSTONE",
     "postcode": "2440",
-    "owners": "Gladstone Community Pharmacy Pty Ltd",
-    "financial_interests": "Benjamin J-Minn Kang | Jason Wei-Jun Chew",
-    "start_date": "2021-02-15",
+    "owners": "AM Pharmacies Pty Ltd",
+    "financial_interests": "Asad Mehmood",
+    "start_date": "2026-06-29",
     "registration_number": "PC0028501",
     "latitude": -31.021548400000004,
     "longitude": 152.94878309999999
@@ -11406,8 +11476,8 @@
     "financial_interests": "Eric Dennis Wong",
     "start_date": "2023-04-29",
     "registration_number": "PC0013392",
-    "latitude": -33.886136,
-    "longitude": 151.27334720000002
+    "latitude": -33.8861623,
+    "longitude": 151.2732451
   },
   {
     "trading_name": "Glenbrook Village Pharmacy",
@@ -11462,8 +11532,8 @@
     "financial_interests": "",
     "start_date": "2000-03-08",
     "registration_number": "PC0002611",
-    "latitude": -34.746313,
-    "longitude": 150.82724
+    "latitude": -34.74623274,
+    "longitude": 150.826949
   },
   {
     "trading_name": "Glenorie Pharmacy",
@@ -11515,7 +11585,7 @@
     "suburb": "GLOUCESTER",
     "postcode": "2422",
     "owners": "RSW Gloucester Investments Pty Ltd",
-    "financial_interests": "Islam Khaled Khalefa Abdelmaged | Ramez Ramses Loutfy Hanna | Waseem Hany Bakheet Sedhom | Shaheer Hany Bakheet Sedhom",
+    "financial_interests": "Ramez Ramses Loutfy Hanna | Waseem Hany Bakheet Sedhom | Shaheer Hany Bakheet Sedhom",
     "start_date": "2023-08-01",
     "registration_number": "PC0000699",
     "latitude": -32.0066544,
@@ -11594,7 +11664,7 @@
   {
     "trading_name": "Good Price Pharmacy Warehouse Armidale Mall",
     "licensee": "Good Price Pharmacy Warehouse Armidale Mall",
-    "premises_details": "114 Dangar Street ARMIDALE NSW 2350 (Business)",
+    "premises_details": "115 Beardy Street Armidale NSW 2350 (Business)",
     "address": "115 Beardy Street Armidale NSW 2350",
     "suburb": "Armidale",
     "postcode": "2350",
@@ -11602,8 +11672,8 @@
     "financial_interests": "Hanh My Luu | Gregory John Willday",
     "start_date": "2017-07-12",
     "registration_number": "PC0002406",
-    "latitude": -30.5138336,
-    "longitude": 151.66481539999998
+    "latitude": -30.5137669,
+    "longitude": 151.6687271
   },
   {
     "trading_name": "Good Price Pharmacy Warehouse Broken Hill",
@@ -11770,8 +11840,8 @@
     "financial_interests": "Eric Christopher Ju-Hwei Ngo",
     "start_date": "2016-12-14",
     "registration_number": "PC0017131",
-    "latitude": -33.2582631,
-    "longitude": 151.5116711
+    "latitude": -33.25831062,
+    "longitude": 151.5117048
   },
   {
     "trading_name": "GoSupply Pharmacy",
@@ -11784,8 +11854,8 @@
     "financial_interests": "",
     "start_date": "2020-04-30",
     "registration_number": "PC0030463",
-    "latitude": -34.0366584,
-    "longitude": 151.08485919999998
+    "latitude": -34.02770049,
+    "longitude": 151.0919085
   },
   {
     "trading_name": "Goulburn Health Hub Pharmacy",
@@ -11814,20 +11884,6 @@
     "registration_number": "PC0016517",
     "latitude": -30.285383500000002,
     "longitude": 153.1333879
-  },
-  {
-    "trading_name": "GP Discount Pharmacy Warrawong",
-    "licensee": "GP Discount Pharmacy Warrawong",
-    "premises_details": "226-230 Cowper Street Warrawong NSW 2502 (Business)",
-    "address": "226-230 Cowper Street Warrawong NSW 2502",
-    "suburb": "Warrawong",
-    "postcode": "2502",
-    "owners": "Barry Bahram Hashemi",
-    "financial_interests": "",
-    "start_date": "2021-09-02",
-    "registration_number": "PC0017023",
-    "latitude": -34.4852451,
-    "longitude": 150.88689309999998
   },
   {
     "trading_name": "Grafton Prince Street Friendly Discount Pharmacy",
@@ -11878,7 +11934,7 @@
     "address": "Shop 4 11 Manning Street TUNCURRY NSW 2428",
     "suburb": "TUNCURRY",
     "postcode": "2428",
-    "owners": "GL Pharm One Pty Ltd | GL Pharm Two Pty Limited | GL Pharm Three Pty Ltd | GL Pharm Four Pty Ltd",
+    "owners": "GL Pharm One Pty Ltd | GL Pharm Two Pty Limited | GL 3 PTY LTD | GL Pharm Four Pty Ltd",
     "financial_interests": "David George Bainbridge | Fiona Alexandria Purcell | Rowan Stanley Thacker | Gavin Andrew Hodges",
     "start_date": "2024-07-16",
     "registration_number": "PC0009111",
@@ -11910,8 +11966,8 @@
     "financial_interests": "Susan Michelle Clarke",
     "start_date": "2019-07-09",
     "registration_number": "PC0030225",
-    "latitude": -31.456481399999998,
-    "longitude": 152.8974734
+    "latitude": -31.4564567,
+    "longitude": 152.8973742
   },
   {
     "trading_name": "Greenway Plaza Pharmacy",
@@ -11938,8 +11994,8 @@
     "financial_interests": "",
     "start_date": "1997-12-15",
     "registration_number": "PC0014166",
-    "latitude": -33.715753,
-    "longitude": 150.311072
+    "latitude": -33.7156693,
+    "longitude": 150.3111337
   },
   {
     "trading_name": "Greenwell Point Village Pharmacy",
@@ -11994,8 +12050,8 @@
     "financial_interests": "",
     "start_date": "2023-01-19",
     "registration_number": "PC0021054",
-    "latitude": -32.67722,
-    "longitude": 151.38842
+    "latitude": -32.6771819,
+    "longitude": 151.3884114
   },
   {
     "trading_name": "Greystanes Family Pharmacy",
@@ -12102,9 +12158,9 @@
     "address": "102 Bradley Street GUYRA NSW 2365",
     "suburb": "GUYRA",
     "postcode": "2365",
-    "owners": "Ductin Pty Ltd",
-    "financial_interests": "Quoc Ahn Vu Nguyen",
-    "start_date": "2016-02-10",
+    "owners": "GBTM GRP PTY LTD",
+    "financial_interests": "Tamer Ragaei Shafik Besada | Bahaa Samy Youssef Shokralla | Mina Adel Botross Khalil",
+    "start_date": "2026-12-24",
     "registration_number": "PC0014237",
     "latitude": -30.218061000000002,
     "longitude": 151.6714921
@@ -12218,8 +12274,8 @@
     "financial_interests": "Anthony Penton Piggott",
     "start_date": "2011-04-13",
     "registration_number": "PC0001794",
-    "latitude": -32.9356328,
-    "longitude": 151.73954419999998
+    "latitude": -32.93624415,
+    "longitude": 151.7393359
   },
   {
     "trading_name": "Hammondville Discount Pharmacy",
@@ -12414,8 +12470,8 @@
     "financial_interests": "",
     "start_date": "2025-09-04",
     "registration_number": "PC0010828",
-    "latitude": -33.965218,
-    "longitude": 151.1342
+    "latitude": -33.9648162,
+    "longitude": 151.1323189
   },
   {
     "trading_name": "HealthHQ Bexley Pharmacy",
@@ -12470,8 +12526,8 @@
     "financial_interests": "",
     "start_date": "2015-02-11",
     "registration_number": "PC0028519",
-    "latitude": -32.9651423,
-    "longitude": 151.69383019999998
+    "latitude": -32.9640579,
+    "longitude": 151.6938439
   },
   {
     "trading_name": "HealthSave Chemist Copacabana",
@@ -12582,8 +12638,8 @@
     "financial_interests": "",
     "start_date": "2021-02-03",
     "registration_number": "PC0026728",
-    "latitude": -33.7025929,
-    "longitude": 151.1125782
+    "latitude": -33.7026606,
+    "longitude": 151.1125664
   },
   {
     "trading_name": "Healthylife Pharmacy Mona Vale",
@@ -12635,7 +12691,7 @@
     "suburb": "PENRITH",
     "postcode": "2750",
     "owners": "High Street Family Pharmacy Holdings Pty Ltd",
-    "financial_interests": "Sunit Anil Ruparelia | Lindsey Alexander Clark",
+    "financial_interests": "Sunit Anil Ruparelia",
     "start_date": "2015-08-31",
     "registration_number": "PC0030252",
     "latitude": -33.7549932,
@@ -12662,9 +12718,9 @@
     "address": "Shop 1, 182-184 High Street HILLSTON NSW 2675",
     "suburb": "HILLSTON",
     "postcode": "2675",
-    "owners": "Rafik Zaki Karas",
-    "financial_interests": "",
-    "start_date": "2022-04-14",
+    "owners": "Hillston Regional Pharmacy Pty Ltd",
+    "financial_interests": "Angelique Hue Myyrylainen",
+    "start_date": "2026-09-08",
     "registration_number": "PC0002424",
     "latitude": -33.485529299999996,
     "longitude": 145.53219199999998
@@ -12694,8 +12750,8 @@
     "financial_interests": "Andrew Mina",
     "start_date": "2019-06-12",
     "registration_number": "PC0030287",
-    "latitude": -33.9256878,
-    "longitude": 150.85552579999998
+    "latitude": -33.92588554,
+    "longitude": 150.8555162
   },
   {
     "trading_name": "Hogan's Pharmacy",
@@ -12862,8 +12918,8 @@
     "financial_interests": "Mouhamed Ali Elzmeter",
     "start_date": "2025-03-13",
     "registration_number": "PC0022328",
-    "latitude": -33.8304257,
-    "longitude": 151.0466806
+    "latitude": -33.8308671,
+    "longitude": 151.0468252
   },
   {
     "trading_name": "Howles Pharmacy",
@@ -12992,6 +13048,20 @@
     "longitude": 151.1512088
   },
   {
+    "trading_name": "Huntlee Pharmacy",
+    "licensee": "Huntlee Pharmacy",
+    "premises_details": "Shop 1 Huntlee Town Centre 22 Empire Street BRANXTON NSW 2335 (Business)",
+    "address": "Shop 1 Huntlee Town Centre 22 Empire Street BRANXTON NSW 2335",
+    "suburb": "BRANXTON",
+    "postcode": "2335",
+    "owners": "HTLP Pty Ltd",
+    "financial_interests": "Spancetas PTY Ltd | Luttenberger Pharm Pty Ltd | Kurt Josef Luttenberger | Christopher James Piggott",
+    "start_date": "2022-11-17",
+    "registration_number": "PC0030475",
+    "latitude": -32.6698934,
+    "longitude": 151.3507552
+  },
+  {
     "trading_name": "Hurlstone Park Pharmacy",
     "licensee": "Hurlstone Park Pharmacy",
     "premises_details": "302 Old Canterbury Road HURLSTONE PARK NSW 2193 (Business)",
@@ -13030,8 +13100,8 @@
     "financial_interests": "",
     "start_date": "2023-06-13",
     "registration_number": "PC0017292",
-    "latitude": -33.7756755,
-    "longitude": 151.26303149999998
+    "latitude": -33.7755042,
+    "longitude": 151.2629317
   },
   {
     "trading_name": "Iluka Pharmacy",
@@ -13296,22 +13366,8 @@
     "financial_interests": "Zariya Jalal-Wong | Kyle Andrew Wood",
     "start_date": "2025-07-21",
     "registration_number": "PC0022784",
-    "latitude": -28.6438289,
-    "longitude": 153.61250080000002
-  },
-  {
-    "trading_name": "Junction Fair Pharmacy",
-    "licensee": "Junction Fair Pharmacy",
-    "premises_details": "18 Junction Fair  Union Street THE JUNCTION NSW 2291 (Business)",
-    "address": "18 Junction Fair  Union Street THE JUNCTION NSW 2291",
-    "suburb": "THE JUNCTION",
-    "postcode": "2291",
-    "owners": "Moschakis Pharm (NSW) Pty Ltd | Went Pharm Pty Ltd",
-    "financial_interests": "David Robert Went | Peter Ion Moschakis",
-    "start_date": "2009-02-11",
-    "registration_number": "PC0013712",
-    "latitude": -32.938325899999995,
-    "longitude": 151.7587298
+    "latitude": -28.6427374,
+    "longitude": 153.6124357
   },
   {
     "trading_name": "Junee Capital Chemist",
@@ -13340,6 +13396,20 @@
     "registration_number": "PC0030524",
     "latitude": -34.8670852,
     "longitude": 147.582809
+  },
+  {
+    "trading_name": "JustMeds Specialty Pharmacy",
+    "licensee": "JustMeds Specialty Pharmacy",
+    "premises_details": "Ground Floor, 783 Military Road MOSMAN NSW 2088 (Business)",
+    "address": "Ground Floor, 783 Military Road MOSMAN NSW 2088",
+    "suburb": "MOSMAN",
+    "postcode": "2088",
+    "owners": "AD Vitam Pty Limited",
+    "financial_interests": "Stephen John Lester Rabe | Ameena Gilhotra",
+    "start_date": "2018-12-21",
+    "registration_number": "PC0014602",
+    "latitude": -33.8305629,
+    "longitude": 151.2439712
   },
   {
     "trading_name": "K V Pharmacy",
@@ -13408,8 +13478,8 @@
     "financial_interests": "Gregory Prithviraj Emmanuel",
     "start_date": "2026-02-18",
     "registration_number": "PC0027331",
-    "latitude": -34.736737999999995,
-    "longitude": 150.53355
+    "latitude": -34.7366868,
+    "longitude": 150.5338234
   },
   {
     "trading_name": "Kareela Community Pharmacy",
@@ -13480,20 +13550,6 @@
     "registration_number": "PC0009263",
     "latitude": -34.4147451,
     "longitude": 150.87207909999998
-  },
-  {
-    "trading_name": "Keirle's Pharmacy",
-    "licensee": "Keirle's Pharmacy",
-    "premises_details": "31 Nanima Crescent WELLINGTON NSW 2820 (Business)",
-    "address": "31 Nanima Crescent WELLINGTON NSW 2820",
-    "suburb": "WELLINGTON",
-    "postcode": "2820",
-    "owners": "Wellington Rx Pty Ltd",
-    "financial_interests": "Jack Robert William Buckley | Lachlan James Pettiford | Robert John Turner",
-    "start_date": "2024-11-26",
-    "registration_number": "PC0003252",
-    "latitude": -32.5528867,
-    "longitude": 148.94237339999998
   },
   {
     "trading_name": "Kellyville Chemist",
@@ -13716,8 +13772,8 @@
     "financial_interests": "",
     "start_date": "2018-12-04",
     "registration_number": "PC0030194",
-    "latitude": -33.8752536,
-    "longitude": 151.22247160000003
+    "latitude": -33.8749923,
+    "longitude": 151.2225354
   },
   {
     "trading_name": "Kings Langley Discount Drug Store",
@@ -13800,8 +13856,8 @@
     "financial_interests": "",
     "start_date": "2011-01-12",
     "registration_number": "PC0003716",
-    "latitude": -33.943719099999996,
-    "longitude": 151.10201419999999
+    "latitude": -33.9419626,
+    "longitude": 151.1015319
   },
   {
     "trading_name": "Kingsway Compounding",
@@ -14084,6 +14140,20 @@
     "longitude": 151.00806749999998
   },
   {
+    "trading_name": "Lachlan Square Pharmacy",
+    "licensee": "Lachlan Square Pharmacy",
+    "premises_details": "Shop T03 Lachlan's Square Village 17 Halifax Street MACQUARIE PARK NSW 2113 (Business)",
+    "address": "Shop T03 Lachlan's Square Village 17 Halifax Street MACQUARIE PARK NSW 2113",
+    "suburb": "MACQUARIE PARK",
+    "postcode": "2113",
+    "owners": "Macquarie Park Pharmacy Pty Ltd",
+    "financial_interests": "Mohammed Ismail",
+    "start_date": "2026-12-02",
+    "registration_number": "PC0030496",
+    "latitude": -33.7928138,
+    "longitude": 151.1337455
+  },
+  {
     "trading_name": "Lake Albert Pharmacy",
     "licensee": "Lake Albert Pharmacy",
     "premises_details": "Shop 7 Lake Village Shopping Centre 39 Gregory Crescent WAGGA WAGGA NSW 2650 (Business)",
@@ -14178,8 +14248,8 @@
     "financial_interests": "Wassim Hijazi | Mohammad Hijazi | Belinda Le Nguyen",
     "start_date": "2022-12-07",
     "registration_number": "PC0022202",
-    "latitude": -33.8146711,
-    "longitude": 151.16807269999998
+    "latitude": -33.8144011,
+    "longitude": 151.1696971
   },
   {
     "trading_name": "Lane Cove Compounding and Wellness Chemist",
@@ -14234,8 +14304,8 @@
     "financial_interests": "Soma Saeed | Amir Ghamoushiramandi",
     "start_date": "2024-07-25",
     "registration_number": "PC0003681",
-    "latitude": -33.813516199999995,
-    "longitude": 151.09674640000003
+    "latitude": -33.81487619,
+    "longitude": 151.1071838
   },
   {
     "trading_name": "Lawlers Wholelife Pharmacy and Health Foods",
@@ -14244,9 +14314,9 @@
     "address": "Shop 9B Ground Floor Dee Why Market Shopping Centre 27-33 Oaks Avenue DEE WHY NSW 2099",
     "suburb": "DEE WHY",
     "postcode": "2099",
-    "owners": "Anthony John Lawler | Justin Damian Lawler | Sally Alexandra Sheehan",
-    "financial_interests": "",
-    "start_date": "2020-11-11",
+    "owners": "L W Wellness Pty Ltd",
+    "financial_interests": "Justin Damian Lawler",
+    "start_date": "2026-08-19",
     "registration_number": "PC0030483",
     "latitude": -33.7539389,
     "longitude": 151.287567
@@ -14272,9 +14342,9 @@
     "address": "113 Pine Avenue LEETON NSW 2705",
     "suburb": "LEETON",
     "postcode": "2705",
-    "owners": "PRS Pharma 1 Pty Ltd | NIA & Company Pty Ltd | Joseph Cerra",
-    "financial_interests": "Paul Robert Sidhom | Tejaskumar Maheshbhai Patel",
-    "start_date": "2018-10-02",
+    "owners": "PRS Pharma 1 Pty Ltd | NIA | Slavin Degens Pty Ltd | Grace CS Pty Ltd | Joseph Cerra",
+    "financial_interests": "Paul Robert Sidhom | Tejaskumar Maheshbhai Patel | Yulina Rachael Momosaki Degens | Soundarya Pallipattu",
+    "start_date": "2026-11-10",
     "registration_number": "PC0018557",
     "latitude": -34.5513818,
     "longitude": 146.4046493
@@ -14286,12 +14356,12 @@
     "address": "Pad Site 1 Leeton Market Place 2-10 Acacia Avenue LEETON NSW 2705",
     "suburb": "LEETON",
     "postcode": "2705",
-    "owners": "PRS Pharma 1 Pty Ltd | NIA & Company Pty Ltd | Joseph Cerra",
-    "financial_interests": "Paul Robert Sidhom | Tejaskumar Maheshbhai Patel",
-    "start_date": "2018-10-02",
+    "owners": "PRS Pharma 1 Pty Ltd | NIA | Slavin Degens Pty Ltd | Grace CS Pty Ltd | Joseph Cerra",
+    "financial_interests": "Paul Robert Sidhom | Tejaskumar Maheshbhai Patel | Yulina Rachael Momosaki Degens | Soundarya Pallipattu",
+    "start_date": "2026-11-10",
     "registration_number": "PC0007518",
-    "latitude": -34.5522151,
-    "longitude": 146.3981226
+    "latitude": -34.5520447,
+    "longitude": 146.3978101
   },
   {
     "trading_name": "Leichhardt Chemist",
@@ -14346,8 +14416,8 @@
     "financial_interests": "Kieran Patrick Bradfield | Nilesh Jattan",
     "start_date": "2020-05-22",
     "registration_number": "PC0030467",
-    "latitude": -28.8075045,
-    "longitude": 153.5823571
+    "latitude": -28.8071026,
+    "longitude": 153.5826093
   },
   {
     "trading_name": "Leppington Pharmacy",
@@ -14374,8 +14444,8 @@
     "financial_interests": "BELROSE SUPA PHARMACY PTY LIMITED | ANRU ENTERPRISES PTY LTD | CORMACK & CO ENTERPRISES PTY LTD | CHRIS HIRAYA PTY LTD | Annie Cheng | Jenna Maree Cormack | Christopher Hernandez | Brendan Joseph Michael O'Loughlin",
     "start_date": "2023-09-21",
     "registration_number": "PC1261062",
-    "latitude": -33.9618724,
-    "longitude": 150.8060596
+    "latitude": -33.9617132,
+    "longitude": 150.8057933
   },
   {
     "trading_name": "Lethbridge Park Pharmacy",
@@ -14696,8 +14766,8 @@
     "financial_interests": "Arthur Chigbo Okoye",
     "start_date": "2018-10-26",
     "registration_number": "PC0027880",
-    "latitude": -33.8836407,
-    "longitude": 150.6935738
+    "latitude": -33.8836915,
+    "longitude": 150.6937586
   },
   {
     "trading_name": "Lugarno Pharmacy",
@@ -14724,8 +14794,8 @@
     "financial_interests": "",
     "start_date": "2015-10-14",
     "registration_number": "PC0022015",
-    "latitude": -33.9311784,
-    "longitude": 150.8960534
+    "latitude": -33.9310244,
+    "longitude": 150.896815
   },
   {
     "trading_name": "Macksville Pharmacy",
@@ -14994,20 +15064,6 @@
     "longitude": 150.8998037
   },
   {
-    "trading_name": "Marilyn's Pharmacy",
-    "licensee": "Marilyn's Pharmacy",
-    "premises_details": "31 Brolga Place COLEAMBALLY NSW 2707 (Business)",
-    "address": "31 Brolga Place COLEAMBALLY NSW 2707",
-    "suburb": "COLEAMBALLY",
-    "postcode": "2707",
-    "owners": "Ki Mi A Pharmaceutical Pty Limited",
-    "financial_interests": "Ross David Myers",
-    "start_date": "2025-10-07",
-    "registration_number": "PC0009343",
-    "latitude": -34.8062464,
-    "longitude": 145.8807838
-  },
-  {
     "trading_name": "Maroubra Family Pharmacy",
     "licensee": "Maroubra Family Pharmacy",
     "premises_details": "327 Malabar Road MAROUBRA NSW 2035 (Business)",
@@ -15186,8 +15242,8 @@
     "financial_interests": "Liam Peter Bonner",
     "start_date": "2025-02-27",
     "registration_number": "PC1285142",
-    "latitude": -28.627595799999998,
-    "longitude": 153.0021973
+    "latitude": -28.62609112,
+    "longitude": 153.0031799
   },
   {
     "trading_name": "Meadows Pharmacy",
@@ -15326,8 +15382,8 @@
     "financial_interests": "Ramez Amir Guirguis Mattha | Lisa Ann Mattha",
     "start_date": "2017-01-30",
     "registration_number": "PC0030319",
-    "latitude": -33.719765599999995,
-    "longitude": 150.84091569999998
+    "latitude": -33.7205095,
+    "longitude": 150.8410134
   },
   {
     "trading_name": "Medicines R Us Chemist - Penrith",
@@ -15354,8 +15410,8 @@
     "financial_interests": "Ibram Tharwat Sobhy Zakhary Saleeb | Lisa Ann Mattha",
     "start_date": "2024-10-14",
     "registration_number": "PC0022766",
-    "latitude": -33.769896599999996,
-    "longitude": 150.6729235
+    "latitude": -33.7530829,
+    "longitude": 150.7018799
   },
   {
     "trading_name": "Medicines R Us Chemist - Richmond Road",
@@ -15424,8 +15480,8 @@
     "financial_interests": "Niti Bhargav Trivedi",
     "start_date": "2025-06-06",
     "registration_number": "PC1289717",
-    "latitude": -33.8739595,
-    "longitude": 151.2235772
+    "latitude": -33.87399553,
+    "longitude": 151.2236273
   },
   {
     "trading_name": "Mediplus Community Pharmacy Darlington Point",
@@ -15575,11 +15631,11 @@
     "suburb": "MERRYLANDS",
     "postcode": "2160",
     "owners": "Mr Chemist Merrylands Pty Ltd",
-    "financial_interests": "Eva Eskaros | Michael Makram Hakim Abid",
+    "financial_interests": "Michael Makram Hakim Abid",
     "start_date": "2023-08-15",
     "registration_number": "PC0030393",
-    "latitude": -33.8334557,
-    "longitude": 150.9925951
+    "latitude": -33.8334811,
+    "longitude": 150.9927395
   },
   {
     "trading_name": "Metcentre Pharmacy",
@@ -15592,8 +15648,8 @@
     "financial_interests": "",
     "start_date": "2008-03-12",
     "registration_number": "PC0013187",
-    "latitude": -33.8649714,
-    "longitude": 151.2071727
+    "latitude": -33.8649535,
+    "longitude": 151.207139
   },
   {
     "trading_name": "Metropolitan Pharmacy Services",
@@ -15914,8 +15970,8 @@
     "financial_interests": "Leanne Janvier Pratt | Shereen Gomes",
     "start_date": "2026-05-20",
     "registration_number": "PC0005238",
-    "latitude": -36.2354738,
-    "longitude": 149.1253018
+    "latitude": -36.2360482,
+    "longitude": 149.1253116
   },
   {
     "trading_name": "Moodie's Pharmacy",
@@ -15970,8 +16026,8 @@
     "financial_interests": "",
     "start_date": "2016-09-14",
     "registration_number": "PC0022613",
-    "latitude": -33.9330496,
-    "longitude": 150.9495747
+    "latitude": -33.9336405,
+    "longitude": 150.948781
   },
   {
     "trading_name": "Moree Amcal Pharmacy",
@@ -16064,8 +16120,8 @@
     "address": "Shop 2 12 Clarence Street MOSS VALE NSW 2577",
     "suburb": "MOSS VALE",
     "postcode": "2577",
-    "owners": "Moss Vale Pharmacy Pty Ltd",
-    "financial_interests": "Nicholas James Knowles | Robert Bruce Shakeshaft",
+    "owners": "MOSS VALE PHARMACY PTY LTD",
+    "financial_interests": "Nicholas James Knowles | Robert Bruce Shakeshaft | Thomas Jack Adamson | Charles Beovich",
     "start_date": "2011-04-13",
     "registration_number": "PC0006664",
     "latitude": -34.5480544,
@@ -16110,8 +16166,8 @@
     "financial_interests": "Erica Ong | Jason Ong",
     "start_date": "2025-10-20",
     "registration_number": "PC0009941",
-    "latitude": -33.7680735,
-    "longitude": 150.8221838
+    "latitude": -33.7679717,
+    "longitude": 150.8220972
   },
   {
     "trading_name": "Mt Kuring-gai Village Pharmacy",
@@ -16138,8 +16194,8 @@
     "financial_interests": "",
     "start_date": "1998-08-13",
     "registration_number": "PC0019134",
-    "latitude": -33.7196863,
-    "longitude": 150.7103583
+    "latitude": -33.719956,
+    "longitude": 150.7100897
   },
   {
     "trading_name": "Mt Pritchard Pharmacy",
@@ -16250,8 +16306,8 @@
     "financial_interests": "",
     "start_date": "2011-02-09",
     "registration_number": "PC0028654",
-    "latitude": -28.552842899999998,
-    "longitude": 153.5000456
+    "latitude": -28.55287684,
+    "longitude": 153.5000581
   },
   {
     "trading_name": "Mungindi Chemist",
@@ -16261,7 +16317,7 @@
     "suburb": "MUNGINDI",
     "postcode": "2406",
     "owners": "GSDE Investments Pty Ltd",
-    "financial_interests": "Daniel Eskander | George Shehata",
+    "financial_interests": "Daniel Eskander",
     "start_date": "2015-09-09",
     "registration_number": "PC0026539",
     "latitude": -28.976882900000003,
@@ -16316,9 +16372,9 @@
     "address": "73 Mayne Street MURRURUNDI NSW 2338",
     "suburb": "MURRURUNDI",
     "postcode": "2338",
-    "owners": "TPP Healthcare Pty Ltd",
-    "financial_interests": "Thai Phuc Pham",
-    "start_date": "2022-02-25",
+    "owners": "Pharmacy Max Pty Ltd",
+    "financial_interests": "Gabrielle Antonia Davern | Wanho Noh",
+    "start_date": "2026-08-20",
     "registration_number": "PC0000215",
     "latitude": -31.764885699999997,
     "longitude": 150.8380257
@@ -16362,8 +16418,22 @@
     "financial_interests": "Aujen Yalda",
     "start_date": "2026-06-18",
     "registration_number": "PC0678329",
-    "latitude": -33.8196892,
-    "longitude": 151.0193669
+    "latitude": -33.8196389,
+    "longitude": 151.0193341
+  },
+  {
+    "trading_name": "My Local Chemist",
+    "licensee": "My Local Chemist",
+    "premises_details": "Part of the Premises situated at 313-317 Blaxland Rd Ryde NSW 2112 (Business)",
+    "address": "Part of the Premises situated at 313-317 Blaxland Rd Ryde NSW 2112",
+    "suburb": "Ryde",
+    "postcode": "2112",
+    "owners": "MEDS DIRECT PTY LTD",
+    "financial_interests": "Aujen Yalda",
+    "start_date": "2026-11-05",
+    "registration_number": "PC0689906",
+    "latitude": -33.8045124,
+    "longitude": 151.1043162
   },
   {
     "trading_name": "My Pharmacy Yass",
@@ -16432,8 +16502,8 @@
     "financial_interests": "Hany Talaat Amin Botros | Manuel Matta",
     "start_date": "2019-10-28",
     "registration_number": "PC0024910",
-    "latitude": -32.6519142,
-    "longitude": 152.1503559
+    "latitude": -32.651881,
+    "longitude": 152.150487
   },
   {
     "trading_name": "MyCare Jannali Pharmacy",
@@ -16530,8 +16600,8 @@
     "financial_interests": "Joshua Terry Plumbe | Raafat Tharwat Sobhy Nazir",
     "start_date": "2023-10-18",
     "registration_number": "PC0030480",
-    "latitude": -30.138059,
-    "longitude": 153.0071466
+    "latitude": -30.1381883,
+    "longitude": 153.0073505
   },
   {
     "trading_name": "Narellan Chemist",
@@ -16544,8 +16614,8 @@
     "financial_interests": "Ruda Dhahir | Habib Turk",
     "start_date": "2021-05-10",
     "registration_number": "PC0021385",
-    "latitude": -34.0444952,
-    "longitude": 150.73718689999998
+    "latitude": -34.0419792,
+    "longitude": 150.7365746
   },
   {
     "trading_name": "Narooma Pharmacy",
@@ -16600,8 +16670,8 @@
     "financial_interests": "Michael James Dixon | Bonsa Hangassa Ahmed",
     "start_date": "2024-07-05",
     "registration_number": "PC0010882",
-    "latitude": -34.7467225,
-    "longitude": 146.55353449999998
+    "latitude": -34.74666124,
+    "longitude": 146.5535401
   },
   {
     "trading_name": "Narromine Pharmacy",
@@ -16642,8 +16712,8 @@
     "financial_interests": "",
     "start_date": "1999-01-25",
     "registration_number": "PC0012911",
-    "latitude": -33.7129269,
-    "longitude": 150.97222309999998
+    "latitude": -33.7128724,
+    "longitude": 150.9728521
   },
   {
     "trading_name": "Natura Dispensary",
@@ -16670,8 +16740,8 @@
     "financial_interests": "Diana Kim Boot",
     "start_date": "2026-09-17",
     "registration_number": "PC0689492",
-    "latitude": -33.7646078,
-    "longitude": 151.2757633
+    "latitude": -33.764294500000005,
+    "longitude": 151.27580949999998
   },
   {
     "trading_name": "Neeta City Soul Pattinson Chemist",
@@ -16802,13 +16872,13 @@
   {
     "trading_name": "Nick Knowles Pharmacist Advice",
     "licensee": "Nick Knowles Pharmacist Advice",
-    "premises_details": "Shop 3 Woodville House Clarence Street MOSS VALE NSW 2577 (Business)",
+    "premises_details": "Shop 3 Woodville House, 17-19 Clarence Street MOSS VALE NSW 2577 (Business)",
     "address": "Shop 3 Woodville House, 17-19 Clarence Street MOSS VALE NSW 2577",
     "suburb": "MOSS VALE",
     "postcode": "2577",
-    "owners": "Moss Vale Pharmacy Pty Ltd",
-    "financial_interests": "Nicholas James Knowles | Robert Bruce Shakeshaft",
-    "start_date": "2014-12-10",
+    "owners": "MOSS VALE PHARMACY PTY LTD",
+    "financial_interests": "Nicholas James Knowles | Robert Bruce Shakeshaft | Thomas Jack Adamson | Charles Beovich",
+    "start_date": "2026-10-15",
     "registration_number": "PC0007536",
     "latitude": -34.549033,
     "longitude": 150.373448
@@ -16880,8 +16950,8 @@
     "financial_interests": "",
     "start_date": "2001-06-13",
     "registration_number": "PC0002835",
-    "latitude": -33.915090899999996,
-    "longitude": 150.9100794
+    "latitude": -33.9151364,
+    "longitude": 150.9101457
   },
   {
     "trading_name": "Normanhurst Pharmacy",
@@ -16928,16 +16998,16 @@
   {
     "trading_name": "North Nowra Pharmacy",
     "licensee": "North Nowra Pharmacy",
-    "premises_details": "9 & 10 North Nowra Shopping Centre McMahons Rd NORTH NOWRA NSW 2541 (Business)",
+    "premises_details": "Shops 9 and 10, North Nowra Shopping Centre, 9 McMahons Rd NORTH NOWRA NSW 2541 (Business)",
     "address": "Shops 9 and 10, North Nowra Shopping Centre, 9 McMahons Rd NORTH NOWRA NSW 2541",
     "suburb": "NORTH NOWRA",
     "postcode": "2541",
-    "owners": "Andrew Graham Wilson",
+    "owners": "Raphael Omoahe Aluede | John Christopher Mullan | Brett Engel Hofman | Macarthur Penrose | Luke Matthew Sutherland",
     "financial_interests": "",
-    "start_date": "2000-02-09",
+    "start_date": "2026-11-18",
     "registration_number": "PC0003163",
-    "latitude": -34.8580451,
-    "longitude": 150.5835046
+    "latitude": -34.8580364,
+    "longitude": 150.5834994
   },
   {
     "trading_name": "North Orange Discount Drug Store",
@@ -16960,9 +17030,9 @@
     "address": "Shop 2, 23-25 Bells Line of Road North Richmond NSW 2754",
     "suburb": "North Richmond",
     "postcode": "2754",
-    "owners": "Lu & Phil Pty Ltd",
-    "financial_interests": "Phillip Doueihi | Luana Isobel McFall",
-    "start_date": "2019-09-01",
+    "owners": "Healthwise Pharmacy Services Pty Ltd",
+    "financial_interests": "Haidar Al Ibadi",
+    "start_date": "2026-08-05",
     "registration_number": "PC0009291",
     "latitude": -33.5819517,
     "longitude": 150.721028
@@ -16978,8 +17048,8 @@
     "financial_interests": "Spiro Sakiris",
     "start_date": "2012-09-12",
     "registration_number": "PC0022337",
-    "latitude": -33.76916680000001,
-    "longitude": 151.0278992
+    "latitude": -33.7695087,
+    "longitude": 151.0263722
   },
   {
     "trading_name": "North Ryde Pharmacy",
@@ -17006,8 +17076,8 @@
     "financial_interests": "",
     "start_date": "2012-10-10",
     "registration_number": "PC0029563",
-    "latitude": -33.8210623,
-    "longitude": 151.1913499
+    "latitude": -33.8215624,
+    "longitude": 151.1914566
   },
   {
     "trading_name": "North Shore Pharmacy",
@@ -17020,8 +17090,8 @@
     "financial_interests": "Julie Rose Adams | Rebecca Godfrey | Scott Russell McGregor",
     "start_date": "2021-03-12",
     "registration_number": "PC0007091",
-    "latitude": -33.8210623,
-    "longitude": 151.1913499
+    "latitude": -33.8204044,
+    "longitude": 151.1905885
   },
   {
     "trading_name": "North Shore Pharmacy Roseville",
@@ -17258,8 +17328,8 @@
     "financial_interests": "Gavin Andrew Hodges",
     "start_date": "2017-07-12",
     "registration_number": "PC0016759",
-    "latitude": -28.5244896,
-    "longitude": 153.5464595
+    "latitude": -28.524467,
+    "longitude": 153.5463693
   },
   {
     "trading_name": "Octa Medical Centre Pharmacy",
@@ -17328,8 +17398,8 @@
     "financial_interests": "Mina Hanna | Christeen Seidhom | Michel Nazir Nounay Shehata Attya",
     "start_date": "2025-06-19",
     "registration_number": "PC1294977",
-    "latitude": -34.0372066,
-    "longitude": 151.1174785
+    "latitude": -34.03038563,
+    "longitude": 151.1277901
   },
   {
     "trading_name": "On's Pharmacy",
@@ -17370,8 +17440,8 @@
     "financial_interests": "",
     "start_date": "2009-11-11",
     "registration_number": "PC0010186",
-    "latitude": -33.8355868,
-    "longitude": 148.69224749999998
+    "latitude": -33.8346188,
+    "longitude": 148.6897717
   },
   {
     "trading_name": "Optimal Pharmacy Plus Health Hub Cowra",
@@ -17398,8 +17468,8 @@
     "financial_interests": "",
     "start_date": "2010-10-13",
     "registration_number": "PC0024937",
-    "latitude": -33.7332805,
-    "longitude": 150.9624622
+    "latitude": -33.7331863,
+    "longitude": 150.9628484
   },
   {
     "trading_name": "Optimal Pharmacy Plus Wyong",
@@ -17454,8 +17524,8 @@
     "financial_interests": "Susan Anne Gainford | David John Brand",
     "start_date": "2012-03-14",
     "registration_number": "PC0029095",
-    "latitude": -33.290983499999996,
-    "longitude": 149.1019361
+    "latitude": -33.2909939,
+    "longitude": 149.101934
   },
   {
     "trading_name": "Our Medical Kellyville Pharmacy",
@@ -17838,7 +17908,7 @@
   {
     "trading_name": "Pet PA Pharmacy",
     "licensee": "Pet PA Pharmacy",
-    "premises_details": "133 Wharf Street Tweed Heads NSW 2485 (Business)",
+    "premises_details": "17/3 Traders Way (21 Enterprise Avenue) Tweed Heads South NSW 2486 (Business)",
     "address": "17/3 Traders Way (21 Enterprise Avenue) Tweed Heads South NSW 2486",
     "suburb": "Tweed Heads South",
     "postcode": "2486",
@@ -17846,8 +17916,8 @@
     "financial_interests": "Kate Emily Strong",
     "start_date": "2022-07-27",
     "registration_number": "PC1241648",
-    "latitude": -28.177463699999997,
-    "longitude": 153.5407761
+    "latitude": -28.2032779,
+    "longitude": 153.5348721
   },
   {
     "trading_name": "Peter Smith TerryWhite Chemmart",
@@ -17888,8 +17958,8 @@
     "financial_interests": "Adam Wardell",
     "start_date": "2023-04-17",
     "registration_number": "PC1241347",
-    "latitude": -33.7332491,
-    "longitude": 150.97698169999998
+    "latitude": -33.73437075,
+    "longitude": 150.9753683
   },
   {
     "trading_name": "Pham's Pharmacy",
@@ -17927,8 +17997,8 @@
     "suburb": "BATHURST",
     "postcode": "2795",
     "owners": "SAMIRS PHARMACY PTY LTD",
-    "financial_interests": "Rami Al-Sharawneh",
-    "start_date": "2026-01-28",
+    "financial_interests": "Rami Al-Sharawneh | Saad Hamada Saad Ali",
+    "start_date": "2026-06-10",
     "registration_number": "PC0030429",
     "latitude": -33.4184711,
     "longitude": 149.58197189999998
@@ -17996,9 +18066,9 @@
     "address": "Shop 3, Tenancy B 213-235 Parramatta Road FIVE DOCK NSW 2046",
     "suburb": "FIVE DOCK",
     "postcode": "2046",
-    "owners": "Sally Tadros",
-    "financial_interests": "",
-    "start_date": "2008-10-08",
+    "owners": "FIVE DOCK DISCOUNT CHEMIST PTY LTD",
+    "financial_interests": "Sally Tadros",
+    "start_date": "2021-11-18",
     "registration_number": "PC0027745",
     "latitude": -33.869543,
     "longitude": 151.113936
@@ -18028,8 +18098,8 @@
     "financial_interests": "Nader Eltom",
     "start_date": "2014-03-12",
     "registration_number": "PC0003476",
-    "latitude": -32.9404769,
-    "longitude": 151.7078098
+    "latitude": -32.93828429,
+    "longitude": 151.7126449
   },
   {
     "trading_name": "Pharmacy 4 Less Lakemba",
@@ -18076,7 +18146,7 @@
   {
     "trading_name": "Pharmacy 4 Less Marrickville Metro",
     "licensee": "Pharmacy 4 Less Marrickville Metro",
-    "premises_details": "Shop 1001, Level 1 20 Smidmore Street MARRICKVILLE NSW 2204 (Business)",
+    "premises_details": "Smidmore Street Precinct, Shop L01 109, Smidmore Marrickville Metro\r\n20 Smidmore Street Marrickville NSW 2204 (Business)",
     "address": "Smidmore Street Precinct, Shop L01 109, Smidmore Marrickville Metro\r\n20 Smidmore Street Marrickville NSW 2204",
     "suburb": "Marrickville",
     "postcode": "2204",
@@ -18084,8 +18154,8 @@
     "financial_interests": "Steven Gindy",
     "start_date": "2021-06-15",
     "registration_number": "PC0030510",
-    "latitude": -33.9078412,
-    "longitude": 151.17161339999998
+    "latitude": -33.9081362,
+    "longitude": 151.1712037
   },
   {
     "trading_name": "Pharmacy 4 Less Marrickville Road",
@@ -18151,11 +18221,11 @@
     "suburb": "Newington",
     "postcode": "2127",
     "owners": "AMEXIS PTY LTD",
-    "financial_interests": "Rami Al-Sharawneh",
+    "financial_interests": "Rami Al-Sharawneh | Seung Jin Lee",
     "start_date": "2025-07-18",
     "registration_number": "PC0027277",
-    "latitude": -33.83417430000001,
-    "longitude": 151.0560226
+    "latitude": -33.8342911,
+    "longitude": 151.0558303
   },
   {
     "trading_name": "Pharmacy 4 Less Parramatta",
@@ -18170,34 +18240,6 @@
     "registration_number": "PC0006566",
     "latitude": -33.8142474,
     "longitude": 151.00363629999998
-  },
-  {
-    "trading_name": "Pharmacy 4 Less Revesby",
-    "licensee": "Pharmacy 4 Less Revesby",
-    "premises_details": "21-23 Revesby Place REVESBY NSW 2212 (Business)",
-    "address": "21-23 Revesby Place REVESBY NSW 2212",
-    "suburb": "REVESBY",
-    "postcode": "2212",
-    "owners": "Revesby Compounding Pharmacy Pty Ltd",
-    "financial_interests": "Salim Ghostin",
-    "start_date": "2015-08-12",
-    "registration_number": "PC0005194",
-    "latitude": -33.9536581,
-    "longitude": 151.0157265
-  },
-  {
-    "trading_name": "Pharmacy 4 Less Riverstone",
-    "licensee": "Pharmacy 4 Less Riverstone",
-    "premises_details": "Shop 2 Marketown Shopping Ctr Riverstone Parade RIVERSTONE NSW 2765 (Business)",
-    "address": "Shop 2 Riverstone Village\r\n12 Riverstone Parade RIVERSTONE NSW 2765",
-    "suburb": "RIVERSTONE",
-    "postcode": "2765",
-    "owners": "CGA Chemists Pty Ltd",
-    "financial_interests": "Assad Atef Karem",
-    "start_date": "2010-06-09",
-    "registration_number": "PC0019438",
-    "latitude": -33.6790142,
-    "longitude": 150.8608684
   },
   {
     "trading_name": "Pharmacy 4 Less Roselands",
@@ -18286,13 +18328,13 @@
   {
     "trading_name": "Pharmacy 4 Less Warriewood",
     "licensee": "Pharmacy 4 Less Warriewood",
-    "premises_details": "Shop 94 Warriewood Square, 12 Jacksons Road WARRIEWOOD NSW 2102 (Business)",
+    "premises_details": "Shop 94 Warriewood Square, 12 Jacksons Road Warriewood NSW 2102 (Business)",
     "address": "Shop 94 Warriewood Square, 12 Jacksons Road Warriewood NSW 2102",
     "suburb": "Warriewood",
     "postcode": "2102",
-    "owners": "Ashcorps Pty Ltd",
-    "financial_interests": "Ahmad Turkmani",
-    "start_date": "2025-05-28",
+    "owners": "ASHCORPS PTY LTD",
+    "financial_interests": "Ahmad Turkmani | Hadeel Duwar",
+    "start_date": "2026-07-28",
     "registration_number": "PC0030291",
     "latitude": -33.6961677,
     "longitude": 151.2966491
@@ -18310,20 +18352,6 @@
     "registration_number": "PC0030476",
     "latitude": -33.91540630000001,
     "longitude": 151.0404364
-  },
-  {
-    "trading_name": "Pharmacy 4Less Broadmeadow",
-    "licensee": "Pharmacy 4Less Broadmeadow",
-    "premises_details": "Shop 2 7A Griffiths Road BROADMEADOW NSW 2292 (Business)",
-    "address": "Shop 2 7A Griffiths Road BROADMEADOW NSW 2292",
-    "suburb": "BROADMEADOW",
-    "postcode": "2292",
-    "owners": "Broadmeadow compounding chemist Pty Ltd",
-    "financial_interests": "Ali Zeini | Ibrahim Zeini",
-    "start_date": "2024-06-13",
-    "registration_number": "PC0020726",
-    "latitude": -32.9171203,
-    "longitude": 151.7311283
   },
   {
     "trading_name": "Pharmacy at UNSW",
@@ -18350,22 +18378,8 @@
     "financial_interests": "",
     "start_date": "1991-11-07",
     "registration_number": "PC0006637",
-    "latitude": -32.9261534,
-    "longitude": 151.7595191
-  },
-  {
-    "trading_name": "Pharmacy Depot Hornsby",
-    "licensee": "Pharmacy Depot Hornsby",
-    "premises_details": "Shop 1001-1003 Westfield Plaza HORNSBY NSW 2077 (Business)",
-    "address": "Shop 1001-1003 Westfield Plaza HORNSBY NSW 2077",
-    "suburb": "HORNSBY",
-    "postcode": "2077",
-    "owners": "Abdoul Allam Pty Ltd",
-    "financial_interests": "Abdoul Hamid Allam",
-    "start_date": "2018-03-05",
-    "registration_number": "PC0021858",
-    "latitude": -33.703378799999996,
-    "longitude": 151.0974462
+    "latitude": -32.92605791,
+    "longitude": 151.7594931
   },
   {
     "trading_name": "Pharmacy Express Fairy Meadow",
@@ -18584,9 +18598,9 @@
     "address": "22 Dunmore Street WENTWORTHVILLE NSW 2145",
     "suburb": "WENTWORTHVILLE",
     "postcode": "2145",
-    "owners": "Anh-Thu Ta",
+    "owners": "Lalatendu Padhiari",
     "financial_interests": "",
-    "start_date": "2005-03-09",
+    "start_date": "2026-08-25",
     "registration_number": "PC0006673",
     "latitude": -33.807891,
     "longitude": 150.9715778
@@ -18632,20 +18646,6 @@
     "registration_number": "PC0004179",
     "latitude": -34.168365699999995,
     "longitude": 150.61353459999998
-  },
-  {
-    "trading_name": "Piggotts Pharmacy Huntlee",
-    "licensee": "Piggotts Pharmacy Huntlee",
-    "premises_details": "Shop 1 Huntlee Town Centre 22 Empire Street BRANXTON NSW 2335 (Business)",
-    "address": "Shop 1 Huntlee Town Centre 22 Empire Street BRANXTON NSW 2335",
-    "suburb": "BRANXTON",
-    "postcode": "2335",
-    "owners": "HTLP Pty Ltd",
-    "financial_interests": "Spancetas PTY Ltd | Luttenberger Pharm Pty Ltd | Kurt Josef Luttenberger | Christopher James Piggott",
-    "start_date": "2022-11-17",
-    "registration_number": "PC0030475",
-    "latitude": -32.669473499999995,
-    "longitude": 151.3496592
   },
   {
     "trading_name": "Pittwater Pharmacy",
@@ -18706,7 +18706,7 @@
   {
     "trading_name": "Plunketts TerryWhite Chemmart Port Macquarie",
     "licensee": "Plunketts TerryWhite Chemmart Port Macquarie",
-    "premises_details": "158 Gordon Street PORT MACQUARIE NSW 2444 (Business)",
+    "premises_details": "2 and 5 / 158-162 Gordon Street Port Macquarie NSW 2444 (Business)",
     "address": "2 and 5 / 158-162 Gordon Street Port Macquarie NSW 2444",
     "suburb": "Port Macquarie",
     "postcode": "2444",
@@ -18742,8 +18742,8 @@
     "financial_interests": "Sherif Salem",
     "start_date": "2021-02-10",
     "registration_number": "PC0030491",
-    "latitude": -33.7309208,
-    "longitude": 150.7063521
+    "latitude": -33.73107818,
+    "longitude": 150.7062052
   },
   {
     "trading_name": "Point Clare Pharmacy",
@@ -18798,8 +18798,8 @@
     "financial_interests": "",
     "start_date": "1992-05-04",
     "registration_number": "PC0019607",
-    "latitude": -33.7672132,
-    "longitude": 150.7737761
+    "latitude": -33.76711081,
+    "longitude": 150.7735614
   },
   {
     "trading_name": "Potts Point Pharmacy",
@@ -18882,8 +18882,8 @@
     "financial_interests": "David Hanna",
     "start_date": "2025-09-29",
     "registration_number": "PC1246112",
-    "latitude": -33.8672061,
-    "longitude": 151.2110028
+    "latitude": -33.8684363,
+    "longitude": 151.2092083
   },
   {
     "trading_name": "Priceline Pharmacy Albury",
@@ -18920,9 +18920,9 @@
     "address": "Shop 73 Ashfield Mall Shopping Centre 260A Liverpool Road ASHFIELD NSW 2131",
     "suburb": "ASHFIELD",
     "postcode": "2131",
-    "owners": "Ashfield Pharmacy Pty Ltd",
-    "financial_interests": "Giselle Abraham",
-    "start_date": "2020-01-17",
+    "owners": "BLIS Pharmacy Pty Ltd | BTRAN Pharmacy Pty Ltd | JGO Pharmacy Pty Ltd",
+    "financial_interests": "Sunny Sung To | Belinda Tran | John George Obaid",
+    "start_date": "2026-06-11",
     "registration_number": "PC0001089",
     "latitude": -33.889067499999996,
     "longitude": 151.1237038
@@ -18942,6 +18942,20 @@
     "longitude": 151.0330938
   },
   {
+    "trading_name": "Priceline Pharmacy Austral",
+    "licensee": "Priceline Pharmacy Austral",
+    "premises_details": "SHOP UPPER G1, AUSTRAL PLAZA, 60 WARRAWAL AVENUE Austral NSW 2179 (Business)",
+    "address": "SHOP UPPER G1, AUSTRAL PLAZA, 60 WARRAWAL AVENUE Austral NSW 2179",
+    "suburb": "Austral",
+    "postcode": "2179",
+    "owners": "Mr Chemist Austral Pty Ltd",
+    "financial_interests": "Shan Estaefo",
+    "start_date": "2026-11-23",
+    "registration_number": "PC0692626",
+    "latitude": -33.937758099999996,
+    "longitude": 150.7989685
+  },
+  {
     "trading_name": "Priceline Pharmacy Balgowlah",
     "licensee": "Priceline Pharmacy Balgowlah",
     "premises_details": "Shop 73 197-215 Condamine Street BALGOWLAH NSW 2093 (Business)",
@@ -18949,7 +18963,7 @@
     "suburb": "BALGOWLAH",
     "postcode": "2093",
     "owners": "B & C PHARMACY MANAGEMENT PTY LTD",
-    "financial_interests": "Bishwy Ghaly | Martin Chun Bong Deng",
+    "financial_interests": "Bishwy R Ghaly | Martin Chun Bong Deng",
     "start_date": "2025-07-30",
     "registration_number": "PC0027871",
     "latitude": -33.792912199999996,
@@ -18966,8 +18980,8 @@
     "financial_interests": "Omar Tehseldar | Sheren Singh",
     "start_date": "2025-08-11",
     "registration_number": "PC0014764",
-    "latitude": -33.9158875,
-    "longitude": 151.03983069999998
+    "latitude": -33.91613127,
+    "longitude": 151.038097
   },
   {
     "trading_name": "Priceline Pharmacy Barangaroo",
@@ -18980,8 +18994,8 @@
     "financial_interests": "Eric Yi-Kun Liu",
     "start_date": "2025-12-18",
     "registration_number": "PC0659836",
-    "latitude": -33.8644904,
-    "longitude": 151.20213930000003
+    "latitude": -33.8643589,
+    "longitude": 151.2021635
   },
   {
     "trading_name": "Priceline Pharmacy Bateau Bay",
@@ -19316,8 +19330,8 @@
     "financial_interests": "Mark Thomas Davis",
     "start_date": "2010-06-09",
     "registration_number": "PC0023727",
-    "latitude": -32.9632709,
-    "longitude": 151.69367599999998
+    "latitude": -32.9640693,
+    "longitude": 151.6938417
   },
   {
     "trading_name": "Priceline Pharmacy Chatswood Chase",
@@ -19344,8 +19358,8 @@
     "financial_interests": "Hany Barsoum | Natalie Barsoum",
     "start_date": "2025-11-11",
     "registration_number": "PC0030316",
-    "latitude": -33.9225646,
-    "longitude": 151.1018851
+    "latitude": -33.923308,
+    "longitude": 151.1022177
   },
   {
     "trading_name": "Priceline Pharmacy Coogee",
@@ -19358,8 +19372,8 @@
     "financial_interests": "Eric Yi-Kun Liu",
     "start_date": "2016-02-10",
     "registration_number": "PC0018842",
-    "latitude": -33.9207208,
-    "longitude": 151.2553451
+    "latitude": -33.9209298,
+    "longitude": 151.2552935
   },
   {
     "trading_name": "Priceline Pharmacy Corrimal",
@@ -19410,9 +19424,9 @@
     "address": "Shops 5 & 6 Dee Why Grand Shopping Centre 834 Pittwater Road DEE WHY NSW 2099",
     "suburb": "DEE WHY",
     "postcode": "2099",
-    "owners": "John George Obaid Pty Ltd",
-    "financial_interests": "John George Obaid",
-    "start_date": "2016-10-12",
+    "owners": "John George Obaid Pty Ltd | J Liu Pty Ltd",
+    "financial_interests": "John George Obaid | Jason Weichen Liu",
+    "start_date": "2026-04-30",
     "registration_number": "PC0028375",
     "latitude": -33.755284599999996,
     "longitude": 151.2848917
@@ -19476,7 +19490,7 @@
   {
     "trading_name": "Priceline Pharmacy Forestway",
     "licensee": "Priceline Pharmacy Forestway",
-    "premises_details": "24 Forestway Centre Forestway FRENCHS FOREST NSW 2086 (Business)",
+    "premises_details": "24 Forestway Shopping Centre Forestway FRENCHS FOREST NSW 2086 (Business)",
     "address": "24 Forestway Shopping Centre Forestway FRENCHS FOREST NSW 2086",
     "suburb": "FRENCHS FOREST",
     "postcode": "2086",
@@ -19546,16 +19560,16 @@
   {
     "trading_name": "Priceline Pharmacy Glenmore Park",
     "licensee": "Priceline Pharmacy Glenmore Park",
-    "premises_details": "Shop T-11 Glenmore  Park Shopping Centre 1-11 Town Terrace GLENMORE PARK NSW 2745 (Business)",
+    "premises_details": "Shop T-11 Glenmore Park Shopping Centre 1-11 Town Terrace Glenmore Park NSW 2745 (Business)",
     "address": "Shop T-11 Glenmore Park Shopping Centre 1-11 Town Terrace Glenmore Park NSW 2745",
     "suburb": "Glenmore Park",
     "postcode": "2745",
-    "owners": "Glenmore Park Compounding Pharmacy Pty Ltd",
-    "financial_interests": "Pharm Health Holdings Pty Ltd | Nathan Hong Lien Lam | Mikhail Ali Messaiah Faniad | Samer Ashour",
+    "owners": "Glenmore Park Compounding Pharmacy Pty Ltd | Pharm Health Holdings Pty Ltd",
+    "financial_interests": "Nathan Hong Lien Lam | Mikhail Ali Messaiah Faniad",
     "start_date": "2025-06-19",
     "registration_number": "PC0024334",
-    "latitude": -33.7876907,
-    "longitude": 150.66912689999998
+    "latitude": -33.7877477,
+    "longitude": 150.6692133
   },
   {
     "trading_name": "Priceline Pharmacy Gordon Centre",
@@ -19656,6 +19670,20 @@
     "longitude": 150.98673349999999
   },
   {
+    "trading_name": "Priceline Pharmacy Hornsby",
+    "licensee": "Priceline Pharmacy Hornsby",
+    "premises_details": "Shop 1001-1003 Westfield Plaza HORNSBY NSW 2077 (Business)",
+    "address": "Shop 1001-1003 Westfield Plaza HORNSBY NSW 2077",
+    "suburb": "HORNSBY",
+    "postcode": "2077",
+    "owners": "Abdoul Allam Pty Ltd",
+    "financial_interests": "Abdoul Hamid Allam",
+    "start_date": "2018-03-05",
+    "registration_number": "PC0021858",
+    "latitude": -33.7053408,
+    "longitude": 151.1000582
+  },
+  {
     "trading_name": "Priceline Pharmacy Hurstville",
     "licensee": "Priceline Pharmacy Hurstville",
     "premises_details": "Shop 132-136A  Westfield Shoppingtown HURSTVILLE NSW 2220 (Business)",
@@ -19666,8 +19694,8 @@
     "financial_interests": "Narayan Naleen",
     "start_date": "2022-09-15",
     "registration_number": "PC0017078",
-    "latitude": -33.967303099999995,
-    "longitude": 151.1025238
+    "latitude": -33.9659579,
+    "longitude": 151.104663
   },
   {
     "trading_name": "Priceline Pharmacy Hurstville Central",
@@ -19736,13 +19764,13 @@
     "financial_interests": "",
     "start_date": "2022-11-23",
     "registration_number": "PC0011076",
-    "latitude": -33.467030099999995,
-    "longitude": 151.38275070000003
+    "latitude": -33.4672526,
+    "longitude": 151.3825931
   },
   {
     "trading_name": "Priceline Pharmacy Kingscliff",
     "licensee": "Priceline Pharmacy Kingscliff",
-    "premises_details": "Shop 18A Kingscliff Shopping Village 22-26 Pearl Street KINGSCLIFF NSW 2487 (Business)",
+    "premises_details": "Shop T-02, Kingscliff Shopping Village, 24 Pearl Street Kingscliff NSW 2487 (Business)",
     "address": "Shop T-02, Kingscliff Shopping Village, 24 Pearl Street Kingscliff NSW 2487",
     "suburb": "Kingscliff",
     "postcode": "2487",
@@ -19770,7 +19798,7 @@
   {
     "trading_name": "Priceline Pharmacy Kotara",
     "licensee": "Priceline Pharmacy Kotara",
-    "premises_details": "Shop 1060 Westfield Kotara KOTARA NSW 2289 (Business)",
+    "premises_details": "Shop 1060, Westfield Kotara Kotara NSW 2289 (Business)",
     "address": "Shop 1060, Westfield Kotara Kotara NSW 2289",
     "suburb": "Kotara",
     "postcode": "2289",
@@ -19918,8 +19946,8 @@
     "financial_interests": "Adrian Wei-Chun Lee | Richard Pezhman Samimi",
     "start_date": "2019-06-27",
     "registration_number": "PC0005818",
-    "latitude": -33.7772242,
-    "longitude": 151.120968
+    "latitude": -33.7787759,
+    "longitude": 151.1206735
   },
   {
     "trading_name": "Priceline Pharmacy Maitland",
@@ -19974,8 +20002,8 @@
     "financial_interests": "Bishoy Abanoub Ibrahim",
     "start_date": "2021-12-02",
     "registration_number": "PC0030527",
-    "latitude": -33.6951672,
-    "longitude": 150.82028210000001
+    "latitude": -33.6950723,
+    "longitude": 150.8202163
   },
   {
     "trading_name": "Priceline Pharmacy Mascot Central",
@@ -19994,8 +20022,8 @@
   {
     "trading_name": "Priceline Pharmacy Menai",
     "licensee": "Priceline Pharmacy Menai",
-    "premises_details": "T04 Menai Market Parade Allison Crescent MENAI NSW 2234 (Business)",
-    "address": "T04 Menai Market Parade Allison Crescent MENAI NSW 2234",
+    "premises_details": "T03 and T04 HomeCo Menai Marketplace\r\n152-154 Allison Crescent MENAI NSW 2234 (Business)",
+    "address": "T03 and T04 HomeCo Menai Marketplace\r\n152-154 Allison Crescent MENAI NSW 2234",
     "suburb": "MENAI",
     "postcode": "2234",
     "owners": "Quinn On",
@@ -20044,8 +20072,8 @@
     "financial_interests": "John Bowman Douglas | Eugene Young Bae",
     "start_date": "2018-11-30",
     "registration_number": "PC0027070",
-    "latitude": -34.4468181,
-    "longitude": 150.4380486
+    "latitude": -34.44801466,
+    "longitude": 150.4374439
   },
   {
     "trading_name": "Priceline Pharmacy Mona Vale",
@@ -20072,8 +20100,8 @@
     "financial_interests": "Nadin Selman | Mahmoud Kaoutarani | Shady Farag",
     "start_date": "2024-11-29",
     "registration_number": "PC0028672",
-    "latitude": -29.4677211,
-    "longitude": 149.8412828
+    "latitude": -29.4676993,
+    "longitude": 149.8409318
   },
   {
     "trading_name": "Priceline Pharmacy Morisset",
@@ -20212,8 +20240,8 @@
     "financial_interests": "",
     "start_date": "2014-07-09",
     "registration_number": "PC0026377",
-    "latitude": -33.2159525,
-    "longitude": 151.5104887
+    "latitude": -33.21569494,
+    "longitude": 151.5107485
   },
   {
     "trading_name": "Priceline Pharmacy Nowra",
@@ -20282,8 +20310,8 @@
     "financial_interests": "Nadine Muslmani",
     "start_date": "2018-04-23",
     "registration_number": "PC0005256",
-    "latitude": -33.8180741,
-    "longitude": 151.001219
+    "latitude": -33.8174306,
+    "longitude": 151.0021034
   },
   {
     "trading_name": "Priceline Pharmacy Pemulwuy",
@@ -20296,8 +20324,8 @@
     "financial_interests": "Kerlis Boules",
     "start_date": "2026-05-19",
     "registration_number": "PC0009611",
-    "latitude": -33.7993758,
-    "longitude": 150.92603219999998
+    "latitude": -33.8181034,
+    "longitude": 150.93286
   },
   {
     "trading_name": "Priceline Pharmacy Penrith South",
@@ -20324,8 +20352,8 @@
     "financial_interests": "Alan Michael Ayoub | William Joseph Demyane",
     "start_date": "2024-09-24",
     "registration_number": "PC0004339",
-    "latitude": -33.9645558,
-    "longitude": 151.08806579999998
+    "latitude": -33.9646877,
+    "longitude": 151.0877055
   },
   {
     "trading_name": "Priceline Pharmacy Port Macquarie",
@@ -20506,8 +20534,8 @@
     "financial_interests": "Angus John Koerstz | Carel Hendrik Strydom | Edwina Grace Barraclough",
     "start_date": "2026-08-13",
     "registration_number": "PC0687606",
-    "latitude": -32.2455061,
-    "longitude": 148.6019058
+    "latitude": -32.272244799999996,
+    "longitude": 148.6384649
   },
   {
     "trading_name": "Priceline Pharmacy Springwood",
@@ -20582,7 +20610,7 @@
   {
     "trading_name": "Priceline Pharmacy Sutherland",
     "licensee": "Priceline Pharmacy Sutherland",
-    "premises_details": "762-764 Princes Highway SUTHERLAND NSW 2232 (Business)",
+    "premises_details": "Part of Ground Floor, 762 Old Princes Highway and Shop 1 and Shop 2, 764 Old Princes Highway SUTHERLAND NSW 2232 (Business)",
     "address": "Part of Ground Floor, 762 Old Princes Highway and Shop 1 and Shop 2, 764 Old Princes Highway SUTHERLAND NSW 2232",
     "suburb": "SUTHERLAND",
     "postcode": "2232",
@@ -20596,16 +20624,16 @@
   {
     "trading_name": "Priceline Pharmacy Tahmoor",
     "licensee": "Priceline Pharmacy Tahmoor",
-    "premises_details": "Shop 12 Tahmoor Town Centre Cnr Remembrance Drive & Thirlmere Way TAHMOOR NSW 2573 (Business)",
-    "address": "Shop 12 Tahmoor Town Centre Cnr Remembrance Drive & Thirlmere Way TAHMOOR NSW 2573",
-    "suburb": "TAHMOOR",
+    "premises_details": "Shop 15, Tahmoor Town Centre, Cnr Remembrance Drive and Thirlmere Way Tahmoor NSW 2573 (Business)",
+    "address": "Shop 15, Tahmoor Town Centre, Cnr Remembrance Drive and Thirlmere Way Tahmoor NSW 2573",
+    "suburb": "Tahmoor",
     "postcode": "2573",
     "owners": "Tahmoor Compounding Pharmacy Pty Ltd",
     "financial_interests": "Marlina Cheung | Taimor Reza Hesari",
     "start_date": "2016-04-13",
     "registration_number": "PC0009031",
-    "latitude": -34.2227616,
-    "longitude": 150.59230330000003
+    "latitude": -34.2226308,
+    "longitude": 150.5925068
   },
   {
     "trading_name": "Priceline Pharmacy Tamworth Square",
@@ -20688,8 +20716,8 @@
     "financial_interests": "Alaa M Jahfar",
     "start_date": "2024-05-21",
     "registration_number": "PC0000546",
-    "latitude": -33.0127571,
-    "longitude": 151.5946037
+    "latitude": -33.0128704,
+    "longitude": 151.5945637
   },
   {
     "trading_name": "Priceline Pharmacy Tuggerah",
@@ -20744,8 +20772,8 @@
     "financial_interests": "",
     "start_date": "2024-07-26",
     "registration_number": "PC0020888",
-    "latitude": -32.90346160000001,
-    "longitude": 151.6670542
+    "latitude": -32.9031103,
+    "longitude": 151.667508
   },
   {
     "trading_name": "Priceline Pharmacy Warrawong",
@@ -20778,13 +20806,13 @@
   {
     "trading_name": "Priceline Pharmacy Warringah Mall",
     "licensee": "Priceline Pharmacy Warringah Mall",
-    "premises_details": "Shop 1427 Westfield Warringah Mall  NSW  (Business)",
+    "premises_details": "Shop 1427, Westfield Warringah Mall, 145 Old Pittwater Road Brookvale NSW 2100 (Business)",
     "address": "Shop 1427, Westfield Warringah Mall, 145 Old Pittwater Road Brookvale NSW 2100",
     "suburb": "Brookvale",
     "postcode": "2100",
-    "owners": "Nuchem Pharmacies No 2 Pty Ltd",
-    "financial_interests": "Simon Terence Herfort | Christo Gerdener Grove",
-    "start_date": "2015-05-13",
+    "owners": "Warringah Mall PLP Pty Ltd",
+    "financial_interests": "Lindsey Alexander Clark",
+    "start_date": "2026-09-22",
     "registration_number": "PC0024019",
     "latitude": -33.768477,
     "longitude": 151.265439
@@ -20856,8 +20884,8 @@
     "financial_interests": "Michael Makram Hakim Abid | Mina Adel Soliman Rofail | Thuy Quyen Nguyen",
     "start_date": "2024-07-24",
     "registration_number": "PC1279761",
-    "latitude": -34.0384451,
-    "longitude": 151.14296729999998
+    "latitude": -34.0391339,
+    "longitude": 151.1429885
   },
   {
     "trading_name": "Priceline Pharmacy Woonona",
@@ -20926,8 +20954,8 @@
     "financial_interests": "James Robert Bowman Douglas | Anthony Graeme Mee",
     "start_date": "2012-07-11",
     "registration_number": "PC0010533",
-    "latitude": -29.427893599999997,
-    "longitude": 153.3268291
+    "latitude": -29.4281886,
+    "longitude": 153.3270394
   },
   {
     "trading_name": "Priceline Pharmacy Yass",
@@ -21038,8 +21066,8 @@
     "financial_interests": "Shady Eskander",
     "start_date": "2017-04-12",
     "registration_number": "PC0015636",
-    "latitude": -33.7267629,
-    "longitude": 150.8844528
+    "latitude": -33.72646007,
+    "longitude": 150.8841012
   },
   {
     "trading_name": "Quarry Road Pharmacy",
@@ -21122,8 +21150,8 @@
     "financial_interests": "John Nagy Amil Shawky | Mena Nagy Amil Shawky",
     "start_date": "2018-10-29",
     "registration_number": "PC0000233",
-    "latitude": -31.505482599999997,
-    "longitude": 150.6800141
+    "latitude": -31.5054509,
+    "longitude": 150.6797669
   },
   {
     "trading_name": "Raby Family Chemist",
@@ -21150,8 +21178,8 @@
     "financial_interests": "",
     "start_date": "1900-01-01",
     "registration_number": "PC0016688",
-    "latitude": -33.9175024,
-    "longitude": 151.0763422
+    "latitude": -33.917516,
+    "longitude": 151.0763088
   },
   {
     "trading_name": "Ralphs Day & Night Pharmacy",
@@ -21332,8 +21360,8 @@
     "financial_interests": "Alicia Skye Morgan Simpson",
     "start_date": "2016-06-08",
     "registration_number": "PC0027079",
-    "latitude": -28.3952443,
-    "longitude": 153.563394
+    "latitude": -28.39285778,
+    "longitude": 153.5649912
   },
   {
     "trading_name": "Ramsay Pharmacy Shoalhaven",
@@ -21462,6 +21490,20 @@
     "longitude": 152.84178599999998
   },
   {
+    "trading_name": "Rays Wellness Sydney",
+    "licensee": "Rays Wellness Sydney",
+    "premises_details": "448 Botany Road Alexandria NSW 2015 (Business)",
+    "address": "448 Botany Road Alexandria NSW 2015",
+    "suburb": "Alexandria",
+    "postcode": "2015",
+    "owners": "Rays Wellness Sydney Pty Ltd",
+    "financial_interests": "Kirk Bradley Richards | Kim Thu Jenny Ravenswood | Alexander Lloyd Childs | Tsz Yan Tsang | Frank Pappalardo",
+    "start_date": "2026-12-14",
+    "registration_number": "PC0676970",
+    "latitude": -33.9116715,
+    "longitude": 151.2016447
+  },
+  {
     "trading_name": "Redfern Discount Drug Store",
     "licensee": "Redfern Discount Drug Store",
     "premises_details": "147-151 Redfern Street REDFERN NSW 2016 (Business)",
@@ -21532,20 +21574,6 @@
     "longitude": 151.0253455
   },
   {
-    "trading_name": "Rhodes Discount Chemist",
-    "licensee": "Rhodes Discount Chemist",
-    "premises_details": "G.30 Rhodes Central Shopping Centre 6-14 Walker Street RHODES NSW 2138 (Business)",
-    "address": "G.30 Rhodes Central Shopping Centre 6-14 Walker Street RHODES NSW 2138",
-    "suburb": "RHODES",
-    "postcode": "2138",
-    "owners": "RC Pharmacy Pty Ltd",
-    "financial_interests": "Horatio Hoi Ka Ng | Irene Ng",
-    "start_date": "2021-07-06",
-    "registration_number": "PC0030512",
-    "latitude": -33.8300254,
-    "longitude": 151.0858322
-  },
-  {
     "trading_name": "Richard Stenlake Compounding Chemist",
     "licensee": "Richard Stenlake Compounding Chemist",
     "premises_details": "76 Spring Street BONDI JUNCTION NSW 2022 (Business)",
@@ -21600,6 +21628,20 @@
     "registration_number": "PC0009236",
     "latitude": -32.245616399999996,
     "longitude": 148.6006095
+  },
+  {
+    "trading_name": "Riverstone Discount Pharmacy",
+    "licensee": "Riverstone Discount Pharmacy",
+    "premises_details": "Shop 2 Riverstone Village\r\n12 Riverstone Parade RIVERSTONE NSW 2765 (Business)",
+    "address": "Shop 2 Riverstone Village\r\n12 Riverstone Parade RIVERSTONE NSW 2765",
+    "suburb": "RIVERSTONE",
+    "postcode": "2765",
+    "owners": "CGA Chemists Pty Ltd",
+    "financial_interests": "",
+    "start_date": "2010-06-09",
+    "registration_number": "PC0019438",
+    "latitude": -33.6783967,
+    "longitude": 150.8607609
   },
   {
     "trading_name": "Riverview Pharmacy",
@@ -21706,9 +21748,9 @@
     "address": "280 Clarinda Street PARKES NSW 2870",
     "suburb": "PARKES",
     "postcode": "2870",
-    "owners": "Pharmacy Invest Pty Ltd | RMP Parkes Pty Ltd | Parkes PCY Services Pty Ltd | Paul Robert Sidhom",
-    "financial_interests": "Marcelle Jane Zacca | Brian Lawrence Curran | Malcolm Leslie Rosborough | Paul John Jones",
-    "start_date": "2016-05-11",
+    "owners": "Pharmacy Invest Pty Ltd | RMP Parkes Pty Ltd | PRS Pharma 1 Pty Ltd | Parkes Pharma 1 Pty Ltd",
+    "financial_interests": "Marcelle Jane Zacca | Paul John Jones | Paul Robert Sidhom",
+    "start_date": "2026-04-02",
     "registration_number": "PC0002497",
     "latitude": -33.1361451,
     "longitude": 148.1740098
@@ -21720,9 +21762,9 @@
     "address": "Unit 20, 92-96 Brighton Boulevard NORTH BONDI NSW 2026",
     "suburb": "NORTH BONDI",
     "postcode": "2026",
-    "owners": "John Charles Roper",
-    "financial_interests": "",
-    "start_date": "2006-09-13",
+    "owners": "NS Pharmacy Bondi Pty Ltd",
+    "financial_interests": "Natasha Yasmin Schneider",
+    "start_date": "2026-12-21",
     "registration_number": "PC0004624",
     "latitude": -33.8897128,
     "longitude": 151.2834986
@@ -21864,8 +21906,8 @@
     "financial_interests": "",
     "start_date": "2013-08-14",
     "registration_number": "PC0004615",
-    "latitude": -32.7155772,
-    "longitude": 151.5285814
+    "latitude": -32.7164049,
+    "longitude": 151.5283914
   },
   {
     "trading_name": "Ryde Pharmacy",
@@ -22074,8 +22116,8 @@
     "financial_interests": "",
     "start_date": "2003-07-01",
     "registration_number": "PC0023049",
-    "latitude": -33.881313,
-    "longitude": 151.2164717
+    "latitude": -33.8809834,
+    "longitude": 151.2164747
   },
   {
     "trading_name": "Seven Hills Day & Night Pharmacy",
@@ -22099,7 +22141,7 @@
     "suburb": "SEVEN HILLS",
     "postcode": "2147",
     "owners": "Seven Hills Compounding Pharmacy Pty Ltd",
-    "financial_interests": "Mikhail Ali Messaiah Faniad | Maiwand Maswasskhel | Nathan Hong Lien Lam",
+    "financial_interests": "Mikhail Ali Messaiah Faniad | Nathan Hong Lien Lam",
     "start_date": "2021-11-29",
     "registration_number": "PC0000779",
     "latitude": -33.7618116,
@@ -22120,20 +22162,6 @@
     "longitude": 150.806081
   },
   {
-    "trading_name": "Shane Henry Amcal Pharmacy",
-    "licensee": "Shane Henry Amcal Pharmacy",
-    "premises_details": "Ground Floor, 783 Military Road MOSMAN NSW 2088 (Business)",
-    "address": "Ground Floor, 783 Military Road MOSMAN NSW 2088",
-    "suburb": "MOSMAN",
-    "postcode": "2088",
-    "owners": "AD Vitam Pty Limited",
-    "financial_interests": "Stephen John Lester Rabe | Ameena Gilhotra",
-    "start_date": "2018-12-21",
-    "registration_number": "PC0014602",
-    "latitude": -33.8305629,
-    "longitude": 151.2439712
-  },
-  {
     "trading_name": "Shelley Street Chemist",
     "licensee": "Shelley Street Chemist",
     "premises_details": "Tenancy 1A, 12 Shelley Street Sydney NSW 2000 (Business)",
@@ -22144,8 +22172,8 @@
     "financial_interests": "Lisa Lee",
     "start_date": "2025-07-02",
     "registration_number": "PC1294049",
-    "latitude": -33.866350499999996,
-    "longitude": 151.202797
+    "latitude": -33.8662697,
+    "longitude": 151.2028518
   },
   {
     "trading_name": "Shelley's Pharmacy",
@@ -22228,8 +22256,8 @@
     "financial_interests": "Mark Habashy | Michael Habashy",
     "start_date": "2025-07-10",
     "registration_number": "PC0030197",
-    "latitude": -34.0340391,
-    "longitude": 151.1018799
+    "latitude": -34.0339986,
+    "longitude": 151.101982
   },
   {
     "trading_name": "Shire Pharmacy",
@@ -22382,8 +22410,8 @@
     "financial_interests": "David Joseph Slade",
     "start_date": "2012-07-11",
     "registration_number": "PC0027052",
-    "latitude": -33.4184347,
-    "longitude": 151.3493794
+    "latitude": -33.4185805,
+    "longitude": 151.3491156
   },
   {
     "trading_name": "Slade Pharmacy",
@@ -22410,8 +22438,8 @@
     "financial_interests": "",
     "start_date": "2019-03-26",
     "registration_number": "PC0030405",
-    "latitude": -33.821885699999996,
-    "longitude": 151.1079186
+    "latitude": -33.82158178,
+    "longitude": 151.108278
   },
   {
     "trading_name": "Slade Pharmacy",
@@ -22424,8 +22452,8 @@
     "financial_interests": "",
     "start_date": "2019-05-16",
     "registration_number": "PC0030411",
-    "latitude": -33.48623,
-    "longitude": 151.324584
+    "latitude": -33.49573575,
+    "longitude": 151.3224492
   },
   {
     "trading_name": "Slade Pharmacy",
@@ -22438,8 +22466,8 @@
     "financial_interests": "",
     "start_date": "2019-05-16",
     "registration_number": "PC0030409",
-    "latitude": -31.881691900000003,
-    "longitude": 152.4316149
+    "latitude": -31.88199743,
+    "longitude": 152.4310895
   },
   {
     "trading_name": "Slade Pharmacy - East Maitland",
@@ -22466,8 +22494,8 @@
     "financial_interests": "David Joseph Slade",
     "start_date": "2015-10-14",
     "registration_number": "PC0022319",
-    "latitude": -33.6561483,
-    "longitude": 151.1342056
+    "latitude": -33.6418751,
+    "longitude": 151.1283955
   },
   {
     "trading_name": "Slade Pharmacy - Toronto",
@@ -22484,9 +22512,23 @@
     "longitude": 151.59335199999998
   },
   {
+    "trading_name": "Slade Pharmacy Lismore",
+    "licensee": "Slade Pharmacy Lismore",
+    "premises_details": "Part KG Lawrence Building\r\nUpper Floor Level\r\nSt Vincent's Private Hospital\r\nDalley Street LISMORE NSW 2480 (Business)",
+    "address": "Part KG Lawrence Building\r\nUpper Floor Level\r\nSt Vincent's Private Hospital\r\nDalley Street LISMORE NSW 2480",
+    "suburb": "LISMORE",
+    "postcode": "2480",
+    "owners": "BEGELOW GROUP PTY LTD",
+    "financial_interests": "Andrew John Wells",
+    "start_date": "2026-11-25",
+    "registration_number": "PC0024847",
+    "latitude": -28.820175,
+    "longitude": 153.2874663
+  },
+  {
     "trading_name": "Slade Pharmacy North Sydney",
     "licensee": "Slade Pharmacy North Sydney",
-    "premises_details": "25 Rocklands Road WOLLSTONCRAFT NSW 2065 (Business)",
+    "premises_details": "25 Rocklands Road WOLLSTONECRAFT NSW 2065 (Business)",
     "address": "25 Rocklands Road WOLLSTONECRAFT NSW 2065",
     "suburb": "WOLLSTONECRAFT",
     "postcode": "2065",
@@ -22494,8 +22536,8 @@
     "financial_interests": "David Joseph Slade",
     "start_date": "2022-02-20",
     "registration_number": "PC0018459",
-    "latitude": -33.839199,
-    "longitude": 151.207687
+    "latitude": -33.8318727,
+    "longitude": 151.2017572
   },
   {
     "trading_name": "Slade Pharmacy-Hunter Valley",
@@ -22522,8 +22564,8 @@
     "financial_interests": "",
     "start_date": "2021-09-22",
     "registration_number": "PC0030209",
-    "latitude": -33.9676245,
-    "longitude": 151.1063844
+    "latitude": -33.96231503,
+    "longitude": 151.0958721
   },
   {
     "trading_name": "Slade Pharmacy-Lingard",
@@ -22536,8 +22578,8 @@
     "financial_interests": "",
     "start_date": "2021-10-22",
     "registration_number": "PC0027061",
-    "latitude": -32.9405315,
-    "longitude": 151.7556541
+    "latitude": -32.94046727,
+    "longitude": 151.7556415
   },
   {
     "trading_name": "Slade Pharmacy.",
@@ -22550,8 +22592,8 @@
     "financial_interests": "",
     "start_date": "2019-05-16",
     "registration_number": "PC0030410",
-    "latitude": -32.180137,
-    "longitude": 152.510954
+    "latitude": -32.18838824,
+    "longitude": 152.5135248
   },
   {
     "trading_name": "Smart Street Pharmacy",
@@ -22718,8 +22760,8 @@
     "financial_interests": "Laverne Maree Baulch",
     "start_date": "2014-05-14",
     "registration_number": "PC0030179",
-    "latitude": -28.2076364,
-    "longitude": 153.5455981
+    "latitude": -28.20688725,
+    "longitude": 153.5390566
   },
   {
     "trading_name": "South West Medical Pharmacy",
@@ -22802,8 +22844,8 @@
     "financial_interests": "",
     "start_date": "2004-09-08",
     "registration_number": "PC0005283",
-    "latitude": -33.916257099999996,
-    "longitude": 151.1501008
+    "latitude": -33.9162654,
+    "longitude": 151.1500863
   },
   {
     "trading_name": "Southside Pharmacy",
@@ -22844,8 +22886,8 @@
     "financial_interests": "Linda Lai",
     "start_date": "2023-07-05",
     "registration_number": "PC0024883",
-    "latitude": -33.7613487,
-    "longitude": 150.7121429
+    "latitude": -33.7613507,
+    "longitude": 150.7119812
   },
   {
     "trading_name": "Speers Point Pharmacy",
@@ -22980,7 +23022,7 @@
     "address": "Shop 9 St James Centre 111 Elizabeth Street SYDNEY NSW 2000",
     "suburb": "SYDNEY",
     "postcode": "2000",
-    "owners": "Sandra Ana Grant | Steven Donald Grant",
+    "owners": "Sandra Ana Grant | Stevie Alice Grantham",
     "financial_interests": "",
     "start_date": "2008-08-13",
     "registration_number": "PC0027718",
@@ -23082,8 +23124,8 @@
     "financial_interests": "",
     "start_date": "2009-08-31",
     "registration_number": "PC0022793",
-    "latitude": -33.8699118,
-    "longitude": 151.10029839999999
+    "latitude": -33.86951568,
+    "longitude": 151.1012865
   },
   {
     "trading_name": "St. John Of God Hospitals - North Richmond",
@@ -23096,8 +23138,8 @@
     "financial_interests": "",
     "start_date": "2009-08-31",
     "registration_number": "PC0022775",
-    "latitude": -33.5937869,
-    "longitude": 150.7019331
+    "latitude": -33.59048661,
+    "longitude": 150.7028323
   },
   {
     "trading_name": "St. Michaels Pharmacy",
@@ -23124,8 +23166,8 @@
     "financial_interests": "Tahani Wahbi Seif",
     "start_date": "2017-06-14",
     "registration_number": "PC0020851",
-    "latitude": -33.8543115,
-    "longitude": 150.9872342
+    "latitude": -33.85450449,
+    "longitude": 150.9872041
   },
   {
     "trading_name": "Stanford's Pharmacy",
@@ -23218,9 +23260,9 @@
     "address": "171 Lords Place ORANGE NSW 2800",
     "suburb": "ORANGE",
     "postcode": "2800",
-    "owners": "Starchem Orange Pty Ltd",
-    "financial_interests": "David Bruce Bittar | Ahmed Jamil Sawan",
-    "start_date": "2016-09-14",
+    "owners": "STARCHEM ORANGE PTY LIMITED",
+    "financial_interests": "Ahmed Jamil Sawan | Bilal Chmeisse",
+    "start_date": "2026-10-12",
     "registration_number": "PC0016133",
     "latitude": -33.285560499999995,
     "longitude": 149.1006554
@@ -23312,7 +23354,7 @@
   {
     "trading_name": "Stuarts Point Pharmacy",
     "licensee": "Stuarts Point Pharmacy",
-    "premises_details": "22 Marine Parade STUARTS POINT NSW 2441 (Business)",
+    "premises_details": "Shop 1, 1A Ocean Ave Stuarts Point NSW 2441 (Business)",
     "address": "Shop 1, 1A Ocean Ave Stuarts Point NSW 2441",
     "suburb": "Stuarts Point",
     "postcode": "2441",
@@ -23320,8 +23362,8 @@
     "financial_interests": "Katherine Gunning",
     "start_date": "2015-03-11",
     "registration_number": "PC0028924",
-    "latitude": -30.821494800000004,
-    "longitude": 152.993766
+    "latitude": -30.8209138,
+    "longitude": 152.9934618
   },
   {
     "trading_name": "Suffolk Park Pharmacy",
@@ -23348,8 +23390,8 @@
     "financial_interests": "",
     "start_date": "2013-06-12",
     "registration_number": "PC0018299",
-    "latitude": -28.3274428,
-    "longitude": 153.3959485
+    "latitude": -28.3282117,
+    "longitude": 153.3962886
   },
   {
     "trading_name": "Superchem Blacktown",
@@ -23390,8 +23432,8 @@
     "financial_interests": "",
     "start_date": "2011-04-13",
     "registration_number": "PC0028510",
-    "latitude": -33.7344659,
-    "longitude": 150.64808560000003
+    "latitude": -33.73447635,
+    "longitude": 150.6480645
   },
   {
     "trading_name": "Supersave Chemist Lindfield",
@@ -23418,8 +23460,8 @@
     "financial_interests": "",
     "start_date": "2011-01-12",
     "registration_number": "PC0016562",
-    "latitude": -35.7572842,
-    "longitude": 150.2096818
+    "latitude": -35.7573931,
+    "longitude": 150.2095437
   },
   {
     "trading_name": "Sussex Inlet Pharmacy",
@@ -23446,8 +23488,8 @@
     "financial_interests": "Hussein Fayez Issa",
     "start_date": "2019-11-25",
     "registration_number": "PC0023763",
-    "latitude": -34.0308053,
-    "longitude": 151.0586284
+    "latitude": -34.0322275,
+    "longitude": 151.057613
   },
   {
     "trading_name": "Sutton Pharmacy Plus",
@@ -23648,13 +23690,13 @@
   {
     "trading_name": "Tamar Village Pharmacy",
     "licensee": "Tamar Village Pharmacy",
-    "premises_details": "1A Tamar Shopping Centre Tamar Street BALLINA NSW 2478 (Business)",
+    "premises_details": "Shops 1A & 1B Tamar Village Shopping Centre 92 Tamar Street BALLINA NSW 2478 (Business)",
     "address": "Shops 1A & 1B Tamar Village Shopping Centre 92 Tamar Street BALLINA NSW 2478",
     "suburb": "BALLINA",
     "postcode": "2478",
-    "owners": "Ballina Pharmacy Group Pty Ltd",
-    "financial_interests": "Susan Leighanne Larkins | Carmel Margaret Doyle | Steven Thomas Wilson | Elizabeth Jane Vanarey",
-    "start_date": "2014-02-12",
+    "owners": "Mr Chemist Ballina TV Pty Ltd",
+    "financial_interests": "Thi Kim Thoa Nguyen | Thuy Quyen Nguyen | Kaven Phung",
+    "start_date": "2026-12-11",
     "registration_number": "PC0018413",
     "latitude": -28.8686266,
     "longitude": 153.5586806
@@ -23824,8 +23866,8 @@
     "financial_interests": "Christopher Joseph Campbell",
     "start_date": "2016-05-11",
     "registration_number": "PC0024307",
-    "latitude": -33.3078906,
-    "longitude": 151.414061
+    "latitude": -33.30745,
+    "longitude": 151.4102948
   },
   {
     "trading_name": "Terry White Chemists Alstonville",
@@ -23886,7 +23928,7 @@
   {
     "trading_name": "Terry White Chemmart Armidale",
     "licensee": "Terry White Chemmart Armidale",
-    "premises_details": "Shop MM002, Armidale Central, corner of Beardy and Jessie Streets ARMIDALE NSW 2350 (Business)",
+    "premises_details": "Shop 25 Armidale Central Beardy Street Armidale NSW 2350 (Business)",
     "address": "Shop 25 Armidale Central Beardy Street Armidale NSW 2350",
     "suburb": "Armidale",
     "postcode": "2350",
@@ -23896,20 +23938,6 @@
     "registration_number": "PC0027322",
     "latitude": -30.512382900000002,
     "longitude": 151.6632602
-  },
-  {
-    "trading_name": "Terry White Chemmart Ballina",
-    "licensee": "Terry White Chemmart Ballina",
-    "premises_details": "102-110 River Street BALLINA NSW 2478 (Business)",
-    "address": "102-110 River Street BALLINA NSW 2478",
-    "suburb": "BALLINA",
-    "postcode": "2478",
-    "owners": "Ballina Pharmacy Group Pty Ltd",
-    "financial_interests": "Susan Leighanne Larkins | Carmel Margaret Doyle | Steven Thomas Wilson | Elizabeth Jane Vanarey",
-    "start_date": "2014-02-12",
-    "registration_number": "PC0014041",
-    "latitude": -28.870898999999998,
-    "longitude": 153.56079499999998
   },
   {
     "trading_name": "Terry White Chemmart Blacktown",
@@ -23922,8 +23950,8 @@
     "financial_interests": "Narelle Joan Hanna",
     "start_date": "2018-09-25",
     "registration_number": "PC0030315",
-    "latitude": -33.7819508,
-    "longitude": 150.91888659999998
+    "latitude": -33.782031,
+    "longitude": 150.9195285
   },
   {
     "trading_name": "Terry White Chemmart Calala",
@@ -24026,9 +24054,9 @@
   {
     "trading_name": "Terry White Chemmart Kanwal Village",
     "licensee": "Terry White Chemmart Kanwal Village",
-    "premises_details": "Shop 1 260 Wallarah Road KANWAL NSW 2259 (Business)",
-    "address": "Shop 1 260 Wallarah Road KANWAL NSW 2259",
-    "suburb": "KANWAL",
+    "premises_details": "Shop 1-2 /260 Wallarah Rd Kanwal NSW 2259 (Business)",
+    "address": "Shop 1-2 /260 Wallarah Rd Kanwal NSW 2259",
+    "suburb": "Kanwal",
     "postcode": "2259",
     "owners": "Timothy Paul Holt | Pamela Kay Bellette | Robert John King",
     "financial_interests": "",
@@ -24036,20 +24064,6 @@
     "registration_number": "PC0027304",
     "latitude": -33.2535762,
     "longitude": 151.49299539999998
-  },
-  {
-    "trading_name": "Terry White Chemmart Lake Haven",
-    "licensee": "Terry White Chemmart Lake Haven",
-    "premises_details": "Shop 113 Lake Haven Centre LAKE HAVEN NSW 2263 (Business)",
-    "address": "Shop 113 Lake Haven Centre LAKE HAVEN NSW 2263",
-    "suburb": "LAKE HAVEN",
-    "postcode": "2263",
-    "owners": "Mr Chemist Lake Haven 2 Pty Ltd",
-    "financial_interests": "Samuel Maher | Kaven Phung | Mina Magdy Mina | Eriny Ayoub",
-    "start_date": "2025-03-03",
-    "registration_number": "PC0025585",
-    "latitude": -33.2402242,
-    "longitude": 151.50351329999998
   },
   {
     "trading_name": "Terry White Chemmart Mascot",
@@ -24174,8 +24188,8 @@
     "financial_interests": "",
     "start_date": "2007-06-13",
     "registration_number": "PC0003985",
-    "latitude": -34.425202,
-    "longitude": 150.8958832
+    "latitude": -34.4250856,
+    "longitude": 150.8959562
   },
   {
     "trading_name": "TerryWhite Chemmart Aberglasslyn",
@@ -24324,12 +24338,26 @@
     "address": "Shop 4 Bligh Park Shopping Centre Colonial Drive BLIGH PARK NSW 2756",
     "suburb": "BLIGH PARK",
     "postcode": "2756",
-    "owners": "Transgorga Pty Ltd",
-    "financial_interests": "Trisha Trang Tran Gorga",
-    "start_date": "2019-11-01",
+    "owners": "TRINITY PHARMA MANAGEMENT PTY LTD",
+    "financial_interests": "Shereen Shawky Zaki Mosa",
+    "start_date": "2026-07-31",
     "registration_number": "PC0023914",
     "latitude": -33.634626,
     "longitude": 150.789455
+  },
+  {
+    "trading_name": "TerryWhite Chemmart Bodalla",
+    "licensee": "TerryWhite Chemmart Bodalla",
+    "premises_details": "Shop, 66 Princes Highway Bodalla NSW 2545 (Business)",
+    "address": "Shop, 66 Princes Highway Bodalla NSW 2545",
+    "suburb": "Bodalla",
+    "postcode": "2545",
+    "owners": "Bodalla Pharmacy Pty Ltd",
+    "financial_interests": "Adam Stuart Walsh",
+    "start_date": "2026-11-20",
+    "registration_number": "PC0689596",
+    "latitude": -36.087612799999995,
+    "longitude": 150.0505422
   },
   {
     "trading_name": "TerryWhite Chemmart Braybrooks",
@@ -24426,8 +24454,8 @@
     "financial_interests": "Timothy James Roberts",
     "start_date": "2023-02-06",
     "registration_number": "PC0027853",
-    "latitude": -33.7933551,
-    "longitude": 151.18666969999998
+    "latitude": -33.793529,
+    "longitude": 151.186659
   },
   {
     "trading_name": "TerryWhite Chemmart Chatswood Compounding",
@@ -24436,9 +24464,9 @@
     "address": "Ground Floor Shop, 428 Victoria Avenue CHATSWOOD NSW 2067",
     "suburb": "CHATSWOOD",
     "postcode": "2067",
-    "owners": "Nxchem Pty Ltd",
-    "financial_interests": "Jerome Clive Loong",
-    "start_date": "2022-11-07",
+    "owners": "BBSB Chem Pty Ltd",
+    "financial_interests": "Raylia Nang-Jee Bae | Clara Myung-Jee Bae",
+    "start_date": "2026-07-17",
     "registration_number": "PC0023558",
     "latitude": -33.7968426,
     "longitude": 151.1815245
@@ -24482,8 +24510,8 @@
     "financial_interests": "Tanya Elizabeth Maloney",
     "start_date": "2015-02-11",
     "registration_number": "PC0030223",
-    "latitude": -30.282586900000002,
-    "longitude": 153.1291307
+    "latitude": -30.2809042,
+    "longitude": 153.1320181
   },
   {
     "trading_name": "TerryWhite Chemmart Coffs Harbour",
@@ -24496,8 +24524,8 @@
     "financial_interests": "Tanya Elizabeth Maloney",
     "start_date": "2010-05-12",
     "registration_number": "PC0013883",
-    "latitude": -30.2831846,
-    "longitude": 153.1308139
+    "latitude": -30.2817216,
+    "longitude": 153.1310478
   },
   {
     "trading_name": "TerryWhite Chemmart Constitution Hill",
@@ -24506,9 +24534,9 @@
     "address": "Shop 5A,  7 Emma Crescent CONSTITUTION HILL NSW 2145",
     "suburb": "CONSTITUTION HILL",
     "postcode": "2145",
-    "owners": "Amal Saad Georgy Sekla",
-    "financial_interests": "",
-    "start_date": "2001-10-10",
+    "owners": "Emma Crescent Pharmacy PTY LTD",
+    "financial_interests": "Amal Saad Georgy Sekla | Anne-Marie Sekla",
+    "start_date": "2026-09-14",
     "registration_number": "PC0016403",
     "latitude": -33.791958799999996,
     "longitude": 150.9742669
@@ -24608,8 +24636,8 @@
     "financial_interests": "Peter Ion Moschakis",
     "start_date": "2018-03-26",
     "registration_number": "PC0028429",
-    "latitude": -32.9241968,
-    "longitude": 151.62143709999998
+    "latitude": -32.9240741,
+    "longitude": 151.6229029
   },
   {
     "trading_name": "TerryWhite Chemmart Ermington",
@@ -24712,7 +24740,7 @@
   {
     "trading_name": "TerryWhite Chemmart Haymarket",
     "licensee": "TerryWhite Chemmart Haymarket",
-    "premises_details": "Shop R1.27 Market City Quay Street HAYMARKET NSW 2000 (Business)",
+    "premises_details": "Shop R1-27, Market City Shopping Centre 9-13 Hay Street Haymarket NSW 2000 (Business)",
     "address": "Shop R1-27, Market City Shopping Centre 9-13 Hay Street Haymarket NSW 2000",
     "suburb": "Haymarket",
     "postcode": "2000",
@@ -24720,13 +24748,13 @@
     "financial_interests": "Tracy Tong",
     "start_date": "2016-05-11",
     "registration_number": "PC0024559",
-    "latitude": -33.8802441,
-    "longitude": 151.2035956
+    "latitude": -33.8799521,
+    "longitude": 151.2034355
   },
   {
     "trading_name": "TerryWhite Chemmart Henty",
     "licensee": "TerryWhite Chemmart Henty",
-    "premises_details": "26 Sladen Street HENTY NSW 2658 (Business)",
+    "premises_details": "26 Sladen Street Henty NSW 2658 (Business)",
     "address": "26 Sladen Street Henty NSW 2658",
     "suburb": "Henty",
     "postcode": "2658",
@@ -24750,6 +24778,20 @@
     "registration_number": "PC0019312",
     "latitude": -33.9971362,
     "longitude": 151.042223
+  },
+  {
+    "trading_name": "TerryWhite Chemmart Junction Fair",
+    "licensee": "TerryWhite Chemmart Junction Fair",
+    "premises_details": "Shops 8 & 9, Junction Fair Shopping Centre, 204 Union Street The Junction NSW 2291 (Business)",
+    "address": "Shops 8 & 9, Junction Fair Shopping Centre, 204 Union Street The Junction NSW 2291",
+    "suburb": "The Junction",
+    "postcode": "2291",
+    "owners": "Moschakis Pharm (NSW) Pty Ltd | Went Pharm Pty Ltd",
+    "financial_interests": "David Robert Went | Peter Ion Moschakis",
+    "start_date": "2009-02-11",
+    "registration_number": "PC0013712",
+    "latitude": -32.9385158,
+    "longitude": 151.7584618
   },
   {
     "trading_name": "TerryWhite Chemmart Kanwal Medical Pharmacy",
@@ -24806,20 +24848,6 @@
     "registration_number": "PC0003154",
     "latitude": -33.962284499999996,
     "longitude": 151.13283149999998
-  },
-  {
-    "trading_name": "TerryWhite Chemmart Lachlan's Square Village",
-    "licensee": "TerryWhite Chemmart Lachlan's Square Village",
-    "premises_details": "Shop T03 Lachlan's Square Village 17 Halifax Street MACQUARIE PARK NSW 2113 (Business)",
-    "address": "Shop T03 Lachlan's Square Village 17 Halifax Street MACQUARIE PARK NSW 2113",
-    "suburb": "MACQUARIE PARK",
-    "postcode": "2113",
-    "owners": "Dale Pharmacy Group Pty Ltd",
-    "financial_interests": "Susan Rose Dale",
-    "start_date": "2021-02-10",
-    "registration_number": "PC0030496",
-    "latitude": -33.7928138,
-    "longitude": 151.1337455
   },
   {
     "trading_name": "TerryWhite Chemmart Lake Innes Village",
@@ -24899,7 +24927,7 @@
     "suburb": "SYDNEY",
     "postcode": "2000",
     "owners": "PY Holdings Pty Ltd",
-    "financial_interests": "Ruthanne Marie Jaja | Paul Peter Youssef",
+    "financial_interests": "Ruthanne Marie Jaja",
     "start_date": "2016-12-14",
     "registration_number": "PC0022748",
     "latitude": -33.866760299999996,
@@ -24978,7 +25006,7 @@
   {
     "trading_name": "TerryWhite Chemmart Milsons Point",
     "licensee": "TerryWhite Chemmart Milsons Point",
-    "premises_details": "17 Broughton Street MILSONS POINT NSW 2061 (Business)",
+    "premises_details": "Shop 1\r\n15 Broughton Street MILSONS POINT NSW 2061 (Business)",
     "address": "Shop 1\r\n15 Broughton Street MILSONS POINT NSW 2061",
     "suburb": "MILSONS POINT",
     "postcode": "2061",
@@ -25028,8 +25056,8 @@
     "financial_interests": "Tracy Tong | Linda Lai",
     "start_date": "2023-02-08",
     "registration_number": "PC0008981",
-    "latitude": -33.9686119,
-    "longitude": 151.06505819999998
+    "latitude": -33.9709986,
+    "longitude": 151.0805975
   },
   {
     "trading_name": "TerryWhite Chemmart Mosman",
@@ -25112,8 +25140,8 @@
     "financial_interests": "Scott Leigh Elsegood",
     "start_date": "2018-12-03",
     "registration_number": "PC0019723",
-    "latitude": -32.7216957,
-    "longitude": 152.143461
+    "latitude": -32.7216342,
+    "longitude": 152.1435259
   },
   {
     "trading_name": "TerryWhite Chemmart New Lambton",
@@ -25126,8 +25154,8 @@
     "financial_interests": "Amy Kell | Robert John King",
     "start_date": "2025-01-07",
     "registration_number": "PC0015387",
-    "latitude": -32.923078,
-    "longitude": 151.71361000000002
+    "latitude": -32.9230745,
+    "longitude": 151.7135815
   },
   {
     "trading_name": "TerryWhite Chemmart Noraville",
@@ -25136,9 +25164,9 @@
     "address": "368 Main Road TOUKLEY NSW 2263",
     "suburb": "TOUKLEY",
     "postcode": "2263",
-    "owners": "LJ Walter Pty Ltd | Gemma Louise Dunkley | Robert John King",
-    "financial_interests": "Lachlan John Walter",
-    "start_date": "2023-02-01",
+    "owners": "Norapharm Pty Ltd | Gemma Louise Dunkley | Robert John King",
+    "financial_interests": "",
+    "start_date": "2026-12-23",
     "registration_number": "PC0010711",
     "latitude": -33.266613,
     "longitude": 151.54934599999999
@@ -25151,7 +25179,7 @@
     "suburb": "PENRITH",
     "postcode": "2750",
     "owners": "Penrith Pharmacy Pty Ltd",
-    "financial_interests": "Sunit Anil Ruparelia | Lindsey Alexander Clark",
+    "financial_interests": "Sunit Anil Ruparelia",
     "start_date": "2017-10-11",
     "registration_number": "PC0016044",
     "latitude": -33.7532502,
@@ -25252,8 +25280,8 @@
     "financial_interests": "Ibrahim Edelbi",
     "start_date": "2026-05-21",
     "registration_number": "PC0676147",
-    "latitude": -33.8893087,
-    "longitude": 151.183123
+    "latitude": -33.8894694,
+    "longitude": 151.1831891
   },
   {
     "trading_name": "TerryWhite Chemmart Schofields Village",
@@ -25336,8 +25364,8 @@
     "financial_interests": "Lachlan Ian Pearse",
     "start_date": "2025-09-01",
     "registration_number": "PC0020824",
-    "latitude": -32.735657499999995,
-    "longitude": 152.00006539999998
+    "latitude": -32.7355447,
+    "longitude": 151.9999698
   },
   {
     "trading_name": "TerryWhite Chemmart Taree",
@@ -25356,7 +25384,7 @@
   {
     "trading_name": "TerryWhite Chemmart The Rock",
     "licensee": "TerryWhite Chemmart The Rock",
-    "premises_details": "123 Urana Street THE ROCK NSW 2655 (Business)",
+    "premises_details": "123 Urana Street The Rock NSW 2655 (Business)",
     "address": "123 Urana Street The Rock NSW 2655",
     "suburb": "The Rock",
     "postcode": "2655",
@@ -25394,6 +25422,20 @@
     "registration_number": "PC0030277",
     "latitude": -30.3532113,
     "longitude": 153.090838
+  },
+  {
+    "trading_name": "TerryWhite Chemmart Vincentia",
+    "licensee": "TerryWhite Chemmart Vincentia",
+    "premises_details": "Shop T21, Vincentia Marketplace, 8 Moona Creek Road Vincentia NSW 2540 (Business)",
+    "address": "Shop T21, Vincentia Marketplace, 8 Moona Creek Road Vincentia NSW 2540",
+    "suburb": "Vincentia",
+    "postcode": "2540",
+    "owners": "Vincentia Pharmacy Pty Ltd",
+    "financial_interests": "Hassan Taoube | Affan Fazal",
+    "start_date": "2026-01-23",
+    "registration_number": "PC0030257",
+    "latitude": -35.0751797,
+    "longitude": 150.6567142
   },
   {
     "trading_name": "TerryWhite Chemmart Wadalba",
@@ -25504,8 +25546,8 @@
     "financial_interests": "Andrew Mina",
     "start_date": "2018-02-19",
     "registration_number": "PC0030345",
-    "latitude": -33.9765642,
-    "longitude": 150.81196839999998
+    "latitude": -33.9762934,
+    "longitude": 150.8122124
   },
   {
     "trading_name": "Terrywhite Chemmart Winmalee",
@@ -25546,8 +25588,8 @@
     "financial_interests": "",
     "start_date": "2019-11-07",
     "registration_number": "PC0013285",
-    "latitude": -34.341758899999995,
-    "longitude": 150.9060986
+    "latitude": -34.3418042,
+    "longitude": 150.9061762
   },
   {
     "trading_name": "The Animal Pharmacy",
@@ -25622,20 +25664,6 @@
   {
     "trading_name": "The Bush Chemist",
     "licensee": "The Bush Chemist",
-    "premises_details": "39 Pioneer Street BATLOW NSW 2730 (Business)",
-    "address": "39 Pioneer Street BATLOW NSW 2730",
-    "suburb": "BATLOW",
-    "postcode": "2730",
-    "owners": "Pioneer St Pharmacy Pty Ltd",
-    "financial_interests": "Espie Ian Watt",
-    "start_date": "2018-08-09",
-    "registration_number": "PC0019189",
-    "latitude": -35.520029699999995,
-    "longitude": 148.14699099999999
-  },
-  {
-    "trading_name": "The Bush Chemist",
-    "licensee": "The Bush Chemist",
     "premises_details": "Shop 2 2637 Irrigation Way LEETON NSW 2705 (Business)",
     "address": "Shop 2 2637 Irrigation Way LEETON NSW 2705",
     "suburb": "LEETON",
@@ -25648,14 +25676,28 @@
     "longitude": 146.4118341
   },
   {
+    "trading_name": "The Bush Chemist Batlow",
+    "licensee": "The Bush Chemist Batlow",
+    "premises_details": "39 Pioneer Street BATLOW NSW 2730 (Business)",
+    "address": "39 Pioneer Street BATLOW NSW 2730",
+    "suburb": "BATLOW",
+    "postcode": "2730",
+    "owners": "Pioneer St Pharmacy Pty Ltd",
+    "financial_interests": "Espie Ian Watt",
+    "start_date": "2018-08-09",
+    "registration_number": "PC0019189",
+    "latitude": -35.520029699999995,
+    "longitude": 148.14699099999999
+  },
+  {
     "trading_name": "The Bush Chemist Tumbarumba",
     "licensee": "The Bush Chemist Tumbarumba",
     "premises_details": "23B/25 The Parade TUMBARUMBA NSW 2653 (Business)",
     "address": "23B/25 The Parade TUMBARUMBA NSW 2653",
     "suburb": "TUMBARUMBA",
     "postcode": "2653",
-    "owners": "JRG HEALTH PTY LTD | McCALLUM PHARMACY PTY LTD",
-    "financial_interests": "Glen Cary McCallum | Jacintha Rita Galluzzo",
+    "owners": "JRG HEALTH PTY LTD | McCALLUM PHARMACY PTY LTD | Glen Cary McCallum",
+    "financial_interests": "Jacintha Rita Galluzzo",
     "start_date": "2026-05-12",
     "registration_number": "PC0022659",
     "latitude": -35.7756173,
@@ -25682,9 +25724,9 @@
     "address": "Shop 1 82 Murray Street WAGGA WAGGA NSW 2650",
     "suburb": "WAGGA WAGGA",
     "postcode": "2650",
-    "owners": "Sigdel Holdings Pty Ltd | Espie Ian Watt",
-    "financial_interests": "Kabindra Sigdel",
-    "start_date": "2023-10-09",
+    "owners": "SIGDEL HOLDINGS PTY LTD | B Galluzzo Investments Pty Ltd",
+    "financial_interests": "Kabindra Sigdel | Ben Salvatore Galluzzo",
+    "start_date": "2026-06-11",
     "registration_number": "PC0000117",
     "latitude": -35.1136934,
     "longitude": 147.36046800000003
@@ -25724,9 +25766,9 @@
     "address": "Shops 3 and 3A, 12–16 Gate Street KOOTINGAL NSW 2352",
     "suburb": "KOOTINGAL",
     "postcode": "2352",
-    "owners": "Priscilla Sung",
-    "financial_interests": "",
-    "start_date": "2012-04-11",
+    "owners": "Sempre Pharmacia Pty Ltd",
+    "financial_interests": "Priscilla Sung",
+    "start_date": "2026-07-03",
     "registration_number": "PC0022953",
     "latitude": -31.058056099999998,
     "longitude": 151.05468180000003
@@ -25752,9 +25794,9 @@
     "address": "Shops 7 & 8 Northgate Shopping Centre 1 Piper Street TAMWORTH NSW 2340",
     "suburb": "TAMWORTH",
     "postcode": "2340",
-    "owners": "Hsing Ting Sung",
-    "financial_interests": "",
-    "start_date": "2002-05-08",
+    "owners": "Sempre Prescription Pty Ltd",
+    "financial_interests": "Hsing Ting Sung",
+    "start_date": "2026-07-07",
     "registration_number": "PC0015538",
     "latitude": -31.0775039,
     "longitude": 150.91834319999998
@@ -25798,8 +25840,8 @@
     "financial_interests": "Arthur Chigbo Okoye",
     "start_date": "2023-05-11",
     "registration_number": "PC0007821",
-    "latitude": -33.8894211,
-    "longitude": 150.6037442
+    "latitude": -33.88938789,
+    "longitude": 150.6036456
   },
   {
     "trading_name": "The Compounding Pharmacy Australia - Mosman",
@@ -25938,8 +25980,8 @@
     "financial_interests": "",
     "start_date": "2020-07-01",
     "registration_number": "PC0030239",
-    "latitude": -33.7302517,
-    "longitude": 150.9712011
+    "latitude": -33.7303003,
+    "longitude": 150.9719311
   },
   {
     "trading_name": "The Holbrook Pharmacy",
@@ -25966,8 +26008,8 @@
     "financial_interests": "",
     "start_date": "2008-08-13",
     "registration_number": "PC0006682",
-    "latitude": -34.016387099999996,
-    "longitude": 151.0654506
+    "latitude": -34.0156803,
+    "longitude": 151.0651719
   },
   {
     "trading_name": "The John Mitchell Pharmacy",
@@ -26046,9 +26088,9 @@
     "address": "43-45 Bank Street MOLONG NSW 2866",
     "suburb": "MOLONG",
     "postcode": "2866",
-    "owners": "The Molong Pharmacy Pty Ltd",
-    "financial_interests": "Alice Marie Druve",
-    "start_date": "2020-07-01",
+    "owners": "THE MOLONG PHARMACY",
+    "financial_interests": "Alice Marie Druve | Naruemon Anggurarat",
+    "start_date": "2026-09-17",
     "registration_number": "PC0011638",
     "latitude": -33.0918906,
     "longitude": 148.86978
@@ -26092,8 +26134,8 @@
     "financial_interests": "",
     "start_date": "2015-10-14",
     "registration_number": "PC0030255",
-    "latitude": -33.918438099999996,
-    "longitude": 150.92141669999998
+    "latitude": -33.91839918,
+    "longitude": 150.9214899
   },
   {
     "trading_name": "The Tocumwal Pharmacy",
@@ -26270,12 +26312,12 @@
     "address": "Shop 2 93-95 Tamworth Street DUBBO NSW 2830",
     "suburb": "DUBBO",
     "postcode": "2830",
-    "owners": "Edwina Grace Capell | Angus John Koerstz | Timothy John Koerstz",
+    "owners": "Edwina Grace Barraclough | Angus John Koerstz | Timothy John Koerstz",
     "financial_interests": "",
     "start_date": "2022-09-02",
     "registration_number": "PC0019885",
-    "latitude": -32.2613425,
-    "longitude": 148.6133491
+    "latitude": -32.2613774,
+    "longitude": 148.6134257
   },
   {
     "trading_name": "Timbertown Pharmacy",
@@ -26326,7 +26368,7 @@
     "address": "21-23 Ruby Street TINGHA NSW 2369",
     "suburb": "TINGHA",
     "postcode": "2369",
-    "owners": "Aliina Pty Ltd",
+    "owners": "ALIINA PTY LTD",
     "financial_interests": "Neelam Swastika Prasad",
     "start_date": "2021-06-05",
     "registration_number": "PC0030509",
@@ -26400,8 +26442,8 @@
     "financial_interests": "Christine Abdel-Malek Ghaly | Dina George Aziz Kamel | Hany George Farag",
     "start_date": "2021-03-15",
     "registration_number": "PC0014988",
-    "latitude": -33.8737372,
-    "longitude": 151.2055323
+    "latitude": -33.8736874,
+    "longitude": 151.2056657
   },
   {
     "trading_name": "Trafalgar Pharmacy",
@@ -26705,8 +26747,8 @@
     "suburb": "URUNGA",
     "postcode": "2455",
     "owners": "URU Pty Ltd",
-    "financial_interests": "Sandra Piggott | Petrina Madeline Parker | Skye Ellen Swift | Roharni Maree Salleh | Lee James Grundy | Christopher James Piggott",
-    "start_date": "2018-05-11",
+    "financial_interests": "Sandra Piggott | Petrina Madeline Parker | Skye Ellen Swift | Roharni Maree Salleh | Lee James Grundy | Christopher James Piggott | Aidan Rowston",
+    "start_date": "2018-09-14",
     "registration_number": "PC0023432",
     "latitude": -30.4956943,
     "longitude": 153.0213324
@@ -26890,8 +26932,8 @@
     "financial_interests": "Matthew David Moore Rawlins",
     "start_date": "2026-07-29",
     "registration_number": "PC0687008",
-    "latitude": -33.76726060000001,
-    "longitude": 150.8204841
+    "latitude": -33.7653159,
+    "longitude": 150.8075344
   },
   {
     "trading_name": "Wahroonga Pharmacy",
@@ -26943,7 +26985,7 @@
     "suburb": "Niagara Park",
     "postcode": "2250",
     "owners": "Wales Compounding Pharmacy Pty Ltd",
-    "financial_interests": "Vaibhav Pokhriyal | Sanjeev Shonak",
+    "financial_interests": "Sanjeev Shonak",
     "start_date": "2025-08-25",
     "registration_number": "PC1289744",
     "latitude": -33.383018299999996,
@@ -27008,7 +27050,7 @@
   {
     "trading_name": "Walsh's Village Pharmacy",
     "licensee": "Walsh's Village Pharmacy",
-    "premises_details": "Shop 5-6 Village Shopping Centre 3 Meagher Avenue MAROUBRA NSW 2035 (Business)",
+    "premises_details": "Shops 5 & 6 and Suites 11 & 12, \r\nSouth Maroubra Shopping Village, \r\n3 Meagher Avenue MAROUBRA NSW 2035 (Business)",
     "address": "Shops 5 & 6 and Suites 11 & 12, \r\nSouth Maroubra Shopping Village, \r\n3 Meagher Avenue MAROUBRA NSW 2035",
     "suburb": "MAROUBRA",
     "postcode": "2035",
@@ -27114,8 +27156,8 @@
     "financial_interests": "Daniel Stanley Murray",
     "start_date": "2022-06-30",
     "registration_number": "PC0030382",
-    "latitude": -28.951800100000003,
-    "longitude": 153.4660916
+    "latitude": -28.95154713,
+    "longitude": 153.4659839
   },
   {
     "trading_name": "Wards Pharmacy 4 U",
@@ -27142,8 +27184,8 @@
     "financial_interests": "",
     "start_date": "2022-11-14",
     "registration_number": "PC0008221",
-    "latitude": -29.540755400000002,
-    "longitude": 150.5740552
+    "latitude": -29.54067158,
+    "longitude": 150.5745734
   },
   {
     "trading_name": "Warilla  Day & Night Pharmacy",
@@ -27156,8 +27198,8 @@
     "financial_interests": "",
     "start_date": "1997-10-16",
     "registration_number": "PC0008613",
-    "latitude": -34.5519344,
-    "longitude": 150.86144009999998
+    "latitude": -34.5521938,
+    "longitude": 150.8602343
   },
   {
     "trading_name": "Warners Bay Pharmacy",
@@ -27184,8 +27226,8 @@
     "financial_interests": "Ann-Marie May | Aleksandar Gavriloski | Michael Kevin Connors | Marique Iris Bishop",
     "start_date": "2022-11-03",
     "registration_number": "PC0029410",
-    "latitude": -33.2417282,
-    "longitude": 151.4694041
+    "latitude": -33.2417298,
+    "longitude": 151.4694157
   },
   {
     "trading_name": "Warrawong Health Pharmacy",
@@ -27200,6 +27242,20 @@
     "registration_number": "PC0014121",
     "latitude": -34.4868472,
     "longitude": 150.8898434
+  },
+  {
+    "trading_name": "Warrawong Pharmacy",
+    "licensee": "Warrawong Pharmacy",
+    "premises_details": "226-230 Cowper Street Warrawong NSW 2502 (Business)",
+    "address": "226-230 Cowper Street Warrawong NSW 2502",
+    "suburb": "Warrawong",
+    "postcode": "2502",
+    "owners": "Barry Bahram Hashemi",
+    "financial_interests": "",
+    "start_date": "2021-09-02",
+    "registration_number": "PC0017023",
+    "latitude": -34.4852451,
+    "longitude": 150.88689309999998
   },
   {
     "trading_name": "Warren Pharmacy",
@@ -27254,8 +27310,8 @@
     "financial_interests": "",
     "start_date": "2011-01-12",
     "registration_number": "PC0028618",
-    "latitude": -33.8314526,
-    "longitude": 151.0744164
+    "latitude": -33.8320058,
+    "longitude": 151.0740723
   },
   {
     "trading_name": "Waterfront Pharmacy Pierside",
@@ -27296,8 +27352,8 @@
     "financial_interests": "Deon Grant List | Curtis Aaron Watson",
     "start_date": "2021-07-01",
     "registration_number": "PC0029167",
-    "latitude": -32.186734,
-    "longitude": 152.52772629999998
+    "latitude": -32.1867074,
+    "longitude": 152.527767
   },
   {
     "trading_name": "Wattle Grove Village Discount Pharmacy",
@@ -27354,6 +27410,20 @@
     "registration_number": "PC0017952",
     "latitude": -32.551848,
     "longitude": 148.941454
+  },
+  {
+    "trading_name": "Wellington Community Pharmacy",
+    "licensee": "Wellington Community Pharmacy",
+    "premises_details": "31 Nanima Crescent WELLINGTON NSW 2820 (Business)",
+    "address": "31 Nanima Crescent WELLINGTON NSW 2820",
+    "suburb": "WELLINGTON",
+    "postcode": "2820",
+    "owners": "Wellington Rx Pty Ltd",
+    "financial_interests": "Jack Robert William Buckley | Lachlan James Pettiford | Robert John Turner",
+    "start_date": "2024-11-26",
+    "registration_number": "PC0003252",
+    "latitude": -32.5528867,
+    "longitude": 148.94237339999998
   },
   {
     "trading_name": "Wellness Pharmacy Liverpool Hospital",
@@ -27422,8 +27492,8 @@
     "financial_interests": "Faisal Hanif Adam",
     "start_date": "2021-09-27",
     "registration_number": "PC0002657",
-    "latitude": -33.7465044,
-    "longitude": 150.7413952
+    "latitude": -33.7464701,
+    "longitude": 150.7408832
   },
   {
     "trading_name": "Werrington Pharmacy",
@@ -27436,8 +27506,8 @@
     "financial_interests": "",
     "start_date": "2020-07-01",
     "registration_number": "PC0004099",
-    "latitude": -33.7580352,
-    "longitude": 150.7567
+    "latitude": -33.7613254,
+    "longitude": 150.7529328
   },
   {
     "trading_name": "Werris Creek Pharmacy",
@@ -27510,8 +27580,8 @@
     "longitude": 151.00407529999998
   },
   {
-    "trading_name": "West Gosford Late Night Chemist",
-    "licensee": "West Gosford Late Night Chemist",
+    "trading_name": "West Gosford Discount Drug Store",
+    "licensee": "West Gosford Discount Drug Store",
     "premises_details": "69 Central Coast Highway WEST GOSFORD NSW 2250 (Business)",
     "address": "69 Central Coast Highway WEST GOSFORD NSW 2250",
     "suburb": "WEST GOSFORD",
@@ -27534,8 +27604,8 @@
     "financial_interests": "Brendan John Cush | Justin James Gillies",
     "start_date": "2026-05-20",
     "registration_number": "PC0014871",
-    "latitude": -33.426971099999996,
-    "longitude": 151.32195529999998
+    "latitude": -33.42879663,
+    "longitude": 151.3161169
   },
   {
     "trading_name": "West Hoxton Pharmacy",
@@ -27646,8 +27716,8 @@
     "financial_interests": "Kit Cheung | Gayatri Devi Mulaka",
     "start_date": "2024-08-13",
     "registration_number": "PC0005925",
-    "latitude": -33.7512498,
-    "longitude": 150.6954307
+    "latitude": -33.750879,
+    "longitude": 150.6913039
   },
   {
     "trading_name": "Westleigh Pharmacy",
@@ -27786,8 +27856,8 @@
     "financial_interests": "",
     "start_date": "2000-10-11",
     "registration_number": "PC0005694",
-    "latitude": -33.8069913,
-    "longitude": 151.19918479999998
+    "latitude": -33.8070003,
+    "longitude": 151.1989727
   },
   {
     "trading_name": "Wilson's Pharmacy",
@@ -27912,8 +27982,8 @@
     "financial_interests": "Khaled Adie",
     "start_date": "2024-07-09",
     "registration_number": "PC1277750",
-    "latitude": -33.9416037,
-    "longitude": 151.22589460000003
+    "latitude": -33.9419568,
+    "longitude": 151.2258744
   },
   {
     "trading_name": "Wombat Pharmacy Wollongong",
@@ -27928,6 +27998,20 @@
     "registration_number": "PC1262565",
     "latitude": -34.42094,
     "longitude": 150.893577
+  },
+  {
+    "trading_name": "Woodberry Community Discount Pharmacy",
+    "licensee": "Woodberry Community Discount Pharmacy",
+    "premises_details": "Tenancy 4, 32 Kookaburra Parade Woodberry NSW 2322 (Business)",
+    "address": "Tenancy 4, 32 Kookaburra Parade Woodberry NSW 2322",
+    "suburb": "Woodberry",
+    "postcode": "2322",
+    "owners": "Navin Bakshi",
+    "financial_interests": "",
+    "start_date": "2026-11-16",
+    "registration_number": "PC0690161",
+    "latitude": -32.794523,
+    "longitude": 151.665062
   },
   {
     "trading_name": "Woodburn Pharmacy",
@@ -27992,9 +28076,9 @@
     "address": "Shop 9 162 Cathedral Street WOOLLOOMOOLOO NSW 2011",
     "suburb": "WOOLLOOMOOLOO",
     "postcode": "2011",
-    "owners": "Woolloomooloo Compounding Pharmacy Pty Ltd",
-    "financial_interests": "Mohamad Mowafak Al Hashimi | Jason Binh Trieu Luu | Assaad Louis Khalil",
-    "start_date": "2022-04-13",
+    "owners": "WOOLLOOMOOLOO COMPOUNDING PHARMACY PTY LTD",
+    "financial_interests": "Jason Binh Trieu Luu | Assaad Louis Khalil | Anthony Patrick Bassam Bajjani",
+    "start_date": "2026-08-19",
     "registration_number": "PC0016213",
     "latitude": -33.8725108,
     "longitude": 151.2188275
@@ -28052,8 +28136,8 @@
     "financial_interests": "Leo Ngoc-Duy Viet Vo | Susan Van | Annie Van",
     "start_date": "2024-09-17",
     "registration_number": "PC0024235",
-    "latitude": -33.175357999999996,
-    "longitude": 151.485332
+    "latitude": -33.17546645,
+    "longitude": 151.4853134
   },
   {
     "trading_name": "Wynyard Station Pharmacy",
@@ -28094,8 +28178,8 @@
     "financial_interests": "Mary Colleen Smoker | Amanda Fairjones | Jennifer Jane Stidworthy | Walter George Shortis",
     "start_date": "2025-05-29",
     "registration_number": "PC1297250",
-    "latitude": -33.6882229,
-    "longitude": 151.2213182
+    "latitude": -33.68741114,
+    "longitude": 151.2203105
   },
   {
     "trading_name": "Xtreme Chemist - Blacktown",
@@ -28136,8 +28220,8 @@
     "financial_interests": "",
     "start_date": "2010-05-12",
     "registration_number": "PC0028285",
-    "latitude": -34.0255258,
-    "longitude": 150.8199645
+    "latitude": -34.0257208,
+    "longitude": 150.820206
   },
   {
     "trading_name": "Yagoona 7 Day Pharmacy",
@@ -28192,8 +28276,8 @@
     "financial_interests": "Anthony Graeme Mee | Andrew John Bowman Douglas",
     "start_date": "2012-07-11",
     "registration_number": "PC0015154",
-    "latitude": -29.436441,
-    "longitude": 153.360533
+    "latitude": -29.43641022,
+    "longitude": 153.3604966
   },
   {
     "trading_name": "Yarramalong Pharmacy",
@@ -28238,6 +28322,20 @@
     "longitude": 146.195969
   },
   {
+    "trading_name": "You Local Cresthaven Pharmacy",
+    "licensee": "You Local Cresthaven Pharmacy",
+    "premises_details": "Shops 3 & 4 Cresthaven Shopping Centre, 161-173 Cresthaven Avenue BATEAU BAY NSW 2261 (Business)",
+    "address": "Shops 3 & 4 Cresthaven Shopping Centre, 161-173 Cresthaven Avenue BATEAU BAY NSW 2261",
+    "suburb": "BATEAU BAY",
+    "postcode": "2261",
+    "owners": "AAZ Pharmacy No 2 Pty Ltd",
+    "financial_interests": "Ali Al Zamily | Jun Liu",
+    "start_date": "2016-02-10",
+    "registration_number": "PC0027358",
+    "latitude": -33.3860801,
+    "longitude": 151.4620826
+  },
+  {
     "trading_name": "Youngs Pharmacy",
     "licensee": "Youngs Pharmacy",
     "premises_details": "Shop 1 728 Darling Street ROZELLE NSW 2039 (Business)",
@@ -28250,20 +28348,6 @@
     "registration_number": "PC0005998",
     "latitude": -33.8649864,
     "longitude": 151.1684747
-  },
-  {
-    "trading_name": "Your Chemist Shop Cresthaven",
-    "licensee": "Your Chemist Shop Cresthaven",
-    "premises_details": "Shop 8 161-173 Cresthaven Avenue Cresthaven Shopping Centre BATEAU BAY NSW 2261 (Business)",
-    "address": "Shop 8 161-173 Cresthaven Avenue Cresthaven Shopping Centre BATEAU BAY NSW 2261",
-    "suburb": "BATEAU BAY",
-    "postcode": "2261",
-    "owners": "AAZ Pharmacy No 2 Pty Ltd",
-    "financial_interests": "Ali Al Zamily | Jun Liu",
-    "start_date": "2016-02-10",
-    "registration_number": "PC0027358",
-    "latitude": -33.3858589,
-    "longitude": 151.4622885
   },
   {
     "trading_name": "Your Chemist Shop Fletcher",

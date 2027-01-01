@@ -167,6 +167,13 @@
   "est": null,
   "cname": "Top Ryde City"
  },
+ "Bankstown square kikki|-33.915960|151.038419": {
+  "op": "Vicinity",
+  "stores": 192,
+  "ph": 2,
+  "est": null,
+  "cname": "Bankstown Central"
+ },
  "Stockland Merrylands|-33.834595|150.989199": {
   "op": "Stockland",
   "stores": 191,
@@ -181,7 +188,7 @@
   "est": null,
   "cname": "Stockland Wetherill Park"
  },
- "Wollongong Central|-34.425569|150.892859": {
+ "PEN Education Wollongong|-34.424677|150.894288": {
   "op": "GPT",
   "stores": 168,
   "ph": 2,
@@ -236,6 +243,13 @@
   "ph": 2,
   "est": null,
   "cname": "Chatswood Chase"
+ },
+ "SweetChilli Indian Foods|-33.906739|151.171716": {
+  "op": "Mirvac",
+  "stores": 115,
+  "ph": 2,
+  "est": null,
+  "cname": "Marrickville Metro"
  },
  "HomeCo. Belrose|-33.703477|151.213149": {
   "op": "HomeCo (HMC)",
@@ -300,6 +314,13 @@
   "est": null,
   "cname": "Greenwood Plaza"
  },
+ "Stockland Forster Shopping Centre|-32.199396|152.519444": {
+  "op": "Stockland",
+  "stores": 77,
+  "ph": 1,
+  "est": null,
+  "cname": "Stockland Forster"
+ },
  "East Village|-33.905369|151.212976": {
   "op": "Mirvac",
   "stores": 71,
@@ -321,12 +342,19 @@
   "est": null,
   "cname": "Nepean Village"
  },
- "Caringbah Shopping Village|-34.043579|151.118472": {
+ "HomeCo. Gregory Hills Town Centre|-34.026258|150.776846": {
   "op": "HomeCo (HMC)",
-  "stores": 25,
+  "stores": 46,
+  "ph": 0,
+  "est": null,
+  "cname": "Gregory Hills Town Centre"
+ },
+ "HomeCo. Kellyville Grove|-33.718853|150.954431": {
+  "op": "HomeCo (HMC)",
+  "stores": 41,
   "ph": 1,
   "est": null,
-  "cname": "Caringbah Village"
+  "cname": "Kellyville Grove"
  },
  "West Ryde Marketplace|-33.806464|151.088302": {
   "op": "HomeCo (HMC)",
